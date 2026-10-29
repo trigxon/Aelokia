@@ -52,6 +52,7 @@ private val SENSITIVE_PREFERENCE_NAMES = setOf(
     "ak_apisecret",
     "ak_sessionkey",
     "ak_addon_url",
+    "ak_http_addons_json",
 )
 
 
