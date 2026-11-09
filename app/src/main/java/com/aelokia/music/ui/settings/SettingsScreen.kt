@@ -399,6 +399,7 @@ fun SettingsScreen(
     val theme by viewModel.theme.collectAsStateWithLifecycle()
     val misc by viewModel.misc.collectAsStateWithLifecycle()
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val matchProgress by viewModel.matchProgress.collectAsStateWithLifecycle()
     val downloadCount by viewModel.downloadCount.collectAsStateWithLifecycle()
     val downloadTotalBytes by viewModel.downloadTotalBytes.collectAsStateWithLifecycle()
     val ytConnection by viewModel.ytConnection.collectAsStateWithLifecycle()
@@ -2125,6 +2126,7 @@ fun SettingsScreen(
                                             },
                                             position = position,
                                             isHighlighted = (highlightedSettingId == "library.import_file"),
+                                            progress = matchProgress,
                                         )
                                     }
                                 }
