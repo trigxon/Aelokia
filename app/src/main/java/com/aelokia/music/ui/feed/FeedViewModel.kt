@@ -83,10 +83,11 @@ class FeedViewModel @Inject constructor(
     private val homeRepository: com.aelokia.music.data.repository.HomeRepository,
     private val discoverRepository: com.aelokia.music.data.discover.DiscoverRepository,
     private val genresRepository: com.aelokia.music.data.generate.GenresRepository,
-    private val previewQueueRepository: com.aelokia.music.data.queue.PreviewQueueRepository,
+    private val previewQueueRepository: com.aelokia.music.data.queue.PreviewQueueRepository? = null,
 ) : ViewModel() {
 
-    val previewQueues: StateFlow<List<com.aelokia.music.data.queue.PreviewQueue>> = previewQueueRepository.previewQueues
+    val previewQueues: StateFlow<List<com.aelokia.music.data.queue.PreviewQueue>> =
+        previewQueueRepository?.previewQueues ?: MutableStateFlow(emptyList())
 
     fun playPreviewQueue(queue: com.aelokia.music.data.queue.PreviewQueue) {
         musicPlayer.playQueue(queue.tracks, 0, sourceLabel = queue.title)
