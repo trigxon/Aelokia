@@ -6,6 +6,7 @@ import com.aelokia.music.data.feed.FeedData
 import com.aelokia.music.data.feed.FeedRepository
 import com.aelokia.music.data.generate.GeneratedTrack
 import com.aelokia.music.data.generate.GenresRepository
+import com.aelokia.music.data.local.db.RecommendationExclusionEntity
 import com.aelokia.music.data.local.SessionData
 import com.aelokia.music.data.local.SessionPreferences
 import com.aelokia.music.data.local.SettingsPreferences
@@ -54,6 +55,7 @@ class FeedViewModelDiscoveryTest {
     @Before
     fun setUp() {
         Dispatchers.setMain(testDispatcher)
+        coEvery { discoverRepository.observeRecommendationExclusions() } returns MutableStateFlow(emptyList<RecommendationExclusionEntity>())
         coEvery { ytAuth.connection } returns MutableStateFlow(YtConnection())
         coEvery { ytAuth.awaitLoadedConnection() } returns YtConnection()
         coEvery { sessionPreferences.session } returns MutableStateFlow(SessionData(username = "test_user"))
