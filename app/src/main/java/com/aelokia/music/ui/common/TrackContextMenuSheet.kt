@@ -103,6 +103,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.playback.PlayableTrack
+import com.aelokia.music.playback.MusicPlayer
 import com.aelokia.music.ui.navigation.ArtistAlbumNavigator
 import com.aelokia.music.ui.player.LocalMusicPlayer
 import com.aelokia.music.ui.player.LocalAddToPlaylist
@@ -1027,10 +1028,13 @@ private fun ColumnScope.ClassicTrackMenuContent(
                     add { pos ->
                         ClassicMenuActionRow(
                             Icons.Outlined.PlaylistAdd,
-                            stringResource(R.string.menu_local_file_tag),
+                            stringResource(R.string.local_add_to_playlist),
                             position = pos,
                             enabled = !dismissing,
-                        ) {}
+                        ) {
+                            addToPlaylist(playable)
+                            dismissMenu()
+                        }
                     }
                 }
                 val downloadKey = com.aelokia.music.data.download.TrackDownloadManager.makeDownloadKey(t.name, t.artist)
