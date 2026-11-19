@@ -471,7 +471,7 @@ fun HomeScreen(
     menuTrack?.let { track ->
         com.aelokia.music.ui.common.TrackContextMenuSheet(
             target = com.aelokia.music.ui.common.TrackMenuTarget.Track(track.name, track.artist, track.artworkUrl.orEmpty()),
-            capabilities = com.aelokia.music.ui.common.TrackMenuCapabilities(showCopyActions = true, showDeleteScrobble = true),
+            capabilities = com.aelokia.music.ui.common.TrackMenuCapabilities(showDeleteScrobble = true),
             playbackSourceLabel = "Home",
             onDismiss = { menuTrack = null },
         )

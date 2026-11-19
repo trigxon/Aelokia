@@ -862,7 +862,7 @@ internal fun QueuePanel(
         if (itemTrack != null) {
             com.aelokia.music.ui.common.TrackContextMenuSheet(
                 target = com.aelokia.music.ui.common.TrackMenuTarget.Track(itemTrack.title, itemTrack.artist, itemTrack.album ?: ""),
-                capabilities = com.aelokia.music.ui.common.TrackMenuCapabilities(showCopyActions = true),
+                capabilities = com.aelokia.music.ui.common.TrackMenuCapabilities(),
                 playableTrack = itemTrack,
                 onDismiss = { menuIndex = null },
                 onRemoveFromQueue = if (isQueueLocked) null else ({ player.removeQueueItem(index) })
