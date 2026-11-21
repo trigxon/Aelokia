@@ -99,6 +99,7 @@ internal const val ACTION_NEXT = "com.aelokia.music.playback.NEXT"
 internal const val ACTION_LIKE = "com.aelokia.music.playback.LIKE"
 internal const val ACTION_SHUFFLE = "com.aelokia.music.playback.SHUFFLE"
 internal const val ACTION_REPEAT = "com.aelokia.music.playback.REPEAT"
+internal const val ACTION_TOGGLE_REPEAT = "com.aelokia.music.playback.TOGGLE_REPEAT"
 internal const val ACTION_STOP = "com.aelokia.music.playback.STOP"
 
 internal val TOPIC_SUFFIX_REGEX = Regex("""(?i)\s*-\s*topic$""")
@@ -281,6 +282,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
                     override fun onCustomAction(action: String?, extras: Bundle?) {
                         when (action) {
                             ACTION_LIKE -> toggleNotificationLike()
+                            ACTION_REPEAT, ACTION_TOGGLE_REPEAT -> musicPlayer.cycleRepeatMode()
                             ACTION_SHUFFLE -> musicPlayer.toggleShuffle()
                             OriginOsMusicCard.ACTION_PLAY_MODE ->
                                 setOriginOsLoopMode(extras?.getInt(OriginOsMusicCard.KEY_LOOP_MODE) ?: 0)
@@ -673,7 +675,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
             ACTION_NEXT -> musicPlayer.next()
             ACTION_LIKE -> toggleNotificationLike()
             ACTION_SHUFFLE -> musicPlayer.toggleShuffle()
-            ACTION_REPEAT -> musicPlayer.cycleRepeatMode()
+            ACTION_REPEAT, ACTION_TOGGLE_REPEAT -> musicPlayer.cycleRepeatMode()
             ACTION_STOP -> musicPlayer.stopAndClear()
         }
         return START_NOT_STICKY
@@ -760,6 +762,7 @@ class MusicPlaybackService : MediaBrowserServiceCompat() {
         const val ACTION_LIKE = "com.aelokia.music.playback.LIKE"
         const val ACTION_SHUFFLE = "com.aelokia.music.playback.SHUFFLE"
         const val ACTION_REPEAT = "com.aelokia.music.playback.REPEAT"
+        const val ACTION_TOGGLE_REPEAT = "com.aelokia.music.playback.TOGGLE_REPEAT"
         const val ACTION_STOP = "com.aelokia.music.playback.STOP"
     }
 }
