@@ -11,6 +11,7 @@ import com.aelokia.music.data.autoeq.AutoEqMeasurement
 import com.aelokia.music.data.autoeq.AutoEqState
 import com.aelokia.music.data.autoeq.AutoEqTarget
 import com.aelokia.music.data.autoeq.OutputDevice
+import com.aelokia.music.data.autoeq.ParametricEqText
 import com.aelokia.music.data.autoeq.PeqFilter
 import com.aelokia.music.data.autoeq.PeqFilterType
 import com.aelokia.music.data.autoeq.PeqMath
