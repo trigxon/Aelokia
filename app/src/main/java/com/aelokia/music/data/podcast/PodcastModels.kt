@@ -5,6 +5,7 @@ import com.aelokia.music.playback.MediaType
 import com.aelokia.music.playback.PlayableTrack
 
 @Immutable
+@kotlinx.serialization.Serializable
 data class PodcastShow(
     val showId: String,
     val title: String,
