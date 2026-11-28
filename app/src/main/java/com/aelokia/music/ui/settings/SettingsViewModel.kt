@@ -734,6 +734,11 @@ class SettingsViewModel @Inject constructor(
             .withSettingsFallback("software volume", false)
             .stateIn(viewModelScope, SettingsSharing, false)
 
+    val usbVolumeMode: StateFlow<com.aelokia.music.playback.usb.UsbVolumeMode> =
+        com.aelokia.music.playback.usb.InternalDirectPrefs.usbVolumeModeFlow(context)
+            .withSettingsFallback("usb volume mode", com.aelokia.music.playback.usb.UsbVolumeMode.AUTO)
+            .stateIn(viewModelScope, SettingsSharing, com.aelokia.music.playback.usb.UsbVolumeMode.AUTO)
+
     /** Collecting this (settings screen visible) lets route changes re-probe the output. */
     val internalDirectAvailability = musicPlayer.internalDirectAvailability
 
@@ -759,6 +764,10 @@ class SettingsViewModel @Inject constructor(
 
     fun setForceSoftwareVolume(enabled: Boolean) = launchSettingsAction("update software volume") {
         com.aelokia.music.playback.usb.InternalDirectPrefs.setForceSoftwareVolume(context, enabled)
+    }
+
+    fun setUsbVolumeMode(mode: com.aelokia.music.playback.usb.UsbVolumeMode) = launchSettingsAction("update usb volume mode") {
+        com.aelokia.music.playback.usb.InternalDirectPrefs.setUsbVolumeMode(context, mode)
     }
 
     // ── Clarity output preset + spatial bypass ──
