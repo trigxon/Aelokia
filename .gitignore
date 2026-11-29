@@ -77,10 +77,10 @@ credentials_backup*
 # Isolated git worktrees (never commit their contents)
 .worktrees/
 
-# Standalone Telemetry Repository (separated to standalone telemetry repo)
+# Standalone Telemetry Repository (separated to trigxon/Aelokia-Telemetry)
 aelokia-live/
 
-# Standalone Jam Sync Repository (separated to standalone jam-sync repo)
+# Standalone Jam Sync Repository (separated to trigxon/Aelokia-Jam)
 aelokia-jam/
 
 # Superpowers artifacts and documentation
@@ -97,3 +97,4 @@ reference apk/
 plan.md
 
 .agents/
+builds/

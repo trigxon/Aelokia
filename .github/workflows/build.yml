@@ -40,7 +40,7 @@ jobs:
       - name: Grant Gradle execute permission
         run: chmod +x gradlew
 
-      - name: Verify download and playback regressions
+      - name: Verify download, playback and scrobbler regressions
         run: >-
           ./gradlew :app:testDebugUnitTest
           --tests 'com.aelokia.music.data.download.YouTubeDownloadResolverTest'
@@ -54,6 +54,10 @@ jobs:
           --tests 'com.aelokia.music.playback.ChunkedRangeDataSourceTest'
           --tests 'com.aelokia.music.data.music.PlaybackCandidateRaceTest'
           --tests 'com.aelokia.music.playback.automix.*'
+          --tests 'com.aelokia.music.data.scrobbler.*'
+          --tests 'com.aelokia.music.data.repository.ScrobbleRepositoryTest'
+          --tests 'com.aelokia.music.data.backup.BackupScrobblerCredentialsTest'
+          --tests 'com.aelokia.music.ui.settings.SettingsClearAllDataTest'
           --stacktrace
 
       - name: Upload regression test results

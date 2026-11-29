@@ -149,7 +149,7 @@ class BetterLyricsApi @Inject constructor(
         }
         val request = Request.Builder()
             .url(builder.build())
-            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/clash-projects/aelokia)")
+            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/trigxon/Aelokia)")
             .header("Accept", "application/json")
             .get()
             .build()

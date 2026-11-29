@@ -6,10 +6,8 @@
         tools:overrideLibrary="com.decent.usbaudio" />
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.RECORD_AUDIO" />
-    <uses-feature
-        android:name="android.hardware.microphone"
-        android:required="false" />
+    <!-- In-app updates install the GitHub release APK through PackageInstaller. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -20,6 +18,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- Target audio playback and known music players without requiring QUERY_ALL_PACKAGES -->
     <queries>
         <intent>
@@ -53,6 +52,9 @@
         android:name="android.permission.RECEIVE_BOOT_COMPLETED"
         tools:node="remove" />
 
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false" />
     <uses-feature
         android:name="android.hardware.usb.host"
         android:required="false" />
@@ -114,7 +116,7 @@
                 <data android:scheme="aelokia" android:host="auth-callback" />
             </intent-filter>
 
-            <!-- Aelokia Jam deep links (aelokia://jam?code=... and aelokia://sync?code=...) -->
+            <!-- AELOKIA Jam deep links (aelokia://jam?code=... and aelokia://sync?code=...) -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -123,7 +125,7 @@
                 <data android:scheme="aelokia" android:host="sync" />
             </intent-filter>
 
-            <!-- Aelokia Jam web invite deep links (https://jam.clashgram.org/?code=...) -->
+            <!-- AELOKIA Jam web invite deep links (https://jam.clashgram.org/?code=...) -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -393,6 +395,11 @@
                 <action android:name="com.aelokia.music.ACTION_RECONNECT_DOWNLOAD" />
             </intent-filter>
         </receiver>
+
+        <!-- Install status for in-app updates (explicit PendingIntent only). -->
+        <receiver
+            android:name=".data.update.UpdateInstallReceiver"
+            android:exported="false" />
 
         <!-- Retained for the Playlist module's M3U export (SAF/legacy write) -->
         <provider

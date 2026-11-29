@@ -280,10 +280,8 @@
   `app/src/main/java/com/aelokia/app/ui/feed/FeedPlaylistDetailViewModel.kt`
   `app/src/main/java/com/aelokia/app/data/ytmusic/YtMusicLibraryManager.kt`
 
-### Author: musaibbhat120605
 **Date:** September 16, 2026
 
-###Musaib Bhat will step down as the developer of Aelokia on 16 September 2026. His contributions have been invaluable, and his work will always remain a cornerstone for our community.
 
 #### Added
 - **SongPlayStatsEntity + SongPlayStatsDao** — local per-track listening stats (total play time, skip count, play count, last played).
@@ -300,7 +298,7 @@
 - `LocalTasteSuggestionEngine.run()` isn't called from any screen yet — integration notes are in the file itself (Feed's discover section or as a Last.fm fallback in `GenerateRepository`).
 
 ### Fixed
-- **Player state and cached track lost after leaving the app in the background with nothing playing.** (Fix by [@musaibbhat120605](https://github.com/musaibbhat120605))
+- **Player state and cached track lost after leaving the app in the background with nothing playing.**
 
   `MusicPlaybackService.onTaskRemoved()` unconditionally called
   `musicPlayer.stopAndClear()` whenever the task left Recents — even when
@@ -321,7 +319,7 @@
   `app/src/main/java/com/aelokia/app/playback/MusicPlaybackService.kt`,
   `app/src/main/java/com/aelokia/app/playback/MusicPlayer.kt`
 
-- **Songs silently disappearing from the Home listing during background polling.** (Fix by [@musaibbhat120605](https://github.com/musaibbhat120605))
+- **Songs silently disappearing from the Home listing during background polling.**
 
   `HomeViewModel`'s 12-second background refresh loop merged newly
   polled recent tracks with the existing in-memory history and then
@@ -383,8 +381,7 @@
   `app/src/main/java/com/aelokia/app/ui/navigation/AppRouteNavigator.kt`
   `app/src/main/java/com/aelokia/app/ui/navigation/NavGraph.kt`
 
-## 2026-09-02 — musaibbhat120605
-
+## 2026-09-02
 ### Fixed
 - **WebM/Opus downloads not showing metadata in external players/file managers.**
   `AudioTagWriter.embedIntoWebm()` previously appended the `Tags`/`Attachments`

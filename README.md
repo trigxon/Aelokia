@@ -6,6 +6,12 @@
 
 **Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.**
 
+<p align="center">
+  <a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="trigxon/Aelokia | FMHY" height="55" />
+  </a>
+</p>
+
 </div>
 
 ---

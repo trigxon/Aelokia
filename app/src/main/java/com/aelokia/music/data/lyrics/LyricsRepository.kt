@@ -116,7 +116,6 @@ fun providerForSource(source: String?): com.aelokia.music.data.local.LyricsProvi
         s.startsWith("qq karaoke") || s.startsWith("portato") -> com.aelokia.music.data.local.LyricsProvider.BETTER_LYRICS_PORTATO
         s.startsWith("kugou") -> com.aelokia.music.data.local.LyricsProvider.KUGOU
         s.startsWith("syllable-sync") || s.startsWith("bini") -> com.aelokia.music.data.local.LyricsProvider.BINI_LYRICS
-        s.startsWith("video-match") || s.startsWith("simp") -> com.aelokia.music.data.local.LyricsProvider.SIMP_MUSIC
         s.startsWith("catalog") || s.startsWith("musixmatch") -> com.aelokia.music.data.local.LyricsProvider.MUSIXMATCH
         s.startsWith("lrclib") -> com.aelokia.music.data.local.LyricsProvider.LRCLIB
         s.startsWith("lyricsplus") -> com.aelokia.music.data.local.LyricsProvider.LYRICS_PLUS
@@ -140,7 +139,6 @@ class LyricsRepository @Inject constructor(
     private val aelokiaLyricsApi: AelokiaLyricsApi,
     private val biniApi: BiniLyricsApi,
     private val lrcRedLyricsApi: LrcRedLyricsApi,
-    private val simpMusicApi: SimpMusicLyricsApi,
     private val musixmatchApi: MusixmatchLyricsApi,
     private val lyricsPlusApi: LyricsPlusLyricsApi,
     private val unisonApi: UnisonLyricsApi,
@@ -545,9 +543,6 @@ class LyricsRepository @Inject constructor(
                     if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.KUGOU)) {
                         requests.add(async<LyricsResult.Success?> { fetchWordFromKugou(title, artist, durationSeconds) })
                     }
-                    if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.SIMP_MUSIC)) {
-                        requests.add(async<LyricsResult.Success?> { fetchWordFromSimpMusic(effectiveVideoId, durationSeconds) })
-                    }
                     if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.BETTER_LYRICS_PORTATO)) {
                         requests.add(async<LyricsResult.Success?> { fetchWordFromPortato(title, artist, album, durationSeconds) })
                     }
@@ -777,8 +772,6 @@ class LyricsRepository @Inject constructor(
             fetchWordFromBetterLyrics(title, artist, album, durationSeconds)
         com.aelokia.music.data.local.LyricsProvider.KUGOU ->
             fetchWordFromKugou(title, artist, durationSeconds)
-        com.aelokia.music.data.local.LyricsProvider.SIMP_MUSIC ->
-            fetchWordFromSimpMusic(videoId, durationSeconds)
         com.aelokia.music.data.local.LyricsProvider.MUSIXMATCH ->
             fetchWordFromMusixmatch(title, artist, durationSeconds)
         com.aelokia.music.data.local.LyricsProvider.BINI_LYRICS ->
@@ -921,31 +914,6 @@ class LyricsRepository @Inject constructor(
                 isInstrumental = false,
                 source = if (hasWordTiming) "Syllable-Sync (Word-Sync)" else "Syllable-Sync (Line-Sync)",
             )
-        } catch (cancellation: kotlinx.coroutines.CancellationException) {
-            throw cancellation
-        } catch (_: Exception) {
-        }
-        return null
-    }
-
-    private suspend fun fetchWordFromSimpMusic(
-        videoId: String?,
-        durationSeconds: Int?,
-    ): LyricsResult.Success? {
-        try {
-            val lines = simpMusicApi.fetchLyrics(videoId, durationSeconds)
-            if (!lines.isNullOrEmpty()) {
-                if (!plausibleDuration(lines, durationSeconds)) return null
-                val hasWordTiming = lines.any { it.hasSyllables }
-                return LyricsResult.Success(
-                    lines = lines,
-                    isSynced = true,
-                    isWordSynced = hasWordTiming,
-                    plainLyrics = lines.joinToString("\n") { it.text },
-                    isInstrumental = false,
-                    source = if (hasWordTiming) "Video-Match (Word-Sync)" else "Video-Match (Line-Sync)",
-                )
-            }
         } catch (cancellation: kotlinx.coroutines.CancellationException) {
             throw cancellation
         } catch (_: Exception) {

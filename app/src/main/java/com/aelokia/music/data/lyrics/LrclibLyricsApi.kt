@@ -102,7 +102,7 @@ class LrclibLyricsApi @Inject constructor(
 
         val request = Request.Builder()
             .url(urlBuilder.build())
-            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/clash-projects/aelokia)")
+            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/trigxon/Aelokia)")
             .build()
 
         return try {
@@ -129,7 +129,7 @@ class LrclibLyricsApi @Inject constructor(
 
         val request = Request.Builder()
             .url(urlBuilder.build())
-            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/clash-projects/aelokia)")
+            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/trigxon/Aelokia)")
             .build()
 
         return try {

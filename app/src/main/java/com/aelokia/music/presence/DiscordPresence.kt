@@ -87,7 +87,7 @@ object DiscordPresence {
      * Repo the card's buttons open — this Android project, so "Get Aelokia"
      * lands on the native build.
      */
-    const val PROJECT_URL = "https://github.com/Clash-Projects/Aelokia-Native"
+    const val PROJECT_URL = "https://github.com/trigxon/Aelokia"
     const val RELEASES_URL = "$PROJECT_URL/releases"
     const val DEFAULT_BUTTON_1 = "Listen On Aelokia"
     const val DEFAULT_BUTTON_2 = "Get Aelokia"
@@ -120,7 +120,7 @@ object DiscordPresence {
      * upload is required.
      */
     const val DISCORD_LOGO_URL =
-        "https://raw.githubusercontent.com/Clash-Projects/Aelokia-Native/main/assets/aelokia_logo.png"
+        "https://raw.githubusercontent.com/trigxon/Aelokia/main/assets/aelokia_logo.png"
 
     /** 2 = "Listening to". */
     const val TYPE_LISTENING = 2
@@ -295,15 +295,24 @@ object DiscordPresence {
         val album = track.album?.trim().orEmpty()
         val videoId = track.videoId?.trim().orEmpty()
         val quality = qualityLine(state)
+        val baseState = stateLine(track.artist, track.album, quality)
+        val displayState = if (playing) baseState else clip("Paused \u00B7 $baseState", MAX_STATE)
         // The desktop card keeps the subtitle for the artist and parks the
         // audio-format line in the brand badge's tooltip.
-        val smallText = clip(if (quality.isEmpty()) "AELOKIA" else "AELOKIA \u00B7 $quality")
+        val smallText = clip(
+            when {
+                !playing && quality.isEmpty() -> "AELOKIA \u00B7 Paused"
+                !playing -> "AELOKIA \u00B7 Paused \u00B7 $quality"
+                quality.isEmpty() -> "AELOKIA"
+                else -> "AELOKIA \u00B7 $quality"
+            },
+        )
 
         return buildJsonObject {
             put("type", TYPE_LISTENING)
             put("name", activityName(title))
             put("details", title)
-            put("state", stateLine(track.artist, track.album, quality))
+            put("state", displayState)
             timestamps?.let { put("timestamps", it) }
             put("assets", buildJsonObject {
                 put("large_image", largeImage(track.artworkUrl))

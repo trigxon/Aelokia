@@ -54,7 +54,7 @@ data class ThemeUiState(
     /** Experimental liquid-glass materials (Settings → Experimental). When
      *  true, container roles in [colorScheme] are semi-translucent and the
      *  chrome surfaces get specular glass dressing. */
-    val liquidGlass: Boolean = true,
+    val liquidGlass: Boolean = false,
     val md3NavBar: Boolean = false,
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures (Settings toggle). */
@@ -66,6 +66,7 @@ data class ThemeUiState(
     val isNowPlayingThemed: Boolean = false,
     /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val isAelokiaTheme: Boolean = false,
+    val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,
 )
 
@@ -222,14 +223,14 @@ class ThemeRepository @Inject constructor(
     }
 
     /** System wallpaper (Monet) schemes, or null before Android 12 / on ROMs without them. */
-    private fun systemDynamicSchemes(amoled: Boolean): Pair<ColorScheme, ColorScheme>? {
+    private fun systemDynamicSchemes(amoled: Boolean, useLegacyColors: Boolean): Pair<ColorScheme, ColorScheme>? {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return null
         return runCatching {
             val systemDark = androidx.compose.material3.dynamicDarkColorScheme(context)
-            val dark = if (amoled) {
-                Md3SchemeBuilder.applyAmoledTheme(systemDark)
-            } else {
-                Md3SchemeBuilder.applyDarkSurfaces(systemDark)
+            val dark = when {
+                amoled -> Md3SchemeBuilder.applyAmoledTheme(systemDark)
+                useLegacyColors -> systemDark
+                else -> Md3SchemeBuilder.applyDarkSurfaces(systemDark)
             }
             dark to androidx.compose.material3.dynamicLightColorScheme(context)
         }.getOrNull()
@@ -248,19 +249,20 @@ class ThemeRepository @Inject constructor(
         val isAmoled = prefs.amoled
         val isGlass = prefs.liquidGlass
         val isAelokia = prefs.aelokiaTheme
+        val useLegacy = prefs.useLegacyColors
         val nowPlayingActive = misc.dynamicNowPlayingEnabled && nowPlaying != null && !isAelokia
         // Real wallpaper Monet on S+. Built here (not only in AelokiaTheme)
         // so widgets and the media notification use the same colors as the UI.
-        val systemDynamic = if (prefs.accentMode == AccentMode.DYNAMIC && !isAelokia) systemDynamicSchemes(isAmoled) else null
+        val systemDynamic = if (prefs.accentMode == AccentMode.DYNAMIC && !isAelokia) systemDynamicSchemes(isAmoled, useLegacy) else null
         val (baseDark, baseLight) = when {
             isAelokia -> {
-                val dark = Md3SchemeBuilder.buildAelokiaDarkScheme(isAmoled, isGlass)
+                val dark = Md3SchemeBuilder.buildAelokiaDarkScheme(isAmoled, isGlass, useLegacy)
                 val light = Md3SchemeBuilder.buildAelokiaLightScheme(isGlass)
                 dark to light
             }
             systemDynamic != null -> systemDynamic
             prefs.accentMode == AccentMode.MONOCHROME -> {
-                val dark = Md3SchemeBuilder.buildMonochromeDarkScheme(isAmoled, isGlass)
+                val dark = Md3SchemeBuilder.buildMonochromeDarkScheme(isAmoled, isGlass, useLegacy)
                 val light = Md3SchemeBuilder.buildMonochromeLightScheme(isGlass)
                 dark to light
             }
@@ -271,12 +273,12 @@ class ThemeRepository @Inject constructor(
                 // and cold-start frames already show the wallpaper accent
                 // instead of the default red or monochrome.
                 val seed = dynamic ?: getSystemWallpaperColorHex() ?: prefs.accentColor
-                val dark = Md3SchemeBuilder.buildDarkScheme(seed, isAmoled, isGlass)
+                val dark = Md3SchemeBuilder.buildDarkScheme(seed, isAmoled, isGlass, useLegacy)
                 val light = Md3SchemeBuilder.buildLightScheme(seed, isGlass)
                 dark to light
             }
             else -> {
-                val dark = Md3SchemeBuilder.buildDarkScheme(prefs.accentColor, isAmoled, isGlass)
+                val dark = Md3SchemeBuilder.buildDarkScheme(prefs.accentColor, isAmoled, isGlass, useLegacy)
                 val light = Md3SchemeBuilder.buildLightScheme(prefs.accentColor, isGlass)
                 dark to light
             }
@@ -284,7 +286,7 @@ class ThemeRepository @Inject constructor(
         // The cover owns the palette while there is one: blended 40% into the
         // wallpaper theme and muted, every song ended up the same generic tint.
         val (darkScheme, lightScheme) = if (nowPlayingActive) {
-            Md3SchemeBuilder.buildArtworkSchemes(nowPlaying!!.seed, nowPlaying.second, isAmoled)
+            Md3SchemeBuilder.buildArtworkSchemes(nowPlaying!!.seed, nowPlaying.second, isAmoled, useLegacy)
         } else {
             baseDark to baseLight
         }
@@ -304,24 +306,26 @@ class ThemeRepository @Inject constructor(
             uiHaptics = prefs.uiHaptics,
             isNowPlayingThemed = nowPlayingActive,
             isAelokiaTheme = isAelokia,
+            useLegacyColors = useLegacy,
             appIcon = prefs.appIcon,
         )
     }.stateIn(
         applicationScope,
         SharingStarted.Eagerly,
         ThemeUiState(
-            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#E03030", false, true),
-            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#E03030", true),
+            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
+            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#006B58", false),
             themeMode = ThemeMode.SYSTEM,
-            colorScheme = Md3SchemeBuilder.buildDarkScheme("#E03030", false, true),
+            colorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
             amoled = false,
-            mode = AccentMode.MANUAL,
-            accentColorHex = "#E03030",
+            mode = AccentMode.DYNAMIC,
+            accentColorHex = "#006B58",
             useCustomFont = true,
-            liquidGlass = true,
+            liquidGlass = false,
             md3NavBar = false,
             hideNavTabs = false,
             isAelokiaTheme = false,
+            useLegacyColors = true,
             appIcon = AppIcon.DEFAULT,
         ),
     )
@@ -331,6 +335,8 @@ class ThemeRepository @Inject constructor(
     }
 
     suspend fun setAelokiaTheme(enabled: Boolean) = themePreferences.setAelokiaTheme(enabled)
+
+    suspend fun setLegacyColors(enabled: Boolean) = themePreferences.setLegacyColors(enabled)
 
     suspend fun setAppIcon(icon: AppIcon) {
         themePreferences.setAppIcon(icon)
