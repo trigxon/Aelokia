@@ -57,13 +57,15 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.repeatOnLifecycle
 import com.aelokia.music.R
 import com.aelokia.music.data.local.CacheStoragePolicy
 import com.aelokia.music.data.local.db.DownloadedTrackEntity
 import com.aelokia.music.ui.player.MiniPlayerAwareSnackbarHost
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.isActive
 import java.text.DateFormat
 import java.util.Date
 
@@ -122,10 +124,13 @@ fun StorageScreen(
             }
         }
     }
+    val lifecycleOwner = LocalLifecycleOwner.current
     LaunchedEffect(viewModel) {
-        while (isActive) {
-            delay(1_500)
-            viewModel.refreshCacheUsage()
+        lifecycleOwner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            while (true) {
+                delay(1_500)
+                viewModel.refreshCacheUsage()
+            }
         }
     }
 

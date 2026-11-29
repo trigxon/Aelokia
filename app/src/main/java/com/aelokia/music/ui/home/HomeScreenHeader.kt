@@ -67,6 +67,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveHeader
 import com.aelokia.music.ui.common.HeaderActionIcon
+import com.aelokia.music.ui.common.LocalAmbientAnimationsActive
 import com.aelokia.music.ui.common.safeHorizontalContentPadding
 import com.aelokia.music.ui.common.adaptiveContentWidth
 import com.aelokia.music.ui.common.TrackContextMenuSheet
@@ -185,7 +186,10 @@ internal fun HeaderRow(
 @Composable
 internal fun LiveListenTimer(viewModel: HomeViewModel) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-    val listenElapsedSeconds by viewModel.listenElapsedSeconds.collectAsStateWithLifecycle()
+    // Hidden (other tab, under the player) it would still recompose every second.
+    val listenElapsedSeconds = if (LocalAmbientAnimationsActive.current) {
+        viewModel.listenElapsedSeconds.collectAsStateWithLifecycle().value
+    } else 0
     val totalSeconds = (uiState.stats?.timerBaseSeconds ?: 0) + listenElapsedSeconds.toLong()
     val isPlaying = uiState.nowPlaying != null
 

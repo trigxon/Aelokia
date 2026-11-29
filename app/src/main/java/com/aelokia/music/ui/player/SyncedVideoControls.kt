@@ -137,6 +137,7 @@ import com.aelokia.music.data.video.extractYoutubeVideoId
 import com.aelokia.music.data.video.shouldPreloadVideo
 import com.aelokia.music.playback.MusicPlayer
 import com.aelokia.music.playback.PlayableTrack
+import com.aelokia.music.playback.PlaybackProgressState
 import com.aelokia.music.ui.common.EdgeToEdgeDialogWindow
 import com.aelokia.music.ui.common.ExpressiveLoadingIndicator
 import com.aelokia.music.ui.common.adaptiveContentWidth
@@ -286,8 +287,7 @@ internal fun VideoLinkInput(
 
 @Composable
 internal fun VideoTimelineRow(
-    currentPosition: Long,
-    durationMs: Long,
+    progress: () -> PlaybackProgressState,
     isUserScrubbing: Boolean,
     scrubProgress: Float,
     onScrubChange: (Float) -> Unit,
@@ -295,6 +295,9 @@ internal fun VideoTimelineRow(
     onToggleFullscreen: () -> Unit,
     isFullscreen: Boolean,
 ) {
+    // Read here, not by the caller: the whole video dialog recomposed on every progress tick.
+    val durationMs = progress().durationMs
+    val currentPosition = if (isUserScrubbing) (scrubProgress * durationMs).toLong() else progress().positionMs
     val durationSafe = durationMs.coerceAtLeast(1L)
     val sliderValue = if (isUserScrubbing) scrubProgress else (currentPosition.toFloat() / durationSafe).coerceIn(0f, 1f)
 

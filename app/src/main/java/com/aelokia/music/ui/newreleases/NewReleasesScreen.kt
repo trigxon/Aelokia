@@ -4,9 +4,7 @@ import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -78,6 +76,7 @@ import com.aelokia.music.ui.common.TrackMenuTarget
 import com.aelokia.music.ui.common.adaptiveContentWidth
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.groupShape
+import com.aelokia.music.ui.common.rememberAmbientFloat
 import com.aelokia.music.ui.common.safeDrawingBottomPadding
 import com.aelokia.music.ui.common.safeHorizontalContentPadding
 import com.aelokia.music.ui.player.LocalMiniPlayerScrollClearance
@@ -446,8 +445,7 @@ private fun shimmerBrush(): () -> Brush {
         MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = 0.9f),
         MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = 0.5f),
     )
-    val transition = rememberInfiniteTransition(label = "shimmerTransition")
-    val translateAnim = transition.animateFloat(
+    val translateAnim = rememberAmbientFloat(
         initialValue = 0f,
         targetValue = 1200f,
         animationSpec = infiniteRepeatable(
