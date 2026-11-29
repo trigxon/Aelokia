@@ -249,7 +249,7 @@ class ThemeRepository @Inject constructor(
         val isAmoled = prefs.amoled
         val isGlass = prefs.liquidGlass
         val isAelokia = prefs.aelokiaTheme
-        val useLegacy = prefs.useLegacyColors
+        val useLegacy = true
         val nowPlayingActive = misc.dynamicNowPlayingEnabled && nowPlaying != null && !isAelokia
         // Real wallpaper Monet on S+. Built here (not only in AelokiaTheme)
         // so widgets and the media notification use the same colors as the UI.

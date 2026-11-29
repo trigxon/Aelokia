@@ -874,6 +874,26 @@ class SettingsViewModel @Inject constructor(
     fun setRotatingBackgroundEnabled(enabled: Boolean) = launchSettingsAction("update rotating background") {
         settingsPreferences.setRotatingBackgroundEnabled(enabled)
     }
+    fun setNowPlayingBackgroundStyle(style: com.aelokia.music.data.local.NowPlayingBackgroundStyle) =
+        launchSettingsAction("update now playing background") {
+            settingsPreferences.setNowPlayingBackgroundStyle(style)
+        }
+    fun setNowPlayingMonetMode(mode: com.aelokia.music.data.local.NowPlayingMonetMode) =
+        launchSettingsAction("update now playing monet color") {
+            settingsPreferences.setNowPlayingMonetMode(mode)
+        }
+    fun setNowPlayingMonetColorHex(hex: String) =
+        launchSettingsAction("update now playing custom monet color") {
+            settingsPreferences.setNowPlayingMonetColorHex(hex)
+        }
+    fun setLyricsStyle(style: com.aelokia.music.ui.player.LyricsStyle) =
+        launchSettingsAction("update lyrics style") {
+            settingsPreferences.setLyricsStyle(style)
+        }
+    fun setLyricsCentered(centered: Boolean) =
+        launchSettingsAction("update lyrics alignment") {
+            settingsPreferences.setLyricsCentered(centered)
+        }
     fun setLyricsRotatingBackgroundEnabled(enabled: Boolean) = launchSettingsAction("update lyrics rotating background") {
         settingsPreferences.setLyricsRotatingBackgroundEnabled(enabled)
     }
