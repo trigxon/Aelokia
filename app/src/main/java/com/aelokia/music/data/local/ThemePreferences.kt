@@ -46,7 +46,7 @@ data class ThemePrefs(
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures across the app. */
     val uiHaptics: Boolean = true,
-    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
+    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#8B5CF6 & #0A060F). */
     val aelokiaTheme: Boolean = false,
     val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,
@@ -140,8 +140,8 @@ class ThemePreferences @Inject constructor(
         dataStore.edit {
             it[Keys.AELOKIA_THEME] = enabled
             if (enabled) {
-                it[Keys.ACCENT_COLOR] = "#C9FB00"
-                it[Keys.ACCENT_LIGHT] = "#C9FB00"
+                it[Keys.ACCENT_COLOR] = "#8B5CF6"
+                it[Keys.ACCENT_LIGHT] = "#8B5CF6"
                 it[Keys.ACCENT_MODE] = AccentMode.MANUAL.storageValue
             }
         }

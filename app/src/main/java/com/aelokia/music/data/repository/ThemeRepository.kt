@@ -64,7 +64,7 @@ data class ThemeUiState(
      *  (wallpaper) only takes over when no now-playing color is active:
      *  now-playing wins, wallpaper-dynamic is next, manual/mono last. */
     val isNowPlayingThemed: Boolean = false,
-    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
+    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#8B5CF6 & #0A060F). */
     val isAelokiaTheme: Boolean = false,
     val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,
@@ -297,7 +297,7 @@ class ThemeRepository @Inject constructor(
             colorScheme = darkScheme,
             amoled = isAmoled,
             mode = prefs.accentMode,
-            accentColorHex = if (isAelokia) "#C9FB00" else prefs.accentColor,
+            accentColorHex = if (isAelokia) "#8B5CF6" else prefs.accentColor,
             useCustomFont = misc.useCustomFont,
             useBoldFont = misc.useBoldFont,
             liquidGlass = isGlass,

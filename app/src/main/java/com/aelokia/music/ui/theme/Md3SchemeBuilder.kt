@@ -294,30 +294,32 @@ object Md3SchemeBuilder {
         @Suppress("UNUSED_PARAMETER") liquidGlass: Boolean = false,
         useLegacyColors: Boolean = false,
     ): ColorScheme {
-        val brandLime = Color(0xFFC9FB00)
-        val darkTeal = Color(0xFF012226)
-        val deepTeal = Color(0xFF01181B)
+        // Palette from the chosen brand logo (violet gradient mark on near-black).
+        val brandViolet = Color(0xFF8B5CF6)
+        val brandLavender = Color(0xFFC9A0F0)
+        val nightInk = Color(0xFF0A060F)
+        val deepInk = Color(0xFF0D0812)
 
-        val backgroundCol = if (amoled) Color.Black else deepTeal
-        val surfaceCol = if (amoled) Color.Black else darkTeal
-        val surfaceLowCol = if (amoled) Color.Black else Color(0xFF011E22)
-        val surfaceLowestCol = if (amoled) Color.Black else Color(0xFF001214)
+        val backgroundCol = if (amoled) Color.Black else deepInk
+        val surfaceCol = if (amoled) Color.Black else nightInk
+        val surfaceLowCol = if (amoled) Color.Black else Color(0xFF0B0710)
+        val surfaceLowestCol = if (amoled) Color.Black else Color(0xFF080509)
 
         return darkColorScheme(
-            primary = brandLime,
-            onPrimary = darkTeal,
-            primaryContainer = Color(0xFF063E45),
-            onPrimaryContainer = Color(0xFFD6FF38),
+            primary = brandViolet,
+            onPrimary = Color(0xFF140825),
+            primaryContainer = Color(0xFF3A2670),
+            onPrimaryContainer = brandLavender,
 
-            secondary = Color(0xFF38E5B7),
-            onSecondary = darkTeal,
-            secondaryContainer = Color(0xFF06474F),
-            onSecondaryContainer = Color(0xFF67F8D8),
+            secondary = Color(0xFF9B7BD8),
+            onSecondary = nightInk,
+            secondaryContainer = Color(0xFF2A1B4E),
+            onSecondaryContainer = Color(0xFFD8C4F5),
 
-            tertiary = Color(0xFFA6FF38),
-            onTertiary = Color(0xFF1B3800),
-            tertiaryContainer = Color(0xFF0C464C),
-            onTertiaryContainer = brandLime,
+            tertiary = brandLavender,
+            onTertiary = Color(0xFF1B0F30),
+            tertiaryContainer = Color(0xFF3B2264),
+            onTertiaryContainer = brandViolet,
 
             error = Color(0xFFFFB4AB),
             errorContainer = Color(0xFF93000A),
@@ -325,23 +327,23 @@ object Md3SchemeBuilder {
             onError = Color(0xFF690005),
 
             background = backgroundCol,
-            onBackground = Color(0xFFE4F8F8),
+            onBackground = Color(0xFFEAE2F8),
             surface = surfaceCol,
-            onSurface = Color(0xFFE4F8F8),
-            surfaceContainer = if (amoled) AmoledSurfaceContainer else Color(0xFF02272C),
-            surfaceContainerHigh = if (amoled) AmoledSurfaceContainerHigh else Color(0xFF04333A),
-            surfaceContainerHighest = if (amoled) AmoledSurfaceContainerHighest else Color(0xFF073F47),
+            onSurface = Color(0xFFEAE2F8),
+            surfaceContainer = if (amoled) AmoledSurfaceContainer else Color(0xFF150E22),
+            surfaceContainerHigh = if (amoled) AmoledSurfaceContainerHigh else Color(0xFF1D1530),
+            surfaceContainerHighest = if (amoled) AmoledSurfaceContainerHighest else Color(0xFF261C42),
             surfaceContainerLow = surfaceLowCol,
             surfaceContainerLowest = surfaceLowestCol,
-            surfaceVariant = if (amoled) AmoledSurfaceVariant else Color(0xFF063B42),
-            onSurfaceVariant = Color(0xFFA1CACE),
+            surfaceVariant = if (amoled) AmoledSurfaceVariant else Color(0xFF201839),
+            onSurfaceVariant = Color(0xFFBBA8E0),
 
-            outline = Color(0xFF23656E),
-            outlineVariant = Color(0xFF0A444C),
+            outline = Color(0xFF5C4A8A),
+            outlineVariant = Color(0xFF2E234F),
 
-            inverseSurface = Color(0xFFE4F8F8),
-            inverseOnSurface = darkTeal,
-            inversePrimary = Color(0xFF486300),
+            inverseSurface = Color(0xFFEAE2F8),
+            inverseOnSurface = nightInk,
+            inversePrimary = Color(0xFF3D2E63),
             scrim = Color.Black,
         )
     }
@@ -350,48 +352,49 @@ object Md3SchemeBuilder {
      * Aelokia Signature Light Scheme built around the official app logo colors.
      */
     fun buildAelokiaLightScheme(@Suppress("UNUSED_PARAMETER") liquidGlass: Boolean = false): ColorScheme {
-        val brandLime = Color(0xFFC9FB00)
-        val darkTeal = Color(0xFF012226)
+        // Palette from the chosen brand logo (violet gradient mark on near-black).
+        val brandViolet = Color(0xFF6D3FC4)
+        val nightInk = Color(0xFF17102A)
 
         return lightColorScheme(
-            primary = Color(0xFF486300),
+            primary = brandViolet,
             onPrimary = Color.White,
-            primaryContainer = Color(0xFFE0FE5B),
-            onPrimaryContainer = darkTeal,
+            primaryContainer = Color(0xFFE7DCF9),
+            onPrimaryContainer = nightInk,
 
-            secondary = Color(0xFF014D56),
+            secondary = Color(0xFF584292),
             onSecondary = Color.White,
-            secondaryContainer = Color(0xFF9FF2E2),
-            onSecondaryContainer = darkTeal,
+            secondaryContainer = Color(0xFFDCCFF6),
+            onSecondaryContainer = nightInk,
 
-            tertiary = Color(0xFF2C6855),
+            tertiary = Color(0xFF7A5BC0),
             onTertiary = Color.White,
-            tertiaryContainer = Color(0xFFB8F9A5),
-            onTertiaryContainer = Color(0xFF0E3800),
+            tertiaryContainer = Color(0xFFEFE4FF),
+            onTertiaryContainer = nightInk,
 
             error = Color(0xFFBA1A1A),
             errorContainer = Color(0xFFFFDAD6),
             onErrorContainer = Color(0xFF410002),
             onError = Color.White,
 
-            background = Color(0xFFF2FBF7),
-            onBackground = darkTeal,
-            surface = Color(0xFFF2FBF7),
-            onSurface = darkTeal,
-            surfaceContainer = Color(0xFFE0F1EC),
-            surfaceContainerHigh = Color(0xFFD6EAE5),
-            surfaceContainerHighest = Color(0xFFCCE4DE),
-            surfaceContainerLow = Color(0xFFEAF6F2),
+            background = Color(0xFFFAF7FF),
+            onBackground = nightInk,
+            surface = Color(0xFFFAF7FF),
+            onSurface = nightInk,
+            surfaceContainer = Color(0xFFF0EAF8),
+            surfaceContainerHigh = Color(0xFFEAE2F2),
+            surfaceContainerHighest = Color(0xFFE4DBEC),
+            surfaceContainerLow = Color(0xFFF5F0FB),
             surfaceContainerLowest = Color.White,
-            surfaceVariant = Color(0xFFD6ECE8),
-            onSurfaceVariant = Color(0xFF1E464B),
+            surfaceVariant = Color(0xFFE6E0F0),
+            onSurfaceVariant = Color(0xFF2A2140),
 
-            outline = Color(0xFF5A8E89),
-            outlineVariant = Color(0xFFB0D5D0),
+            outline = Color(0xFF7B6D96),
+            outlineVariant = Color(0xFFC6BCD8),
 
-            inverseSurface = darkTeal,
-            inverseOnSurface = Color(0xFFE4F8F8),
-            inversePrimary = brandLime,
+            inverseSurface = nightInk,
+            inverseOnSurface = Color(0xFFEAE2F8),
+            inversePrimary = Color(0xFFC9A0F0),
             scrim = Color.Black,
         )
     }

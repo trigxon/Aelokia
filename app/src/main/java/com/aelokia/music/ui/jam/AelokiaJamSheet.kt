@@ -121,8 +121,8 @@ fun AelokiaJamSheet(
     val context = LocalContext.current
 
     val isDark = com.aelokia.music.ui.theme.LocalIsDarkTheme.current
-    val LimeAccent = if (isDark) Color(0xFFC9FB00) else Color(0xFF2E6B12)
-    val DarkTeal = if (isDark) Color(0xFF012226) else Color.White
+    val LimeAccent = if (isDark) Color(0xFF8B5CF6) else Color(0xFF584292)
+    val DarkTeal = if (isDark) Color(0xFF0A060F) else Color.White
 
     var selectedTabIndex by remember { mutableIntStateOf(0) }
     var chatInputText by remember { mutableStateOf("") }
