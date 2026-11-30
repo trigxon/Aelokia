@@ -47,6 +47,7 @@ import com.aelokia.music.playback.InternalDirectStream
 import com.aelokia.music.playback.InternalRoute
 import com.aelokia.music.playback.SignalPathReport
 import com.aelokia.music.playback.internalFailureDetail
+import com.aelokia.music.playback.signalMode
 import com.aelokia.music.ui.theme.LiquidGlassPreset
 import com.aelokia.music.ui.theme.LocalLiquidGlass
 import com.aelokia.music.ui.theme.LocalLiquidGlassOverlayBackdrop
@@ -546,13 +547,7 @@ private fun VerdictPill(report: SignalPathReport) {
         report.clockFallbackResampled -> Color(0xFFFFB74D)
         else -> MaterialTheme.colorScheme.onSurfaceVariant
     }
-    val text = when {
-        report.bitPerfect -> stringResource(R.string.signal_bit_perfect)
-        report.directToHal && report.parametricEqActive -> stringResource(R.string.signal_direct_eq)
-        report.directToHal -> stringResource(R.string.signal_direct_hal)
-        report.clockFallbackResampled && !report.internalDirectActive -> stringResource(R.string.signal_resampled_dac)
-        else -> stringResource(R.string.signal_check_path)
-    }
+    val text = stringResource(signalMode(report).labelRes)
     Box(
         modifier = Modifier
             .clip(RoundedCornerShape(10.dp))
