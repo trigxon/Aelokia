@@ -2749,6 +2749,17 @@ class MusicPlayer @Inject constructor(
         }
 
         applicationScope.launch {
+            com.aelokia.music.playback.usb.InternalDirectPrefs.qualcommDirectFlow(appContext).collect { enabled ->
+                internalDirectOutput.setExperimentalQualcommDirect(enabled)
+                audioSinks.forEach { sink -> runCatching { sink.retryInternalDirect() } }
+                onMain {
+                    applyDacRoutingFor(currentSourceRateHz())
+                    updateSignalPath()
+                }
+            }
+        }
+
+        applicationScope.launch {
             com.aelokia.music.playback.usb.InternalDirectPrefs.usbVolumeModeFlow(appContext).collect { mode ->
                 exclusiveUsbOutput.setForceSoftwareVolume(mode == com.aelokia.music.playback.usb.UsbVolumeMode.SOFTWARE)
                 exclusiveUsbOutput.setFixedBitPerfectVolume(mode == com.aelokia.music.playback.usb.UsbVolumeMode.FIXED)

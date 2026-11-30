@@ -439,6 +439,8 @@ fun SignalPathDialog(
                                 session.deviceRateHz,
                                 InternalDirectStream.labelOf(session.deviceEncoding),
                             ) + when {
+                                session.backend == com.aelokia.music.playback.InternalBackend.QUALCOMM_DIRECT ->
+                                    " • " + stringResource(R.string.signal_internal_backend_qualcomm_direct)
                                 session.backend == com.aelokia.music.playback.InternalBackend.DIRECT_TRACK ->
                                     " • " + stringResource(R.string.signal_internal_backend_direct)
                                 session.mmap -> " • MMAP"
