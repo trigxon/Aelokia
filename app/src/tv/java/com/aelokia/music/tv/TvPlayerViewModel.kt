@@ -2,6 +2,7 @@ package com.aelokia.music.tv
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import androidx.compose.runtime.staticCompositionLocalOf
 import com.aelokia.music.data.download.TrackDownloadManager
 import com.aelokia.music.data.local.SettingsPreferences
 import com.aelokia.music.data.playlist.TrackLikeController
@@ -10,6 +11,7 @@ import com.aelokia.music.playback.automix.api.AutoMixPreferences
 import com.aelokia.music.playback.automix.api.AutoMixSettings
 import com.aelokia.music.playback.automix.api.ThermalProfile
 import com.aelokia.music.playback.automix.api.TransitionDurationMode
+import com.aelokia.music.ui.player.PlayerViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -19,6 +21,8 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+
+internal val LocalTvPlayerViewModel = staticCompositionLocalOf<PlayerViewModel?> { null }
 
 @HiltViewModel
 class TvPlayerViewModel @Inject constructor(
