@@ -23,6 +23,7 @@
         android:icon="@drawable/tv_launcher_icon"
         android:roundIcon="@drawable/tv_launcher_icon"
         tools:replace="android:icon,android:roundIcon">
+        <meta-data android:name="com.aelokia.music.TV_BUILD" android:value="true" />
         <activity
             android:name="com.aelokia.music.tv.TvActivity"
             android:exported="true"
