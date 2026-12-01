@@ -131,12 +131,81 @@ class SettingsViewModel @Inject constructor(
     val playlistImportManager: com.aelokia.music.data.playlist.PlaylistImportManager,
     val innerTube: com.aelokia.music.data.music.InnerTubeMusicApi,
     val appUpdateManager: com.aelokia.music.data.update.AppUpdateManager,
+    val phoneWearableBridge: com.aelokia.music.sync.PhoneWearableBridge,
     private val spotifyPreferences: com.aelokia.music.data.spotify.SpotifyPreferences,
     private val autoMixPreferences: com.aelokia.music.playback.automix.api.AutoMixPreferences,
     @dagger.hilt.android.qualifiers.ApplicationContext private val context: android.content.Context,
 ) : ViewModel() {
 
     private val appContext: android.content.Context get() = context
+
+    val connectedWatches = phoneWearableBridge.connectedWatches
+    val watchLastSyncTimestamp = phoneWearableBridge.lastSyncTimestamp
+    val watchSyncedPlaylistIds = settingsPreferences.watchSyncedPlaylistIds
+
+    private val _availableWatchPlaylists = MutableStateFlow<List<com.aelokia.core.sync.WearPlaylistItem>>(emptyList())
+    val availableWatchPlaylists = _availableWatchPlaylists.asStateFlow()
+
+    fun loadAvailableWatchPlaylists() {
+        viewModelScope.launch {
+            _availableWatchPlaylists.value = phoneWearableBridge.getAvailableWatchPlaylists()
+        }
+    }
+
+    fun toggleWatchPlaylistSynced(playlistId: String) {
+        viewModelScope.launch {
+            val current = settingsPreferences.watchSyncedPlaylistIds.value.toMutableSet()
+            if (current.contains(playlistId)) {
+                current.remove(playlistId)
+            } else {
+                current.add(playlistId)
+            }
+            settingsPreferences.setWatchSyncedPlaylistIds(current)
+            phoneWearableBridge.pushSyncedPlaylistsToWatch()
+        }
+    }
+
+    fun setAllWatchPlaylistsSynced(playlistIds: Set<String>) {
+        viewModelScope.launch {
+            settingsPreferences.setWatchSyncedPlaylistIds(playlistIds)
+            val success = phoneWearableBridge.pushSyncedPlaylistsToWatch()
+            showToast(if (success) "Synced ${playlistIds.size} items to watch" else "Playlists saved; watch queued")
+        }
+    }
+    private val _watchStorageCap = MutableStateFlow(com.aelokia.core.sync.WearCachePreferences.CAP_500_MB)
+    val watchStorageCap = _watchStorageCap.asStateFlow()
+
+    fun setWatchStorageCap(capBytes: Long) {
+        _watchStorageCap.value = capBytes
+        viewModelScope.launch {
+            val success = phoneWearableBridge.setWatchStorageCap(capBytes)
+            val capMb = capBytes / 1_000_000L
+            showToast(if (success) "Watch cache limit set to $capMb MB" else "Watch not reachable; setting queued")
+        }
+    }
+
+    fun pingWatch(nodeId: String) {
+        viewModelScope.launch {
+            val success = phoneWearableBridge.sendPingToWatch(nodeId)
+            showToast(if (success) "Ping signal sent to watch!" else "Could not reach watch")
+        }
+    }
+
+    fun syncWatchNow() {
+        viewModelScope.launch {
+            val success = phoneWearableBridge.syncNow()
+            showToast(if (success) "Synced playback with Wear OS watch" else "Could not reach watch")
+        }
+    }
+
+    fun refreshWatches() {
+        viewModelScope.launch {
+            phoneWearableBridge.refreshConnectedWatches()
+            _availableWatchPlaylists.value = phoneWearableBridge.getAvailableWatchPlaylists()
+            phoneWearableBridge.pushSyncedPlaylistsToWatch()
+        }
+    }
+
 
     val authState: StateFlow<com.aelokia.music.data.model.AuthState> = authRepository.authState
     val updateInfo = appUpdateManager.updateInfo

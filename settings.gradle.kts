@@ -37,4 +37,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Aelokia"
 include(":app")
+include(":core")
+include(":wear")
 include(":audio:decent-usb-audio-driver")
