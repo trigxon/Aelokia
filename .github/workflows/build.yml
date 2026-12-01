@@ -150,11 +150,12 @@ jobs:
       - name: Grant Gradle execute permission
         run: chmod +x gradlew
 
-      - name: Verify TV remote media keys
+      - name: Verify TV playback and update regressions
         run: >-
           ./gradlew :app:testDebugUnitTest -PandroidTv=true
           --tests 'com.aelokia.music.tv.TvMediaKeysTest'
           --tests 'com.aelokia.music.tv.TvUpdateAssetTest'
+          --tests 'com.aelokia.music.tv.TvAutoMixPreferencesTest'
           --tests 'com.aelokia.music.data.update.AppUpdateManagerTest' --stacktrace
 
       - name: Upload TV test results
@@ -239,6 +240,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -noaudio
           script: |
             set -euo pipefail
+            trap 'adb logcat -d > tv-logcat.txt || true' EXIT
             adb install tv-apk/*.apk
             adb shell pm grant com.aelokia.music android.permission.READ_MEDIA_AUDIO
             adb shell pm grant com.aelokia.music android.permission.POST_NOTIFICATIONS || true
