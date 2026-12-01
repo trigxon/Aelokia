@@ -44,6 +44,7 @@ import com.aelokia.music.playback.auto.AndroidAutoBrowser
 import com.aelokia.music.playback.auto.loadAndroidAutoChildren
 import com.aelokia.music.playback.auto.playAndroidAutoMediaId
 import com.aelokia.music.playback.auto.playAndroidAutoSearch
+import com.aelokia.music.playback.auto.publishAndroidAutoSystemState
 import com.aelokia.music.R
 import com.aelokia.music.data.local.ScrobblerPreferences
 import com.aelokia.music.data.local.ScrobblerSettings
