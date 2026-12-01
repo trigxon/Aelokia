@@ -298,7 +298,8 @@ jobs:
       - name: Verify Wear protocol and synchronization
         run: >-
           ./gradlew :core:testDebugUnitTest --tests 'com.aelokia.core.sync.*'
-          :wear:testDebugUnitTest --tests 'com.aelokia.wear.sync.*' --stacktrace
+          :wear:testDebugUnitTest --tests 'com.aelokia.wear.sync.*'
+          --tests 'com.aelokia.wear.data.PlaylistPagesTest' --stacktrace
       - name: Verify phone companion synchronization
         run: ./gradlew :app:testDebugUnitTest --tests 'com.aelokia.music.sync.*' --stacktrace
       - name: Build signed companion and emulator test APKs
