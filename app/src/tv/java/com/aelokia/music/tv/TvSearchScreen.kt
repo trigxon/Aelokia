@@ -36,6 +36,7 @@ import com.aelokia.music.data.search.SearchTab
 import com.aelokia.music.ui.navigation.Screen
 import com.aelokia.music.ui.search.SearchStatus
 import com.aelokia.music.ui.search.SearchViewModel
+import com.aelokia.music.ui.search.toPlayableTrack
 
 @Composable
 fun TvSearchScreen(onNavigate: (String) -> Unit, viewModel: SearchViewModel = hiltViewModel()) {
@@ -105,6 +106,11 @@ fun TvSearchScreen(onNavigate: (String) -> Unit, viewModel: SearchViewModel = hi
                         SearchTab.PLAYLISTS -> result.entityId?.let { onNavigate(Screen.FeedPlaylistDetail.createRoute(it)) }
                         SearchTab.USERS -> onNavigate(Screen.FriendProfile.createRoute(result.name))
                         else -> { viewModel.playResult(result); onNavigate("tv_player") }
+                    }
+                }, trailing = {
+                    if ((state.tab == SearchTab.TRACKS || state.tab == SearchTab.LOCAL || state.tab == SearchTab.PODCASTS) &&
+                        result.entityId?.startsWith("offline_playlist:") != true) {
+                        TvTrackActionsButton(result.toPlayableTrack(podcast = state.tab == SearchTab.PODCASTS))
                     }
                 })
             }
