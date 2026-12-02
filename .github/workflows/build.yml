@@ -66,6 +66,7 @@ jobs:
           --tests 'com.aelokia.music.data.music.AwaitSharedStreamTest'
           --tests 'com.aelokia.music.data.music.YtMusicRecommendationsTest'
           --tests 'com.aelokia.music.ui.feed.*'
+          --tests 'com.aelokia.music.ui.home.*'
           --tests 'com.aelokia.music.data.repository.LocalStatsRepositoryTest'
           --tests 'com.aelokia.music.data.local.*'
           --tests 'com.aelokia.music.ui.stats.*'
