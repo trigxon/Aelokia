@@ -144,13 +144,22 @@ data class ListeningStagesData(
 
 @Immutable
 data class ListeningStatsUiState(
+    val selectedSource: com.aelokia.music.ui.home.HomeStatsSource = com.aelokia.music.ui.home.HomeStatsSource.LOCAL,
+    val sources: List<com.aelokia.music.ui.home.HomeStatsOption> = listOf(com.aelokia.music.ui.home.HomeStatsOption(com.aelokia.music.ui.home.HomeStatsSource.LOCAL)),
+    val scopeLabel: String = "",
+    val error: String? = null,
+    val activeDays: Int = 0,
+    val uniqueTracks: Int = 0,
+    val uniqueArtists: Int = 0,
+    val longestStreak: Int = 0,
     val isLoading: Boolean = true,
     val isRefreshing: Boolean = false,
     val selectedRange: StatsTimeRange = StatsTimeRange.ALL_TIME,
-    val selectedTimelineMetric: TimelineMetric = TimelineMetric.LISTENING_TIME,
+    val selectedTimelineMetric: TimelineMetric = TimelineMetric.PLAY_COUNT,
     val selectedCategory: CategoryFilter = CategoryFilter.SONG,
     val totalListeningLabel: String = "0m",
     val totalPlays: Int = 0,
+    val totalsAreLowerBounds: Boolean = false,
     val timelineBars: List<TimelineBar> = emptyList(),
     val peakSegmentName: String = "",
     val peakSegmentDuration: String = "",

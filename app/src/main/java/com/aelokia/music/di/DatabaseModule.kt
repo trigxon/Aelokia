@@ -335,6 +335,7 @@ object DatabaseModule {
                 migration12To13,
                 migration13To14,
                 migration14To15,
+                com.aelokia.music.data.local.db.LISTENING_HISTORY_MIGRATION,
             )
             .build()
 
@@ -360,6 +361,11 @@ object DatabaseModule {
     @Singleton
     fun provideSongPlayStatsDao(database: AppDatabase): com.aelokia.music.data.local.db.SongPlayStatsDao =
         database.songPlayStatsDao()
+
+    @Provides
+    @Singleton
+    fun provideListeningHistoryDao(database: AppDatabase): com.aelokia.music.data.local.db.ListeningHistoryDao =
+        database.listeningHistoryDao()
 
     @Provides
     @Singleton
