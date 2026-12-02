@@ -13,7 +13,6 @@ import com.aelokia.music.data.local.SessionPreferences
 import com.aelokia.music.data.local.SettingsPreferences
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.YouTubeMusicTrack
-import com.aelokia.music.data.repository.HomeRepository
 import com.aelokia.music.data.recommend.RecommendationRepository
 import com.aelokia.music.data.ytmusic.YtConnection
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
@@ -48,7 +47,6 @@ class FeedViewModelDiscoveryTest {
     private val innerTube: InnerTubeMusicApi = mockk(relaxed = true)
     private val recommendationRepository: RecommendationRepository = mockk(relaxed = true)
     private val ytAuth: YtMusicAuthManager = mockk(relaxed = true)
-    private val homeRepository: HomeRepository = mockk(relaxed = true)
     private val discoverRepository: DiscoverRepository = mockk(relaxed = true)
     private val genresRepository: GenresRepository = mockk(relaxed = true)
     private val songPlayStatsDao: SongPlayStatsDao = mockk(relaxed = true)
@@ -62,7 +60,6 @@ class FeedViewModelDiscoveryTest {
         coEvery { ytAuth.awaitLoadedConnection() } returns YtConnection()
         coEvery { sessionPreferences.session } returns MutableStateFlow(SessionData(username = "test_user"))
         coEvery { settingsPreferences.settings } returns MutableStateFlow(mockk(relaxed = true))
-        coEvery { homeRepository.fetchStats() } returns Result.failure(Exception("no stats"))
         coEvery { songPlayStatsDao.getAll() } returns emptyList()
     }
 
@@ -78,7 +75,7 @@ class FeedViewModelDiscoveryTest {
         coEvery { discoverRepository.nextBatch(8) } returns emptyList()
         val vm = FeedViewModel(
             context, feedRepository, sessionPreferences, settingsPreferences, musicPlayer, innerTube,
-            recommendationRepository, ytAuth, homeRepository, discoverRepository, genresRepository,
+            recommendationRepository, ytAuth, discoverRepository, genresRepository,
             songPlayStatsDao,
             previewQueueRepository,
         )
@@ -108,7 +105,6 @@ class FeedViewModelDiscoveryTest {
             innerTube,
             recommendationRepository,
             ytAuth,
-            homeRepository,
             discoverRepository,
             genresRepository,
             songPlayStatsDao,
@@ -132,7 +128,6 @@ class FeedViewModelDiscoveryTest {
             innerTube,
             recommendationRepository,
             ytAuth,
-            homeRepository,
             discoverRepository,
             genresRepository,
             songPlayStatsDao,

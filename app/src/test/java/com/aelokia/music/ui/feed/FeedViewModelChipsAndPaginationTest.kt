@@ -19,8 +19,6 @@ import com.aelokia.music.data.music.HomeShelf
 import com.aelokia.music.data.music.HomeShelfItem
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.YouTubeMusicTrack
-import com.aelokia.music.data.repository.HomeRepository
-import com.aelokia.music.data.repository.HomeStats
 import com.aelokia.music.data.recommend.RecommendationRepository
 import com.aelokia.music.data.ytmusic.YtConnection
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
@@ -58,7 +56,6 @@ class FeedViewModelChipsAndPaginationTest {
     private val innerTube: InnerTubeMusicApi = mockk(relaxed = true)
     private val recommendationRepository: RecommendationRepository = mockk(relaxed = true)
     private val ytAuth: YtMusicAuthManager = mockk(relaxed = true)
-    private val homeRepository: HomeRepository = mockk(relaxed = true)
     private val discoverRepository: DiscoverRepository = mockk(relaxed = true)
     private val genresRepository: GenresRepository = mockk(relaxed = true)
     private val songPlayStatsDao: SongPlayStatsDao = mockk(relaxed = true)
@@ -95,7 +92,6 @@ class FeedViewModelChipsAndPaginationTest {
         coEvery { sessionPreferences.session } returns MutableStateFlow(SessionData(username = "test_user"))
         coEvery { settingsPreferences.settings } returns MutableStateFlow(mockk(relaxed = true))
         coEvery { context.getString(any()) } returns "An error occurred"
-        coEvery { homeRepository.fetchStats() } returns Result.failure(Exception("no stats"))
         coEvery { songPlayStatsDao.getAll() } returns emptyList()
     }
 
@@ -114,7 +110,6 @@ class FeedViewModelChipsAndPaginationTest {
             innerTube,
             recommendationRepository,
             ytAuth,
-            homeRepository,
             discoverRepository,
             genresRepository,
             songPlayStatsDao,
@@ -355,19 +350,16 @@ class FeedViewModelChipsAndPaginationTest {
     }
 
     @Test
-    fun refreshFinishesWithoutWaitingForProfileStats() {
+    fun refreshFinishesAfterFeedArrives() {
         val feed = FeedData(nativeShelves = listOf(createShelf("Home", "video")))
-        val stats = CompletableDeferred<Result<HomeStats>>()
         coEvery { feedRepository.getCachedFeed(any(), any()) } returns feed
         coEvery { feedRepository.loadFeed(any(), any()) } returns feed
-        coEvery { homeRepository.fetchStats() } coAnswers { stats.await() }
 
         val vm = createViewModel()
         vm.refresh()
 
         assertThat(vm.uiState.value.feedData).isEqualTo(feed)
         assertThat(vm.uiState.value.isRefreshing).isFalse()
-        stats.complete(Result.failure(Exception("no stats")))
     }
 
     @Test
