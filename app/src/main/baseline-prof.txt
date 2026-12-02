@@ -10088,7 +10088,7 @@ SPLcom/aelokia/music/data/lyrics/LyricsRepository$Companion;-><init>()V
 SPLcom/aelokia/music/data/lyrics/LyricsRepository$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 SPLcom/aelokia/music/data/lyrics/LyricsRepository$isrcCache$1;-><init>()V
 SPLcom/aelokia/music/data/lyrics/LyricsRepository;-><clinit>()V
-SPLcom/aelokia/music/data/lyrics/LyricsRepository;-><init>(Landroid/content/Context;Lcom/aelokia/music/data/lyrics/BetterLyricsApi;Lcom/aelokia/music/data/lyrics/KugouLyricsApi;Lcom/aelokia/music/data/lyrics/LrclibLyricsApi;Lcom/aelokia/music/data/lyrics/AppleMusicLyricsApi;Lcom/aelokia/music/data/lyrics/AelokiaLyricsApi;Lcom/aelokia/music/data/lyrics/BiniLyricsApi;Lcom/aelokia/music/data/lyrics/LrcRedLyricsApi;Lcom/aelokia/music/data/lyrics/MusixmatchLyricsApi;Lcom/aelokia/music/data/lyrics/LyricsPlusLyricsApi;Lcom/aelokia/music/data/lyrics/UnisonLyricsApi;Lcom/aelokia/music/data/lyrics/YouTubeLyricsApi;Lcom/aelokia/music/data/lyrics/GeniusLyricsApi;Lcom/aelokia/music/data/lyrics/MegalobizLyricsApi;Lcom/aelokia/music/data/lyrics/SpotifyLyricsApi;Lcom/aelokia/music/data/local/SettingsPreferences;Ldagger/Lazy;)V
+SPLcom/aelokia/music/data/lyrics/LyricsRepository;-><init>(Landroid/content/Context;Lcom/aelokia/music/data/lyrics/BetterLyricsApi;Lcom/aelokia/music/data/lyrics/KugouLyricsApi;Lcom/aelokia/music/data/lyrics/LrclibLyricsApi;Lcom/aelokia/music/data/lyrics/AppleMusicLyricsApi;Lcom/aelokia/music/data/lyrics/AelokiaLyricsApi;Lcom/aelokia/music/data/lyrics/BiniLyricsApi;Lcom/aelokia/music/data/lyrics/LrcRedLyricsApi;Lcom/aelokia/music/data/lyrics/LyricsPlusLyricsApi;Lcom/aelokia/music/data/lyrics/UnisonLyricsApi;Lcom/aelokia/music/data/lyrics/YouTubeLyricsApi;Lcom/aelokia/music/data/lyrics/GeniusLyricsApi;Lcom/aelokia/music/data/lyrics/MegalobizLyricsApi;Lcom/aelokia/music/data/lyrics/SpotifyLyricsApi;Lcom/aelokia/music/data/local/SettingsPreferences;Ldagger/Lazy;)V
 SPLcom/aelokia/music/data/lyrics/LyricsRepository;->getKnownProviderStatuses(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Map;
 SPLcom/aelokia/music/data/lyrics/LyricsTranslation$$ExternalSyntheticLambda0;-><init>()V
 SPLcom/aelokia/music/data/lyrics/LyricsTranslation$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
@@ -10102,11 +10102,6 @@ SPLcom/aelokia/music/data/lyrics/MegalobizLyricsApi$Companion;-><init>()V
 SPLcom/aelokia/music/data/lyrics/MegalobizLyricsApi$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 SPLcom/aelokia/music/data/lyrics/MegalobizLyricsApi;-><clinit>()V
 SPLcom/aelokia/music/data/lyrics/MegalobizLyricsApi;-><init>(Lokhttp3/OkHttpClient;)V
-SPLcom/aelokia/music/data/lyrics/MusixmatchLyricsApi$$ExternalSyntheticLambda2;-><init>()V
-SPLcom/aelokia/music/data/lyrics/MusixmatchLyricsApi$$ExternalSyntheticLambda2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-SPLcom/aelokia/music/data/lyrics/MusixmatchLyricsApi;-><clinit>()V
-SPLcom/aelokia/music/data/lyrics/MusixmatchLyricsApi;-><init>(Lokhttp3/OkHttpClient;)V
-SPLcom/aelokia/music/data/lyrics/MusixmatchLyricsApi;->codec$lambda$0(Lkotlinx/serialization/json/JsonBuilder;)Lkotlin/Unit;
 SPLcom/aelokia/music/data/lyrics/SpotifyLyricsApi$$ExternalSyntheticLambda0;-><init>()V
 SPLcom/aelokia/music/data/lyrics/SpotifyLyricsApi$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 SPLcom/aelokia/music/data/lyrics/SpotifyLyricsApi;-><clinit>()V
@@ -21011,8 +21006,6 @@ Lcom/aelokia/music/data/lyrics/LyricsTranslation$recentTranslations$1;
 Lcom/aelokia/music/data/lyrics/LyricsTranslation;
 Lcom/aelokia/music/data/lyrics/MegalobizLyricsApi$Companion;
 Lcom/aelokia/music/data/lyrics/MegalobizLyricsApi;
-Lcom/aelokia/music/data/lyrics/MusixmatchLyricsApi$$ExternalSyntheticLambda2;
-Lcom/aelokia/music/data/lyrics/MusixmatchLyricsApi;
 Lcom/aelokia/music/data/lyrics/SpotifyLyricsApi$$ExternalSyntheticLambda0;
 Lcom/aelokia/music/data/lyrics/SpotifyLyricsApi;
 Lcom/aelokia/music/data/lyrics/UnisonLyricsApi$$ExternalSyntheticLambda0;
