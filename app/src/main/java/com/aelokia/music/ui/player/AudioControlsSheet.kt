@@ -355,6 +355,8 @@ internal fun AudioControlsSheet(
     onOpenEqualizer: () -> Unit = {},
     onOpenAutoEq: () -> Unit = {},
 ) {
+    val autoEqViewModel: com.aelokia.music.ui.settings.autoeq.AutoEqViewModel = hiltViewModel()
+    val autoEqEnabled by autoEqViewModel.enabled.collectAsStateWithLifecycle()
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val haptics = LocalHapticFeedback.current
     var isLocked by remember { mutableStateOf(true) }
@@ -686,7 +688,7 @@ internal fun AudioControlsSheet(
                     com.aelokia.music.ui.common.ConnectedButtonItem("Equalizer", Icons.Rounded.GraphicEq),
                     com.aelokia.music.ui.common.ConnectedButtonItem("Auto EQ", Icons.Rounded.Headphones),
                 ),
-                selectedIndex = -1,
+                selectedIndex = if (autoEqEnabled) 1 else -1,
                 onSelect = { selected ->
                     onDismiss()
                     if (selected == 0) onOpenEqualizer() else onOpenAutoEq()

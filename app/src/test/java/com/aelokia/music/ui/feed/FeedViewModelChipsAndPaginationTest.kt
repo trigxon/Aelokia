@@ -7,6 +7,7 @@ import com.aelokia.music.data.feed.FeedMix
 import com.aelokia.music.data.feed.FeedRepository
 import com.aelokia.music.data.generate.GeneratedTrack
 import com.aelokia.music.data.generate.GenresRepository
+import com.aelokia.music.data.generate.TasteProfileProvider
 import com.aelokia.music.data.local.db.RecommendationExclusionEntity
 import com.aelokia.music.data.local.SessionData
 import com.aelokia.music.data.local.SessionPreferences
@@ -59,6 +60,7 @@ class FeedViewModelChipsAndPaginationTest {
     private val discoverRepository: DiscoverRepository = mockk(relaxed = true)
     private val genresRepository: GenresRepository = mockk(relaxed = true)
     private val songPlayStatsDao: SongPlayStatsDao = mockk(relaxed = true)
+    private val tasteProfileProvider: TasteProfileProvider = mockk(relaxed = true)
     private val previewQueueRepository: com.aelokia.music.data.queue.PreviewQueueRepository = mockk(relaxed = true)
 
     private fun createShelf(title: String, videoId: String): HomeShelf {
@@ -113,6 +115,7 @@ class FeedViewModelChipsAndPaginationTest {
             discoverRepository,
             genresRepository,
             songPlayStatsDao,
+            tasteProfileProvider,
             previewQueueRepository,
         )
     }
