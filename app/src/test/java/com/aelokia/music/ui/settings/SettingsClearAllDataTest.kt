@@ -105,6 +105,7 @@ class SettingsClearAllDataTest {
         every { scrobblerPreferences.settings } returns MutableStateFlow(ScrobblerSettings())
         every { extraScrobblerPreferences.account(any()) } returns MutableStateFlow(com.aelokia.music.data.scrobbler.ScrobblerAccount())
         every { discordPresencePreferences.enabled } returns MutableStateFlow(true)
+        every { discordPresencePreferences.showWhenPaused } returns MutableStateFlow(false)
         every { equalizerPreferences.settings } returns MutableStateFlow(EqualizerSettings())
         every { loudnessPrefs.settings } returns MutableStateFlow(LoudnessSettings())
         every { ytAuthManager.connection } returns MutableStateFlow(YtConnection.DISCONNECTED)
