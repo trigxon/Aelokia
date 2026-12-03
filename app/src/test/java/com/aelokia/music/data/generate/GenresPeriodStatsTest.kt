@@ -3,7 +3,14 @@ package com.aelokia.music.data.generate
 import com.google.common.truth.Truth.assertThat
 import com.aelokia.music.data.local.SessionData
 import com.aelokia.music.data.local.SessionPreferences
+import com.aelokia.music.data.music.InnerTubeMusicApi
+import com.aelokia.music.data.repository.LocalStatsRepository
 import com.aelokia.music.data.repository.ViewingProfileState
+import com.aelokia.music.data.scrobbler.ExtraScrobblerPreferences
+import com.aelokia.music.data.scrobbler.ExtraService
+import com.aelokia.music.data.scrobbler.ExtraStatsRepository
+import com.aelokia.music.data.scrobbler.ListenBrainzClient
+import com.aelokia.music.data.scrobbler.ScrobblerAccount
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.every
@@ -31,8 +38,24 @@ class GenresPeriodStatsTest {
         recentTracksRaw = emptyList(), topArtistsRaw = listOf("All-time artist"), builtAtMillis = 0L,
         ytMusicFeedRaw = listOf(GeneratedTrack("Feed song", "Feed artist")),
     )
+    private val extraPrefs = mockk<ExtraScrobblerPreferences>(relaxed = true)
+    private val listenBrainzClient = mockk<ListenBrainzClient>(relaxed = true)
+    private val extraStatsRepository = mockk<ExtraStatsRepository>(relaxed = true)
+    private val localStatsRepository = mockk<LocalStatsRepository>(relaxed = true)
+    private val innerTube = mockk<InnerTubeMusicApi>(relaxed = true)
     private val repository by lazy {
-        GenresRepository(mockk(relaxed = true), preferences, generator, profiles, ViewingProfileState())
+        GenresRepository(
+            mockk(relaxed = true),
+            preferences,
+            generator,
+            profiles,
+            ViewingProfileState(),
+            extraPrefs,
+            listenBrainzClient,
+            extraStatsRepository,
+            localStatsRepository,
+            innerTube,
+        )
     }
 
     private fun json(raw: String) = Json.parseToJsonElement(raw).jsonObject
@@ -40,6 +63,13 @@ class GenresPeriodStatsTest {
     @Before
     fun setUp() {
         every { preferences.session } returns session
+        coEvery { extraPrefs.current(ExtraService.LISTENBRAINZ) } returns ScrobblerAccount()
+        coEvery { localStatsRepository.load() } returns LocalStatsRepository.LocalStats(
+            stats = com.aelokia.music.data.repository.HomeStats(),
+            topTracks = emptyList(),
+            topArtists = emptyList(),
+            topAlbums = emptyList(),
+        )
         coEvery { profiles.get(any()) } returns profile
         coEvery { generator.call(any()) } coAnswers {
             val params = firstArg<Map<String, String>>()
