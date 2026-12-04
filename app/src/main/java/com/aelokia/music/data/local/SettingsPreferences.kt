@@ -249,6 +249,8 @@ data class MiscSettings(
     val systemEffectsMode: Boolean = false,
     /** When true, shows floating button now playing instead of the bottom mini player card (Settings -> Experimental). */
     val buttonNowPlayingEnabled: Boolean = false,
+    /** Opt-in: show the active synced lyric line above the progress bar on Now Playing. */
+    val nowPlayingMiniLyricsEnabled: Boolean = false,
     /** When true, shows synced music video option in the Now Playing menu (Settings -> Experimental). On by default. */
     val musicVideoEnabled: Boolean = true,
     val musicVideoFullBleed: Boolean = false,
@@ -582,6 +584,7 @@ class SettingsPreferences @Inject constructor(
         val STORAGE_CACHE_LAST_CLEAR_FREED_BYTES = longPreferencesKey("ak_storage_cache_last_clear_freed_bytes")
         val SYSTEM_EFFECTS_MODE = booleanPreferencesKey("ak_system_effects_mode")
         val BUTTON_NOW_PLAYING_ENABLED = booleanPreferencesKey("ak_button_now_playing_enabled")
+        val NOW_PLAYING_MINI_LYRICS_ENABLED = booleanPreferencesKey("ak_now_playing_mini_lyrics_enabled")
         val MUSIC_VIDEO_ENABLED = booleanPreferencesKey("ak_music_video_enabled")
         val MUSIC_VIDEO_FULL_BLEED = booleanPreferencesKey("ak_music_video_full_bleed")
         val NOW_PLAYING_DESIGN = stringPreferencesKey("ak_now_playing_design")
@@ -669,6 +672,7 @@ class SettingsPreferences @Inject constructor(
                 downloadQuality = p.readSafely(Keys.DOWNLOAD_QUALITY)?.takeIf { it in DOWNLOAD_QUALITIES } ?: 27,
                 systemEffectsMode = p.readSafely(Keys.SYSTEM_EFFECTS_MODE) ?: false,
                 buttonNowPlayingEnabled = p.readSafely(Keys.BUTTON_NOW_PLAYING_ENABLED) ?: false,
+                nowPlayingMiniLyricsEnabled = p.readSafely(Keys.NOW_PLAYING_MINI_LYRICS_ENABLED) ?: false,
                 musicVideoEnabled = p.readSafely(Keys.MUSIC_VIDEO_ENABLED) ?: true,
                 musicVideoFullBleed = p.readSafely(Keys.MUSIC_VIDEO_FULL_BLEED) ?: false,
                 nowPlayingDesign = NowPlayingDesign.fromId(p.readSafely(Keys.NOW_PLAYING_DESIGN)),
@@ -1092,6 +1096,10 @@ class SettingsPreferences @Inject constructor(
 
     suspend fun setButtonNowPlayingEnabled(enabled: Boolean) {
         dataStore.edit { it[Keys.BUTTON_NOW_PLAYING_ENABLED] = enabled }
+    }
+
+    suspend fun setNowPlayingMiniLyricsEnabled(enabled: Boolean) {
+        dataStore.edit { it[Keys.NOW_PLAYING_MINI_LYRICS_ENABLED] = enabled }
     }
 
     suspend fun setStudioMasterClarity(enabled: Boolean) {
