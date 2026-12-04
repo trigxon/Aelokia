@@ -9,6 +9,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.wear.ambient.AmbientLifecycleObserver
 import com.aelokia.wear.WearApp
 import com.aelokia.wear.ui.theme.AelokiaWearTheme
@@ -35,7 +36,8 @@ class MainActivity : ComponentActivity() {
         lifecycle.addObserver(ambientObserver)
         setContent {
             val activeScreen = rememberSaveableStateHolder()
-            AelokiaWearTheme(artworkUrl = null) {
+            val playbackState by app.repository.activePlaybackState.collectAsStateWithLifecycle()
+            AelokiaWearTheme(artworkUrl = playbackState.artworkUrl) {
                 if (ambient) {
                     // A blank ambient surface prevents burn-in and needs no position timer.
                     Box(Modifier.fillMaxSize())
