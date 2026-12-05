@@ -5,7 +5,6 @@ import android.util.Log
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.SyncedVideoStreamBundle
 import com.aelokia.music.data.music.TextMatch
-import com.aelokia.music.data.music.YouTubeStreamExtractor
 import com.aelokia.music.data.music.isSameSongVideo
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
@@ -171,7 +170,6 @@ private const val NO_CONFIDENT_OFFSET = Long.MIN_VALUE
 @Singleton
 class SyncedVideoRepository @Inject constructor(
     private val innerTube: InnerTubeMusicApi,
-    private val streamExtractor: YouTubeStreamExtractor,
     private val http: OkHttpClient,
     @ApplicationContext private val appContext: Context,
 ) {
@@ -253,7 +251,8 @@ class SyncedVideoRepository @Inject constructor(
     }
 
     private suspend fun resolveBundle(videoId: String, avoidClientName: String?): SyncedVideoStreamBundle =
-        innerTube.resolveVideoStreamBundle(videoId, avoidClientName) ?: streamExtractor.resolveVideoStreamBundle(videoId)
+        innerTube.resolveVideoStreamBundle(videoId, avoidClientName)
+            ?: throw IllegalStateException("No playable video stream found for $videoId")
 
     suspend fun resolveVideo(
         trackTitle: String,
