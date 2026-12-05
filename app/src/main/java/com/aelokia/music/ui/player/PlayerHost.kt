@@ -3,6 +3,7 @@
 package com.aelokia.music.ui.player
 
 import com.aelokia.music.data.local.SeekbarStyle
+import com.aelokia.music.ui.support.SupportPromptHost
 import com.aelokia.music.ui.player.automix.rememberAutoMixWaveforms
 import androidx.compose.material.icons.rounded.AddCircleOutline
 import androidx.compose.material.icons.rounded.CheckCircle
@@ -559,6 +560,7 @@ fun PlayerHost(
     } else {
         14.dp
     }
+    SupportPromptHost(artworkVisible = expanded && currentTab == FullPlayerTab.NOW_PLAYING && !playerLyrics) {
     CompositionLocalProvider(
         LocalMusicPlayer provides viewModel.player,
         LocalAddToPlaylist provides requestAddToPlaylist,
@@ -778,6 +780,7 @@ fun PlayerHost(
                     .zIndex(100f),
             )
         }
+    }
     }
 }
 

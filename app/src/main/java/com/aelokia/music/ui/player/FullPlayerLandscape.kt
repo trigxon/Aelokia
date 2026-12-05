@@ -299,6 +299,7 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.combine
 import com.aelokia.music.ui.common.ExpressiveInlineLoadingIndicator
 import com.aelokia.music.ui.common.ExpressiveMotion
+import com.aelokia.music.ui.support.SupportPromptArtwork
 import com.aelokia.music.ui.common.PlaylistCover
 import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
@@ -378,8 +379,9 @@ internal fun FullPlayerLandscape(
         modifier = Modifier.fillMaxSize(),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        SupportPromptArtwork(Modifier.weight(1f).fillMaxHeight(), accent = ambientColor) {
         if (hideArtwork) {
-            Spacer(Modifier.weight(1f))
+            Spacer(Modifier.fillMaxSize())
         } else LandscapeArtworkPane(
             track = track,
             state = state,
@@ -393,8 +395,9 @@ internal fun FullPlayerLandscape(
             isVideoActive = isVideoActive,
             onCloseVideo = onCloseVideo,
             onEnterFullscreen = onEnterFullscreen,
-            modifier = Modifier.weight(1f),
+            modifier = Modifier.fillMaxSize(),
         )
+        }
 
         // Right Column: Controls & Metadata
         Column(
