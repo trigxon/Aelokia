@@ -4156,6 +4156,11 @@ class MusicPlayer @Inject constructor(
     /** The live play order: shuffle order when shuffling, list order otherwise. */
     fun toggleShuffle() = setShuffleEnabled(!state.value.shuffleEnabled)
 
+    fun queueDisplayNumbers(): List<Int> = queueDisplayNumbers(
+        state.value.queue.map { it.mediaIdKey() },
+        unshuffledQueueOrder,
+    )
+
     fun setShuffleEnabled(enabled: Boolean) = onMain {
         if (isCasting) {
             if (persistentShufflePref) {
