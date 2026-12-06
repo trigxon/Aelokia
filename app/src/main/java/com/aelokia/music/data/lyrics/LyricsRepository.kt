@@ -151,6 +151,7 @@ class LyricsRepository @Inject constructor(
     private val settingsPreferences: com.aelokia.music.data.local.SettingsPreferences,
     private val downloadedTrackDao: dagger.Lazy<com.aelokia.music.data.local.db.DownloadedTrackDao>,
     private val networkMonitor: com.aelokia.music.data.network.NetworkMonitor,
+    private val lyricsCollector: LyricsCollector,
 ) {
     private val cache = ConcurrentHashMap<String, LyricsResult>()
     private val probeCache = ConcurrentHashMap<String, ConcurrentHashMap<com.aelokia.music.data.local.LyricsProvider, LyricsSyncType>>()
@@ -279,6 +280,33 @@ class LyricsRepository @Inject constructor(
         overrideProvider: com.aelokia.music.data.local.LyricsProvider? = null,
         excludedProviders: Set<com.aelokia.music.data.local.LyricsProvider> = emptySet(),
         onPartialResult: suspend (LyricsResult.Success) -> Unit = {},
+    ): LyricsResult {
+        val result = getLyricsFromProviders(
+            title, artist, album, durationSeconds, forceRefresh, wordByWord, videoId, isrc,
+            localLrcPath, localAudioUrl, overrideProvider, excludedProviders, onPartialResult,
+        )
+        // Local songs' lyrics are the user's own files: never shared.
+        if (localLrcPath.isNullOrBlank() && localAudioUrl.isNullOrBlank()) {
+            val knownIsrc = isrc ?: videoId?.let { synchronized(isrcCache) { isrcCache[it] } }
+            lyricsCollector.offer(title, artist, album, durationSeconds, knownIsrc, result)
+        }
+        return result
+    }
+
+    private suspend fun getLyricsFromProviders(
+        title: String,
+        artist: String,
+        album: String?,
+        durationSeconds: Int?,
+        forceRefresh: Boolean,
+        wordByWord: Boolean,
+        videoId: String?,
+        isrc: String?,
+        localLrcPath: String?,
+        localAudioUrl: String?,
+        overrideProvider: com.aelokia.music.data.local.LyricsProvider?,
+        excludedProviders: Set<com.aelokia.music.data.local.LyricsProvider>,
+        onPartialResult: suspend (LyricsResult.Success) -> Unit,
     ): LyricsResult = withContext(Dispatchers.Default) {
         val skipLocal = (overrideProvider != null && overrideProvider != com.aelokia.music.data.local.LyricsProvider.AUTO) ||
             excludedProviders.isNotEmpty()
