@@ -92,6 +92,7 @@ import com.aelokia.music.data.music.YOUTUBE_WEB_USER_AGENT
 import com.aelokia.music.data.lossless.AddonTrackMatched
 import com.aelokia.music.data.lossless.LosslessAudioStream
 import com.aelokia.music.data.lossless.LosslessMusicApi
+import com.aelokia.music.data.jiosaavn.JioSaavnService
 import com.aelokia.music.data.network.NetworkMonitor
 import com.aelokia.music.data.playlist.PlaylistRepository
 import com.aelokia.music.data.plugin.ModuleDrmFactory
@@ -172,6 +173,7 @@ class MusicPlayer @Inject constructor(
     internal val innerTube: InnerTubeMusicApi,
     internal val recommendationRepository: RecommendationRepository,
     internal val losslessMusicApi: LosslessMusicApi,
+    private val jioSaavnService: JioSaavnService,
     internal val moduleDrmFactory: ModuleDrmFactory,
     internal val moduleManager: com.aelokia.music.data.plugin.ModuleManager,
     internal val offlineLicense: com.aelokia.music.data.plugin.ModuleOfflineLicense,
@@ -4689,12 +4691,12 @@ class MusicPlayer @Inject constructor(
             delay(SEARCH_WARM_DELAY_MS)
             if (!canWarmPlayback(generation)) return@launch
             val misc = latestPlaybackSettings
-            if (!misc.preferLosslessStreaming ||
+            if ((!misc.preferLosslessStreaming && !misc.jioSaavnEnabled) ||
                 selectedStreamingQuality(misc) == LosslessMusicApi.QUALITY_YOUTUBE
             ) return@launch
             val quality = effectiveLosslessQuality(misc)
             for (track in upcoming) {
-                if (!canWarmPlayback(generation) || losslessMusicApi.isCoolingDown) return@launch
+                if (!canWarmPlayback(generation) || (losslessMusicApi.isCoolingDown && !misc.jioSaavnEnabled)) return@launch
                 runCatching {
                     losslessMusicApi.warmSearch(
                         track.title, track.artist, track.album, quality,
@@ -4726,8 +4728,8 @@ class MusicPlayer @Inject constructor(
             for (track in targets) {
                 if (!canWarmPlayback(generation)) break
                 coroutineScope {
-                    if (misc.preferLosslessStreaming && quality != LosslessMusicApi.QUALITY_YOUTUBE &&
-                        track.artist.isNotBlank() && !losslessMusicApi.isCoolingDown
+                    if ((misc.preferLosslessStreaming || misc.jioSaavnEnabled) && quality != LosslessMusicApi.QUALITY_YOUTUBE &&
+                        track.artist.isNotBlank() && (!losslessMusicApi.isCoolingDown || misc.jioSaavnEnabled)
                     ) launch {
                         runCatching {
                             losslessMusicApi.warmSearch(
@@ -4797,8 +4799,8 @@ class MusicPlayer @Inject constructor(
         preloadJob = applicationScope.launch(Dispatchers.IO) {
             val misc = latestPlaybackSettings
             val quality = selectedStreamingQuality(misc)
-            val wantProvider = misc.preferLosslessStreaming &&
-                quality != LosslessMusicApi.QUALITY_YOUTUBE && !losslessMusicApi.isCoolingDown
+            val wantProvider = (misc.preferLosslessStreaming || misc.jioSaavnEnabled) &&
+                quality != LosslessMusicApi.QUALITY_YOUTUBE && (!losslessMusicApi.isCoolingDown || misc.jioSaavnEnabled)
             val preloadScope = this
             // These are read and written only on Main. A higher-quality, ready
             // result can replace the fallback while the item is still upcoming.
@@ -6235,6 +6237,8 @@ class MusicPlayer @Inject constructor(
          *  to heal stored rows that pinned the dead id. */
         val rematchedFromVideoId: String? = null,
         val userAgent: String? = null,
+        /** Provider that actually resolved the playable stream. */
+        val sourceName: String? = null,
     )
 
     private fun isNetworkException(error: Throwable): Boolean {
@@ -6740,7 +6744,7 @@ class MusicPlayer @Inject constructor(
         if (allowLocalDownloads) {
             resolveLocalDownloadedAudioStream(track, deepScan = false)?.let { return@coroutineScope it }
         }
-        val wantProvider = allowLossless && miscSnapshot.preferLosslessStreaming &&
+        val wantProvider = allowLossless && (miscSnapshot.preferLosslessStreaming || miscSnapshot.jioSaavnEnabled) &&
             requestedQuality != LosslessMusicApi.QUALITY_YOUTUBE &&
             losslessBudget != LosslessBudget.Disabled
         PlaybackStartupLog.cacheLookupStart()
@@ -6764,7 +6768,7 @@ class MusicPlayer @Inject constructor(
         val canPromote = claimPlayback && _state.value.current?.mediaIdKey() == track.mediaIdKey()
         val preparedProvider = prepared?.takeIf { it.youtubeCandidate == null }
         val addonMatched = AddonTrackMatched()
-        val provider = if (wantProvider && (preparedProvider != null || !losslessMusicApi.isCoolingDown)) {
+        val provider = if (wantProvider && (preparedProvider != null || !losslessMusicApi.isCoolingDown || miscSnapshot.jioSaavnEnabled)) {
             val resolveScope = if (canPromote) applicationScope else this
             resolveScope.async(Dispatchers.IO + addonMatched, start = CoroutineStart.LAZY) {
                 preparedProvider ?: try {
@@ -7047,19 +7051,66 @@ class MusicPlayer @Inject constructor(
     ): ResolvedStream? {
         val atmosSupported = isSpatialAudioSupportedOnDevice()
         val effectiveQuality = effectiveLosslessQuality(misc, requestedQuality)
-        val stream = losslessMusicApi.resolveStream(
+        suspend fun resolveNativeSaavn(): ResolvedStream? {
+            if (!misc.jioSaavnEnabled || effectiveQuality == LosslessMusicApi.QUALITY_YOUTUBE) return null
+            val saavn = jioSaavnService.resolveStream(
+                title = track.title,
+                artist = track.artist,
+                expectedDurationSeconds = expectedDurationSeconds
+                    ?: track.durationMs?.div(1_000L)?.toInt(),
+                expectedAlbum = track.album,
+                maxBitrateKbps = when (effectiveQuality) {
+                    LosslessMusicApi.QUALITY_DATA_SAVER -> 96
+                    LosslessMusicApi.QUALITY_MP3_320 -> 320
+                    else -> null
+                },
+                excludedUrls = excludedLosslessUrls,
+            ) ?: return null
+            android.util.Log.i(
+                "MusicPlayer",
+                "[JIOSAAVN] matched '${track.title}' at ${saavn.bitrateKbps?.let { "$it kbps" } ?: "unknown bitrate"}",
+            )
+            return ResolvedStream(
+                url = saavn.url,
+                mimeType = saavn.mimeType,
+                bitrateKbps = saavn.bitrateKbps,
+                audioCodec = saavn.bitrateKbps?.let { "$it kbps" } ?: "JioSaavn",
+                cacheKey = "jiosaavn:${track.mediaIdKey()}:${saavn.songId}:${saavn.bitrateKbps ?: "unknown"}",
+                qualityTier = saavn.qualityTier,
+                requestHeaders = saavn.requestHeaders,
+                isLossless = false,
+                durationMs = saavn.durationSeconds?.takeIf { it > 0 }?.times(1_000L)
+                    ?: track.durationMs
+                    ?: findKnownDuration(track),
+                sourceName = "JioSaavn",
+            )
+        }
+
+        // Selected lossy presets can use JioSaavn directly. Lossless tiers
+        // prefer configured Aelokia providers/addons and use JioSaavn only as
+        // fallback; JioSaavn AAC/MP3 is never labelled lossless.
+        if (effectiveQuality in setOf(
+                LosslessMusicApi.QUALITY_DATA_SAVER,
+                LosslessMusicApi.QUALITY_MP3_320,
+            )
+        ) {
+            resolveNativeSaavn()?.let { return it }
+        }
+
+        var stream = losslessMusicApi.resolveStream(
             title = track.title,
             artist = track.artist,
             expectedDurationSeconds = expectedDurationSeconds,
             expectedAlbum = track.album,
             preferredQuality = effectiveQuality,
             excludedUrls = excludedLosslessUrls,
-        ) ?: if (effectiveQuality == LosslessMusicApi.QUALITY_DOLBY_ATMOS) {
+        )
+        if (stream == null && effectiveQuality == LosslessMusicApi.QUALITY_DOLBY_ATMOS) {
             android.util.Log.i(
                 "MusicPlayer",
                 "[LOSSLESS] Atmos resolve returned null for '${track.title}'; trying stereo hi-res fallback",
             )
-            losslessMusicApi.resolveStream(
+            stream = losslessMusicApi.resolveStream(
                 title = track.title,
                 artist = track.artist,
                 expectedDurationSeconds = expectedDurationSeconds,
@@ -7067,9 +7118,11 @@ class MusicPlayer @Inject constructor(
                 preferredQuality = LosslessMusicApi.QUALITY_MAX_HI_RES,
                 excludedUrls = excludedLosslessUrls,
             )
-        } else {
-            null
-        } ?: return null
+        }
+        if (stream == null && effectiveQuality != LosslessMusicApi.QUALITY_YOUTUBE) {
+            resolveNativeSaavn()?.let { return it }
+        }
+        stream = stream ?: return null
 
         if (stream.url.isBlank() || stream.url in excludedLosslessUrls) return null
         // 320 kbps and Data Saver are caps, not minimums. Some addons answer a
@@ -9676,6 +9729,7 @@ internal fun PlayableTrack.toMediaItem(resolved: MusicPlayer.ResolvedStream? = n
                         val d = durationMs ?: resolved?.durationMs
                         if (d != null && d > 0L) putLong("durationMs", d)
                         internalTrackId?.takeIf { it.isNotBlank() }?.let { putString("internalTrackId", it) }
+                        resolved?.sourceName?.takeIf { it.isNotBlank() }?.let { putString("sourceName", it) }
                         putString("mediaType", mediaType.name)
                         showId?.takeIf { it.isNotBlank() }?.let { putString("showId", it) }
                     }
@@ -9717,6 +9771,7 @@ internal fun com.aelokia.music.playback.resolve.StreamCache.toPlayerStream(): Mu
         durationMs = ytStream.durationMs?.takeIf { it > 0 },
         expiresAtEpochMs = ytStream.expiresAtEpochMs,
         userAgent = ytStream.userAgent,
+        sourceName = "YouTube Music",
     )
 }
 
