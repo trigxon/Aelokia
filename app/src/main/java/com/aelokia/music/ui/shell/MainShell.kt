@@ -142,6 +142,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.aelokia.music.ui.common.AmbientAnimationsGate
 import com.aelokia.music.ui.common.ExpressiveMotion
+import com.aelokia.music.ui.common.launchBrandVisible
 import com.aelokia.music.ui.common.PredictiveBackScreen
 import com.aelokia.music.ui.common.adaptiveContentWidth
 import com.aelokia.music.ui.feed.FeedScreen
@@ -315,12 +316,13 @@ fun MainShell(
         }
     }
 
+    val launching = launchBrandVisible()
     val currentSettings = settings
     val shouldShowJoinSupport = currentSettings != null &&
         !currentSettings.hasDismissedJoinSupportPrompt &&
         !joinSupportDismissedThisSession
 
-    if (shouldShowJoinSupport) {
+    if (shouldShowJoinSupport && !launching) {
         JoinSupportDialog(
             onDismiss = {
                 mainShellViewModel.setDismissedJoinSupportPrompt(true)
@@ -336,7 +338,7 @@ fun MainShell(
         !currentSettings.suppressYouTubeLoginPrompt &&
         !promptDismissedThisSession
 
-    if (shouldShowLoginPrompt) {
+    if (shouldShowLoginPrompt && !launching) {
         var dontShowAgain by remember { mutableStateOf(false) }
         AlertDialog(
             onDismissRequest = {

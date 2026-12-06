@@ -156,6 +156,7 @@ import com.aelokia.music.data.music.HomeShelfItem
 import com.aelokia.music.playback.PlayableTrack
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveHeader
+import com.aelokia.music.ui.common.AelokiaBrand
 import com.aelokia.music.ui.common.ExpressiveGroupTrackRow
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.HeaderActionIcon
@@ -1695,7 +1696,8 @@ fun FeedScreen(
                     .onSizeChanged { if (it.height != topBarHeightPx) topBarHeightPx = it.height },
             ) {
             ExpressiveHeader(
-                title = stringResource(R.string.feed_home),
+                title = stringResource(R.string.app_name),
+                titleContent = { AelokiaBrand() },
                 containerColor = if (isPodcastsActive) Color.Transparent else Color.Unspecified,
                 backdrop = if (useFeedGlass) feedBackdrop else null,
                 actions = {
