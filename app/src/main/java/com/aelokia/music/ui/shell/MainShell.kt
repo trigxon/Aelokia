@@ -165,6 +165,8 @@ import com.aelokia.music.ui.theme.LocalLiquidGlass
 import com.aelokia.music.ui.theme.LocalMd3NavBar
 import com.aelokia.music.ui.theme.LiquidGlassPreset
 import com.aelokia.music.ui.theme.liquidGlassChrome
+import com.aelokia.music.ui.theme.GlassEdge
+import com.aelokia.music.ui.theme.hideGlassEdgeRim
 import com.aelokia.music.ui.theme.liquidGlassContainerColor
 import com.aelokia.music.ui.theme.LayerBackdrop
 import com.aelokia.music.ui.theme.SquircleShape
@@ -933,6 +935,8 @@ private fun FloatingNavBar(
         Surface(
             modifier = modifier
                 .fillMaxWidth()
+                // Let the vertical glass rails extend into the screen above the dock.
+                .graphicsLayer { clip = false }
                 .then(
                     if (liquidGlass) {
                         // Zero-radius CornerBasedShape, NOT RectangleShape: the
@@ -945,6 +949,13 @@ private fun FloatingNavBar(
                             backdrop,
                             interactionSource = dockInteraction,
                         )
+                    } else {
+                        Modifier
+                    }
+                )
+                .then(
+                    if (liquidGlass) {
+                        Modifier.hideGlassEdgeRim(GlassEdge.Bottom, navContainerColor)
                     } else {
                         Modifier
                     }
