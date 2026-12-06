@@ -7338,6 +7338,7 @@ class MusicPlayer @Inject constructor(
             expiresAtEpochMs = addonUrlExpiryMs(stream.url)
                 ?: addonUrlExpiryMs(playUrl)
                 ?: (System.currentTimeMillis() + 2 * 60 * 60 * 1000L),
+            sourceName = stream.sourceName,
         )
     }
 
