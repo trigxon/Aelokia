@@ -421,7 +421,8 @@ internal fun FullPlayerLandscape(
                 trackKey = lyricsTrackKey(track),
                 lyricsState = lyricsState,
                 progressState = resolvedProgressState,
-                isPlaying = state.isPlaying,
+                isPlaying = state.isPlaying && !state.isBuffering,
+                playbackSpeed = state.speed,
                 lyricsOffsetMs = lyricsOffsetMs,
                 onOpenFullLyrics = { onTabChange(FullPlayerTab.LYRICS) },
                 modifier = Modifier
