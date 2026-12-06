@@ -361,7 +361,6 @@ internal fun FullPlayerLandscape(
     isLiked: Boolean,
     onToggleLiked: () -> Unit,
     onDoubleTapLike: () -> Unit,
-    likeAnimationTrigger: Int,
     youTubeLiked: Boolean?,
     onToggleYouTubeLike: () -> Unit,
     onOpenArtist: (String) -> Unit,
@@ -394,7 +393,6 @@ internal fun FullPlayerLandscape(
             fullBleed = canvasFullBleed,
             resolvedArtworkUrl = resolvedArtworkUrl,
             onDoubleTapLike = onDoubleTapLike,
-            likeAnimationTrigger = likeAnimationTrigger,
             shownDismissY = shownDismissY,
             swipeThreshold = swipeThreshold,
             isVideoActive = isVideoActive,
@@ -600,7 +598,6 @@ internal fun LandscapeArtworkPane(
     canvas: com.aelokia.music.data.canvas.CanvasArtwork?,
     resolvedArtworkUrl: String?,
     onDoubleTapLike: () -> Unit,
-    likeAnimationTrigger: Int,
     shownDismissY: Float,
     swipeThreshold: Float,
     isVideoActive: Boolean,
@@ -626,7 +623,7 @@ internal fun LandscapeArtworkPane(
     var seekResetJob by remember { mutableStateOf<Job?>(null) }
     val coroutineScope = rememberCoroutineScope()
 
-    Box(modifier.fillMaxHeight().clipToBounds()) {
+    Box(modifier.fillMaxHeight().clipToBounds().playerLikeArtwork()) {
         Box(
             modifier = Modifier
                 .fillMaxSize()
@@ -798,14 +795,6 @@ internal fun LandscapeArtworkPane(
                     }
                 }
             }
-        }
-
-        if (!isVideoActive) {
-            PlayerLikeAnimation(
-                trigger = likeAnimationTrigger,
-                trackKey = lyricsTrackKey(track),
-                modifier = Modifier.align(Alignment.Center),
-            )
         }
 
             androidx.compose.animation.AnimatedVisibility(
