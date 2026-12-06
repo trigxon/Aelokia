@@ -257,11 +257,6 @@ android {
             }
         }
 
-        val aelokiaLyricsToken = resolveSecret("AELOKIA_LYRICS_TOKEN")
-        val aelokiaLyricsUrl = resolveSecret("AELOKIA_LYRICS_URL")
-        buildConfigField("String", "AELOKIA_LYRICS_TOKEN", "\"$aelokiaLyricsToken\"")
-        buildConfigField("String", "AELOKIA_LYRICS_URL", "\"$aelokiaLyricsUrl\"")
-
         externalNativeBuild {
             cmake {
                 arguments += listOf(

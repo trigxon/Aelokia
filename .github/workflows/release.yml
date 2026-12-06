@@ -26,8 +26,6 @@ jobs:
       SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
       ADDON_CLIENT_SECRET: ${{ secrets.ADDON_CLIENT_SECRET }}
       RELEASE_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD || secrets.RELEASE_STORE_PASSWORD }}
-      AELOKIA_LYRICS_TOKEN: ${{ secrets.AELOKIA_LYRICS_TOKEN }}
-      AELOKIA_LYRICS_URL: ${{ secrets.AELOKIA_LYRICS_URL }}
       EXPECTED_CERT_SHA256: ${{ secrets.EXPECTED_CERT_SHA256 }}
 
     steps:
@@ -50,8 +48,6 @@ jobs:
       - name: Build Android 10 Release APKs (compressed + raw)
         env:
           ADDON_CLIENT_SECRET: ${{ secrets.ADDON_CLIENT_SECRET }}
-          AELOKIA_LYRICS_TOKEN: ${{ secrets.AELOKIA_LYRICS_TOKEN }}
-          AELOKIA_LYRICS_URL: ${{ secrets.AELOKIA_LYRICS_URL }}
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           RELEASE_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD || secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_ALIAS: ${{ secrets.ALIAS || secrets.RELEASE_KEY_ALIAS || 'release_key' }}
@@ -86,8 +82,6 @@ jobs:
       - name: Build vivo Origin Island APK
         env:
           ADDON_CLIENT_SECRET: ${{ secrets.ADDON_CLIENT_SECRET }}
-          AELOKIA_LYRICS_TOKEN: ${{ secrets.AELOKIA_LYRICS_TOKEN }}
-          AELOKIA_LYRICS_URL: ${{ secrets.AELOKIA_LYRICS_URL }}
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           RELEASE_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD || secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_ALIAS: ${{ secrets.ALIAS || secrets.RELEASE_KEY_ALIAS || 'release_key' }}
@@ -107,8 +101,6 @@ jobs:
       - name: Build Android 7.0 Legacy APK (compressed)
         env:
           ADDON_CLIENT_SECRET: ${{ secrets.ADDON_CLIENT_SECRET }}
-          AELOKIA_LYRICS_TOKEN: ${{ secrets.AELOKIA_LYRICS_TOKEN }}
-          AELOKIA_LYRICS_URL: ${{ secrets.AELOKIA_LYRICS_URL }}
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           RELEASE_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD || secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_ALIAS: ${{ secrets.ALIAS || secrets.RELEASE_KEY_ALIAS || 'release_key' }}
