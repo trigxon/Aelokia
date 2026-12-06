@@ -126,7 +126,6 @@ fun providerForSource(source: String?): com.aelokia.music.data.local.LyricsProvi
         s.startsWith("genius") -> com.aelokia.music.data.local.LyricsProvider.GENIUS
         s.startsWith("youlyplus") -> com.aelokia.music.data.local.LyricsProvider.YOULYPLUS
         s.startsWith("netease") -> com.aelokia.music.data.local.LyricsProvider.NETEASE
-        s.startsWith("paxsenix") -> com.aelokia.music.data.local.LyricsProvider.PAXSENIX
         else -> null
     }
 }
@@ -149,7 +148,6 @@ class LyricsRepository @Inject constructor(
     private val spotifyLyricsApi: SpotifyLyricsApi,
     private val youLyPlusLyricsApi: YouLyPlusLyricsApi,
     private val netEaseLyricsApi: NetEaseLyricsApi,
-    private val paxsenixLyricsApi: PaxsenixLyricsApi,
     private val settingsPreferences: com.aelokia.music.data.local.SettingsPreferences,
     private val downloadedTrackDao: dagger.Lazy<com.aelokia.music.data.local.db.DownloadedTrackDao>,
     private val networkMonitor: com.aelokia.music.data.network.NetworkMonitor,
@@ -580,9 +578,6 @@ class LyricsRepository @Inject constructor(
                     if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.NETEASE)) {
                         requests.add(async<LyricsResult.Success?> { fetchWordFromNetEase(title, artist, durationSeconds) })
                     }
-                    if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.PAXSENIX)) {
-                        requests.add(async<LyricsResult.Success?> { fetchWordFromPaxsenix(title, artist, album, durationSeconds) })
-                    }
                     if (requests.isEmpty()) {
                         return@coroutineScope null
                     }
@@ -817,8 +812,6 @@ class LyricsRepository @Inject constructor(
             fetchWordFromYouLyPlus(title, artist, album, durationSeconds, isrc, videoId)
         com.aelokia.music.data.local.LyricsProvider.NETEASE ->
             fetchWordFromNetEase(title, artist, durationSeconds)
-        com.aelokia.music.data.local.LyricsProvider.PAXSENIX ->
-            fetchWordFromPaxsenix(title, artist, album, durationSeconds)
         else -> null
     }
 
@@ -852,20 +845,6 @@ class LyricsRepository @Inject constructor(
         durationSeconds: Int?,
     ): LyricsResult.Success? = try {
         netEaseLyricsApi.fetchLyrics(title, artist, durationSeconds)
-    } catch (cancelled: kotlinx.coroutines.CancellationException) {
-        throw cancelled
-    } catch (_: Exception) {
-        null
-    }
-
-    private suspend fun fetchWordFromPaxsenix(
-        title: String,
-        artist: String,
-        album: String?,
-        durationSeconds: Int?,
-    ): LyricsResult.Success? = try {
-        paxsenixLyricsApi.fetchLyrics(title, artist, durationSeconds, album)
-            ?.takeIf { it.lines.isEmpty() || plausibleDuration(it.lines, durationSeconds) }
     } catch (cancelled: kotlinx.coroutines.CancellationException) {
         throw cancelled
     } catch (_: Exception) {
