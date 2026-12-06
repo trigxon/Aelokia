@@ -485,8 +485,6 @@ fun TrackContextMenuSheet(
     onRefreshArtwork: (() -> Unit)? = null,
     onRemoveFromPlaylist: (() -> Unit)? = null,
     onRemoveFromQueue: (() -> Unit)? = null,
-    onWatchVideo: (() -> Unit)? = null,
-    isVideoActive: Boolean = false,
     canWatchVideo: Boolean = true,
     genreResolverViewModel: GenreRowViewModel = hiltViewModel(),
     startMixViewModel: StartMixMenuViewModel = hiltViewModel(),
@@ -706,8 +704,6 @@ fun TrackContextMenuSheet(
                 onRefreshArtwork = onRefreshArtwork,
                 onRemoveFromPlaylist = onRemoveFromPlaylist,
                 onRemoveFromQueue = onRemoveFromQueue,
-                onWatchVideo = onWatchVideo,
-                isVideoActive = isVideoActive,
                 canWatchVideo = canWatchVideo,
                 resolvedGenre = resolvedGenre,
                 resolvingGenre = resolvingGenre,
@@ -741,8 +737,6 @@ fun TrackContextMenuSheet(
                 onRefreshArtwork = onRefreshArtwork,
                 onRemoveFromPlaylist = onRemoveFromPlaylist,
                 onRemoveFromQueue = onRemoveFromQueue,
-                onWatchVideo = onWatchVideo,
-                isVideoActive = isVideoActive,
                 canWatchVideo = canWatchVideo,
                 resolvedGenre = resolvedGenre,
                 resolvingGenre = resolvingGenre,
@@ -781,8 +775,6 @@ private fun ColumnScope.RedesignedTrackMenuContent(
     onRefreshArtwork: (() -> Unit)?,
     onRemoveFromPlaylist: (() -> Unit)?,
     onRemoveFromQueue: (() -> Unit)?,
-    onWatchVideo: (() -> Unit)?,
-    isVideoActive: Boolean,
     canWatchVideo: Boolean,
     resolvedGenre: String?,
     resolvingGenre: Boolean,
@@ -981,14 +973,14 @@ private fun ColumnScope.RedesignedTrackMenuContent(
                         }
                     }
 
-                    if (isSong) {
+                    if (isSong && canWatchVideo) {
                         add {
                             MenuActionRow(
-                                icon = if (isVideoActive) Icons.Rounded.SmartDisplay else Icons.Rounded.SmartDisplay,
-                                label = if (isVideoActive) stringResource(R.string.menu_stop_video) else stringResource(R.string.menu_watch_video),
+                                icon = Icons.Rounded.SmartDisplay,
+                                label = stringResource(R.string.menu_watch_video),
                                 enabled = !dismissing,
                             ) {
-                                if (onWatchVideo != null) onWatchVideo() else openSyncedVideo()
+                                openSyncedVideo()
                                 dismissMenu()
                             }
                         }
@@ -1087,8 +1079,6 @@ private fun ColumnScope.ClassicTrackMenuContent(
     onRefreshArtwork: (() -> Unit)?,
     onRemoveFromPlaylist: (() -> Unit)?,
     onRemoveFromQueue: (() -> Unit)?,
-    onWatchVideo: (() -> Unit)?,
-    isVideoActive: Boolean,
     canWatchVideo: Boolean,
     resolvedGenre: String?,
     resolvingGenre: Boolean,
@@ -1155,20 +1145,15 @@ private fun ColumnScope.ClassicTrackMenuContent(
                         )
                     }
                 }
-                if (isSong) {
+                if (isSong && canWatchVideo) {
                     add { pos ->
                         ClassicMenuActionRow(
-                            icon = if (isVideoActive) Icons.Rounded.SmartDisplay else Icons.Rounded.SmartDisplay,
-                            label = if (isVideoActive) stringResource(R.string.menu_stop_video) else stringResource(R.string.menu_watch_video),
+                            icon = Icons.Rounded.SmartDisplay,
+                            label = stringResource(R.string.menu_watch_video),
                             position = pos,
                             enabled = !dismissing,
                         ) {
-                            if (onWatchVideo != null) {
-                                onWatchVideo()
-                                dismissMenu()
-                            } else {
-                                openSyncedVideo()
-                            }
+                            openSyncedVideo()
                         }
                     }
                 }
