@@ -43,6 +43,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import com.aelokia.music.BuildConfig
+import com.aelokia.music.data.wrapped.MusicAgeResultTier
 import com.aelokia.music.data.wrapped.WrappedMusicAgeResult
 import com.aelokia.music.ui.wrapped.animation.WrappedMotionSpec
 import com.aelokia.music.ui.wrapped.animation.WrappedTimeMath
@@ -192,6 +193,18 @@ fun FinalVerdictSlide(
                             style = WrappedType.monoSm.copy(letterSpacing = 1.6.sp),
                             color = WrappedColors.VerdictIvory.copy(alpha = 0.85f),
                         )
+                        if (realAge != null && realAge.isEstimate) {
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                text = when (realAge.resultTier) {
+                                    MusicAgeResultTier.TOP_TRACKS_ESTIMATE -> "ESTIMATED · TOP TRACKS"
+                                    MusicAgeResultTier.LIMITED_DATA_ESTIMATE -> "LIMITED-DATA ESTIMATE"
+                                    else -> ""
+                                },
+                                style = WrappedType.monoSm.copy(fontSize = 9.sp, letterSpacing = 1.1.sp),
+                                color = WrappedColors.VerdictIvory.copy(alpha = 0.62f),
+                            )
+                        }
                     } else {
                         Text(
                             text = "\u2014",
@@ -398,7 +411,11 @@ fun FinalVerdictSlide(
                                 color = WrappedColors.VerdictChampagne,
                             )
                             Text(
-                                text = "Character casting arrives in a future update while your ${stats.year} Music Age is live above.",
+                                text = if (displayAge != null) {
+                                    "Character casting arrives in a future update while your ${stats.year} Music Age is live above."
+                                } else {
+                                    "Character casting and fuller listening insights arrive in a future update."
+                                },
                                 style = WrappedType.bodyMd.copy(
                                     fontFamily = PlayfairDisplayFont,
                                     fontStyle = FontStyle.Italic,
