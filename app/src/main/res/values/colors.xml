@@ -12,4 +12,7 @@
     <color name="ic_launcher_background_desktop">#FF0A060F</color>
     <color name="ic_launcher_background_white">#FFFFFFFF</color>
     <color name="ic_launcher_background_black">#FF000000</color>
+    <color name="splash_logo_foreground_desktop">#FF023C42</color>
+    <color name="splash_logo_foreground_white">#FF000000</color>
+    <color name="splash_logo_foreground_black">#FFFFFFFF</color>
 </resources>
