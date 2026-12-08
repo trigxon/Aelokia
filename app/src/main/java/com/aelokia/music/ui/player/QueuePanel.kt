@@ -298,15 +298,6 @@ import com.aelokia.music.ui.common.GroupGap
 import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.groupShape
-import com.aelokia.music.ui.theme.LocalLiquidGlass
-import com.aelokia.music.ui.theme.LiquidGlassSurface
-import com.aelokia.music.ui.theme.liquidGlass
-import com.aelokia.music.ui.theme.liquidGlassChrome
-import com.aelokia.music.ui.theme.liquidGlassSource
-import com.aelokia.music.ui.theme.isLiquidGlassBackdropSupported
-import com.aelokia.music.ui.theme.LocalLiquidGlassBackdrop
-import com.aelokia.music.ui.theme.LocalLiquidGlassOverlayBackdrop
-import com.aelokia.music.ui.theme.LiquidGlassPreset
 import com.aelokia.music.ui.theme.Backdrop
 import com.aelokia.music.ui.theme.rememberLayerBackdrop
 import android.graphics.Bitmap
@@ -599,21 +590,11 @@ internal fun QueuePanel(
                             }
                         },
                         content = {
-                            LiquidGlassSurface(
-                                glassModifier = if (isCurrent) Modifier else Modifier.liquidGlassChrome(
-                                    itemShape,
-                                    LocalLiquidGlass.current,
-                                    preset = LiquidGlassPreset.FloatingControls,
-                                ),
+                            Surface(
                                 onClick = { player.seekToQueueItem(currentQueueKeys.indexOf(stableKey).takeIf { it >= 0 } ?: currentIndex) },
                                 shape = itemShape,
-                                color = if (isCurrent) {
-                                    if (LocalLiquidGlass.current) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.85f)
-                                    else MaterialTheme.colorScheme.primaryContainer
-                                } else {
-                                    if (LocalLiquidGlass.current) MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = 0.16f)
-                                    else MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = 0.28f)
-                                },
+                                color = if (isCurrent) MaterialTheme.colorScheme.primaryContainer
+                                else MaterialTheme.colorScheme.surfaceContainerHighest.copy(alpha = 0.28f),
                                 contentColor = if (isCurrent) MaterialTheme.colorScheme.onPrimaryContainer
                                 else MaterialTheme.colorScheme.onSurface,
                                 modifier = Modifier.fillMaxWidth(),

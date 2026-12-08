@@ -56,6 +56,7 @@ jobs:
           --tests 'com.aelokia.music.ui.home.*'
           --tests 'com.aelokia.music.data.repository.LocalStatsRepositoryTest'
           --tests 'com.aelokia.music.data.local.*'
+          --tests 'com.aelokia.music.data.queue.*'
           --tests 'com.aelokia.music.ui.stats.*'
           --tests 'com.aelokia.music.data.generate.*'
           --tests 'com.aelokia.music.ui.genres.*'
