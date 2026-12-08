@@ -14,6 +14,7 @@ import com.aelokia.music.data.local.AppLanguage
 import com.aelokia.music.data.local.EqualizerSettings
 import com.aelokia.music.data.local.MiscSettings
 import com.aelokia.music.data.local.SeekbarStyle
+import com.aelokia.music.data.local.MiniPlayerTimelineStyle
 import com.aelokia.music.playback.usb.UsbExclusivePrefs
 import com.aelokia.music.playback.haptics.MusicHapticsConfig
 import com.aelokia.music.playback.haptics.MusicHapticsEngineMode
@@ -715,6 +716,14 @@ class SettingsViewModel @Inject constructor(
 
     fun setButtonNowPlayingEnabled(enabled: Boolean) = launchSettingsAction("update button now playing setting") {
         settingsPreferences.setButtonNowPlayingEnabled(enabled)
+    }
+
+    fun setMiniPlayerTimelineEnabled(enabled: Boolean) = launchSettingsAction("update mini player timeline setting") {
+        settingsPreferences.setMiniPlayerTimelineEnabled(enabled)
+    }
+
+    fun setMiniPlayerTimelineStyle(style: MiniPlayerTimelineStyle) = launchSettingsAction("update mini player timeline style") {
+        settingsPreferences.setMiniPlayerTimelineStyle(style)
     }
 
     fun setNowPlayingMiniLyricsEnabled(enabled: Boolean) = launchSettingsAction("update mini lyrics setting") {
