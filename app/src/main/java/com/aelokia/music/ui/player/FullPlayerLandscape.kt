@@ -356,8 +356,6 @@ internal fun FullPlayerLandscape(
     canvasFullBleed: Boolean = true,
     hideArtwork: Boolean = false,
     ambientColor: Color,
-    ambientCompanion: Color,
-    ambientDeep: Color,
     isLiked: Boolean,
     onToggleLiked: () -> Unit,
     onDoubleTapLike: () -> Unit,
@@ -549,8 +547,8 @@ internal fun FullPlayerLandscape(
                 isTranslucent = LocalLiquidGlass.current,
                 fallbackDurationMs = track.durationMs ?: state.durationMs,
                 primaryColor = ambientColor,
-                secondaryColor = ambientCompanion,
-                tertiaryColor = ambientDeep,
+                secondaryColor = ambientColor,
+                tertiaryColor = ambientColor,
                 telemetry = state.deckBlendTelemetry,
             )
 
