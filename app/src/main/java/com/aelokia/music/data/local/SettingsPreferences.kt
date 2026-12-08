@@ -122,16 +122,6 @@ enum class SeekbarStyle(val id: String) {
     }
 }
 
-enum class MiniPlayerTimelineStyle(val id: String, val titleRes: Int) {
-    RING("ring", com.aelokia.music.R.string.settings_mini_player_timeline_ring),
-    LINE("line", com.aelokia.music.R.string.settings_mini_player_timeline_line),
-    BORDER("border", com.aelokia.music.R.string.settings_mini_player_timeline_border);
-
-    companion object {
-        fun fromId(id: String?): MiniPlayerTimelineStyle = entries.firstOrNull { it.id == id } ?: BORDER
-    }
-}
-
 /** Background visual style behind the Now Playing screen. */
 enum class NowPlayingBackgroundStyle(val id: String, val title: String, val subtitle: String) {
     FLUID("fluid", "Fluid Artwork", "Animated swirling artwork colors"),
@@ -259,7 +249,6 @@ data class MiscSettings(
     /** When true, shows floating button now playing instead of the bottom mini player card (Settings -> Experimental). */
     val buttonNowPlayingEnabled: Boolean = false,
     val miniPlayerTimelineEnabled: Boolean = false,
-    val miniPlayerTimelineStyle: MiniPlayerTimelineStyle = MiniPlayerTimelineStyle.BORDER,
     /** Opt-in: show the active synced lyric line above the progress bar on Now Playing. */
     val nowPlayingMiniLyricsEnabled: Boolean = false,
     /** When true, shows synced music video option in the Now Playing menu (Settings -> Experimental). On by default. */
@@ -601,7 +590,6 @@ class SettingsPreferences @Inject constructor(
         val SYSTEM_EFFECTS_MODE = booleanPreferencesKey("ak_system_effects_mode")
         val BUTTON_NOW_PLAYING_ENABLED = booleanPreferencesKey("ak_button_now_playing_enabled")
         val MINI_PLAYER_TIMELINE_ENABLED = booleanPreferencesKey("ak_mini_player_timeline_enabled")
-        val MINI_PLAYER_TIMELINE_STYLE = stringPreferencesKey("ak_mini_player_timeline_style")
         val NOW_PLAYING_MINI_LYRICS_ENABLED = booleanPreferencesKey("ak_now_playing_mini_lyrics_enabled")
         val MUSIC_VIDEO_ENABLED = booleanPreferencesKey("ak_music_video_enabled")
         val MUSIC_VIDEO_FULL_BLEED = booleanPreferencesKey("ak_music_video_full_bleed")
@@ -692,7 +680,6 @@ class SettingsPreferences @Inject constructor(
                 systemEffectsMode = p.readSafely(Keys.SYSTEM_EFFECTS_MODE) ?: false,
                 buttonNowPlayingEnabled = p.readSafely(Keys.BUTTON_NOW_PLAYING_ENABLED) ?: false,
                 miniPlayerTimelineEnabled = p.readSafely(Keys.MINI_PLAYER_TIMELINE_ENABLED) ?: false,
-                miniPlayerTimelineStyle = MiniPlayerTimelineStyle.fromId(p.readSafely(Keys.MINI_PLAYER_TIMELINE_STYLE)),
                 nowPlayingMiniLyricsEnabled = p.readSafely(Keys.NOW_PLAYING_MINI_LYRICS_ENABLED) ?: false,
                 musicVideoEnabled = p.readSafely(Keys.MUSIC_VIDEO_ENABLED) ?: true,
                 musicVideoFullBleed = p.readSafely(Keys.MUSIC_VIDEO_FULL_BLEED) ?: false,
@@ -1131,10 +1118,6 @@ class SettingsPreferences @Inject constructor(
 
     suspend fun setMiniPlayerTimelineEnabled(enabled: Boolean) {
         dataStore.edit { it[Keys.MINI_PLAYER_TIMELINE_ENABLED] = enabled }
-    }
-
-    suspend fun setMiniPlayerTimelineStyle(style: MiniPlayerTimelineStyle) {
-        dataStore.edit { it[Keys.MINI_PLAYER_TIMELINE_STYLE] = style.id }
     }
 
     suspend fun setNowPlayingMiniLyricsEnabled(enabled: Boolean) {
