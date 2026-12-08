@@ -696,6 +696,9 @@ class MusicPlayer @Inject constructor(
     internal val playerToSink = java.util.Collections.synchronizedMap(java.util.WeakHashMap<Player, NativeProcessingAudioSink>())
     /** True while the usbdevfs exclusive session owns output. */
     @Volatile internal var usbExclusiveSinkActive = false
+    /** The DAC was handed back to Android because playback paused; resume re-claims it. */
+    internal var usbReleasedWhilePaused = false
+    internal var usbPauseReleaseJob: Job? = null
     val isUsbExclusiveActive: Boolean get() = usbExclusiveSinkActive || exclusiveUsbOutput.isActive()
 
     fun updateMusicHapticsConfig(newConfig: com.aelokia.music.playback.haptics.MusicHapticsConfig) {
@@ -3583,6 +3586,8 @@ class MusicPlayer @Inject constructor(
             _state.update { it.copy(isPlaying = false, isBuffering = false) }
             checkpointPodcastProgress()
             persistPlaybackSession()
+            // Another app wants the output now: hand the DAC back without waiting.
+            if (focusInitiated && playerDelegate.isInitialized()) syncUsbHoldWithPlayback(player, focusLost = true)
         }
     }
 
@@ -9429,6 +9434,7 @@ class MusicPlayer @Inject constructor(
         if (exclusiveUsbOutput.isActive()) {
             exclusiveUsbOutput.setPaused(!player.playWhenReady)
         }
+        syncUsbHoldWithPlayback(player)
         val sameTrack = current?.let { it.title == previous.current?.title && it.artist == previous.current?.artist } == true ||
             (current?.videoId != null && current.videoId == previous.current?.videoId)
         val rawBuffering = player.playWhenReady && (
