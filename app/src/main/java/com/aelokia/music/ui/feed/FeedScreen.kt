@@ -147,7 +147,6 @@ import com.aelokia.music.util.ArtistHelper
 import com.aelokia.music.data.generate.GeneratedTrack
 import com.aelokia.music.data.local.HomeSection
 import com.aelokia.music.data.local.DEFAULT_SECTION_ORDER
-import com.aelokia.music.data.model.FriendEntry
 import com.aelokia.music.data.model.RecentTrack
 import com.aelokia.music.data.music.YouTubeMusicTrack
 import com.aelokia.music.data.music.HomeChip
@@ -198,9 +197,7 @@ fun FeedScreen(
     onOpenFeedPlaylist: (String) -> Unit,
     onOpenPlaylist: (Long) -> Unit = {},
     onOpenGenerator: () -> Unit = {},
-    onOpenFriends: () -> Unit = {},
     onOpenDownloads: () -> Unit = {},
-    onOpenFriendProfile: (username: String, displayName: String?, avatarUrl: String?) -> Unit = { _, _, _ -> },
     onOpenNewReleases: () -> Unit = {},
     onOpenPodcasts: () -> Unit = {},
     onOpenPodcastShow: (String) -> Unit = {},
@@ -629,7 +626,6 @@ fun FeedScreen(
                         key == "albums_in_rotation" || key == "albums" -> showSynthetic && state.feedData.recentAlbums.isNotEmpty()
                         key == "trending_charts" || key == "charts" -> showSynthetic && state.feedData.charts.isNotEmpty()
                         key == "new_releases" -> showSynthetic && combinedNewReleases.isNotEmpty()
-                        key == "friends_activity" || key == "friends" -> state.feedData.friends.isNotEmpty()
                         key == "podcast_shelf" || key == "podcasts" -> showSynthetic && podcastsEnabled && state.feedData.podcastShows.isNotEmpty()
                         key == "moods_and_genres" -> true
                         key.startsWith("yt:") -> resolveNativeShelf(key) != null
@@ -646,7 +642,7 @@ fun FeedScreen(
                     combinedQuickPicks, discoveryTracks, hasShownDiscovery, state.feedData.becauseYouListenTo,
                     state.feedData.freshFinds, state.feedData.jumpBackIn, state.feedData.mixes,
                     individualTopArtists, state.feedData.heavyRotation, state.feedData.recentAlbums,
-                    state.feedData.charts, combinedNewReleases, state.feedData.friends,
+                    state.feedData.charts, combinedNewReleases,
                     remainingNativeShelves, resolveNativeShelf, state.feedData.spotlight,
                 ) {
                     if (state.isChipActive) return@remember emptyList<String>() to emptyMap<String, HomeShelf>()
@@ -1512,38 +1508,6 @@ fun FeedScreen(
                                                     }
                                                 },
                                             )
-                                        }
-                                    }
-                                }
-                                sectionKey == "friends_activity" || sectionKey == "friends" -> {
-                                    feedSectionItem(key = "friends_activity", contentType = "friends_activity") {
-                                        HomeContainerSection(
-                                            shape = getContainerShape("friends_activity"),
-                                        ) {
-                                            FeedSectionHeader(
-                                                title = stringResource(R.string.feed_friends),
-                                                subtitle = stringResource(R.string.feed_friends_sub),
-                                                onActionClick = onOpenFriends,
-                                                onLongClick = { sectionMenuTarget = "friends_activity" to "Friends Activity" },
-                                            )
-                                            LazyRow(
-                                                contentPadding = PaddingValues(horizontal = 16.dp),
-                                                horizontalArrangement = Arrangement.spacedBy(14.dp),
-                                                modifier = Modifier.padding(top = 12.dp),
-                                            ) {
-                                                items(
-                                                    state.feedData.friends,
-                                                    key = { "friend_${it.name}" },
-                                                    contentType = { "friend_avatar" },
-                                                ) { friend ->
-                                                    FriendAvatarCard(
-                                                        friend = friend,
-                                                        onClick = {
-                                                            onOpenFriendProfile(friend.name, friend.displayName, friend.avatarUrl)
-                                                        },
-                                                    )
-                                                }
-                                            }
                                         }
                                     }
                                 }

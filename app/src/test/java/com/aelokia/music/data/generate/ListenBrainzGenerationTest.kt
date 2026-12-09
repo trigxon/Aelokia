@@ -8,7 +8,6 @@ import com.aelokia.music.data.music.YouTubeMusicTrack
 import com.aelokia.music.data.network.LastFmApiService
 import com.aelokia.music.data.playlist.PlaylistRepository
 import com.aelokia.music.data.repository.HomeTrack
-import com.aelokia.music.data.repository.ViewingProfileState
 import com.aelokia.music.data.scrobbler.ExtraScrobblerPreferences
 import com.aelokia.music.data.scrobbler.ExtraService
 import com.aelokia.music.data.scrobbler.ExtraStatsPage
@@ -48,7 +47,7 @@ class ListenBrainzGenerationTest {
             api = api, sessionPreferences = session,
             recommendationExclusionDao = mockk(relaxed = true),
             tasteProfileProvider = mockk(relaxed = true),
-            playlistRepository = playlists, viewingProfileState = ViewingProfileState(),
+            playlistRepository = playlists,
             innerTube = innerTube, recommendationRepository = mockk(relaxed = true),
             songPlayStatsDao = mockk(relaxed = true), downloadedTrackDao = mockk(relaxed = true),
             extraScrobblerPreferences = extraPrefs, extraStatsRepository = stats,

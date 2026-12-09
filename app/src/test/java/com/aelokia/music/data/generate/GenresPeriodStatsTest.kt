@@ -5,7 +5,6 @@ import com.aelokia.music.data.local.SessionData
 import com.aelokia.music.data.local.SessionPreferences
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.repository.LocalStatsRepository
-import com.aelokia.music.data.repository.ViewingProfileState
 import com.aelokia.music.data.scrobbler.ExtraScrobblerPreferences
 import com.aelokia.music.data.scrobbler.ExtraService
 import com.aelokia.music.data.scrobbler.ExtraStatsRepository
@@ -51,7 +50,6 @@ class GenresPeriodStatsTest {
             preferences,
             generator,
             profiles,
-            ViewingProfileState(),
             extraPrefs,
             listenBrainzClient,
             extraStatsRepository,

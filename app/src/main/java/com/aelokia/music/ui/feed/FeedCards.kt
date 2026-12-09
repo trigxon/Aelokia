@@ -147,7 +147,6 @@ import com.aelokia.music.util.ArtistHelper
 import com.aelokia.music.data.generate.GeneratedTrack
 import com.aelokia.music.data.local.HomeSection
 import com.aelokia.music.data.local.DEFAULT_SECTION_ORDER
-import com.aelokia.music.data.model.FriendEntry
 import com.aelokia.music.data.model.RecentTrack
 import com.aelokia.music.data.music.YouTubeMusicTrack
 import com.aelokia.music.data.music.YouTubePlaylistSummary

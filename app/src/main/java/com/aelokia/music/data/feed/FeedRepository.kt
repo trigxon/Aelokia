@@ -13,7 +13,6 @@ import com.aelokia.music.data.generate.youtubeVideoIdOrNull
 import com.aelokia.music.data.model.ArtistRef
 import com.aelokia.music.data.model.ImageDto
 import com.aelokia.music.data.generate.TasteProfileProvider
-import com.aelokia.music.data.model.FriendEntry
 import com.aelokia.music.data.model.RecentTrack
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.HomeChip
@@ -125,7 +124,6 @@ data class FeedData(
     val ytRecentSongs: List<YouTubeMusicTrack> = emptyList(),
     val becauseYouListenTo: FeedSectionData<YouTubeMusicTrack>? = null,
     val freshFinds: List<YouTubeMusicTrack> = emptyList(),
-    val friends: List<FriendEntry> = emptyList(),
     val podcastShows: List<PodcastShow> = emptyList(),
     val podcastShelfTitle: String? = null,
     val lastUpdatedMillis: Long = 0L,
@@ -136,7 +134,7 @@ data class FeedData(
             quickPicks.isNotEmpty() || jumpBackIn.isNotEmpty() || recentAlbums.isNotEmpty() ||
             heavyRotation.isNotEmpty() || ytLikedSongs.isNotEmpty() || ytRecentSongs.isNotEmpty() ||
             (becauseYouListenTo?.items?.isNotEmpty() == true) || freshFinds.isNotEmpty() ||
-            spotlight != null || charts.isNotEmpty() || newReleases.isNotEmpty() || friends.isNotEmpty() ||
+            spotlight != null || charts.isNotEmpty() || newReleases.isNotEmpty() ||
             podcastShows.isNotEmpty()
 }
 
@@ -244,13 +242,6 @@ class FeedRepository @Inject constructor(
                 }.getOrDefault(emptyList())
             } else emptyList()
         }
-        val friendsDef = async(Dispatchers.IO) {
-            if (!username.isNullOrBlank()) {
-                runCatching {
-                    homeRepository.fetchFriends(limit = 20).getOrNull().orEmpty()
-                }.getOrDefault(emptyList())
-            } else emptyList()
-        }
         val tasteProfileDef = async(Dispatchers.IO) {
             runCatching { tasteProfileProvider.get() }.getOrNull()
         }
@@ -301,7 +292,6 @@ class FeedRepository @Inject constructor(
         val homeChips = homePage.chips
         val homeContinuationToken = homePage.continuationToken
         val recentTracks = recentTracksDef.await()
-        val friends = friendsDef.await()
         val tasteProfile = tasteProfileDef.await()
         val ytTaste = ytTasteDef.await()
         val likedSongsId = likedSongsIdDef.await()
@@ -929,7 +919,6 @@ class FeedRepository @Inject constructor(
             ytRecentSongs = ytRecentSongs,
             becauseYouListenTo = becauseSection,
             freshFinds = freshFinds,
-            friends = friends.take(10),
             podcastShows = podcastShelf?.shows.orEmpty(),
             podcastShelfTitle = podcastShelf?.title,
             lastUpdatedMillis = System.currentTimeMillis(),
