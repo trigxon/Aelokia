@@ -555,6 +555,7 @@ internal fun PlayerModeButton(
     shape: Shape = CircleShape,
     modifier: Modifier = Modifier,
     useGlass: Boolean = true,
+    isTranslucent: Boolean = false,
     haptic: HapticFeedbackType = if (active) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn,
 ) {
     val interaction = remember { MutableInteractionSource() }
@@ -563,15 +564,16 @@ internal fun PlayerModeButton(
         if (pressed) 0.92f else 1f, ExpressiveMotion.spatialSpring(), label = "modePress",
     )
     val glassActive = useGlass && isLiquidGlassBackdropSupported() && LocalLiquidGlassBackdrop.current != null
+    val translucent = isTranslucent || glassActive
     val container by animateColorAsState(
-        if (active && glassActive) MaterialTheme.colorScheme.primary.copy(alpha = 0.22f)
+        if (active && translucent) MaterialTheme.colorScheme.primary.copy(alpha = 0.22f)
         else if (active) MaterialTheme.colorScheme.primaryContainer
         else if (useGlass) liquidGlassContainerColor(background)
         else background,
         label = "modeContainer",
     )
     val content by animateColorAsState(
-        if (active && glassActive) MaterialTheme.colorScheme.primary
+        if (active && translucent) MaterialTheme.colorScheme.primary
         else if (active) MaterialTheme.colorScheme.onPrimaryContainer else foreground, label = "modeContent",
     )
     val glassModifier = if (useGlass) {
@@ -621,11 +623,12 @@ internal fun PlayerUtilityControls(
     val textContext = LocalContext.current
     val colors = MaterialTheme.colorScheme
     val glass = LocalLiquidGlass.current
+    val translucent = isTranslucent || glass
     val solidContainer = LocalPlayerButtonContainer.current
     val solidContent = LocalPlayerButtonContent.current
-    val pillForeground = if (glass) LocalPlayerForeground.current else (solidContent ?: colors.onSecondaryContainer)
-    val railColor = if (glass) Color.Transparent else colors.surfaceContainerLow
-    val segmentColor = if (glass) pillForeground.copy(alpha = 0.14f) else (solidContainer ?: colors.secondaryContainer)
+    val pillForeground = if (translucent) LocalPlayerForeground.current else (solidContent ?: colors.onSecondaryContainer)
+    val railColor = if (translucent) Color.Transparent else colors.surfaceContainerLow
+    val segmentColor = if (translucent) pillForeground.copy(alpha = 0.14f) else (solidContainer ?: colors.secondaryContainer)
     val iconSize = if (isTranslucent) 19.dp else 20.dp
     val pillHeight = if (isTranslucent) 58.dp else 62.dp
 
@@ -659,6 +662,7 @@ internal fun PlayerUtilityControls(
                 ),
                 iconSize = iconSize,
                 useGlass = glass,
+                isTranslucent = translucent,
                 modifier = Modifier.weight(1f).fillMaxHeight(),
             )
             val eqEnabled by remember(player) { player.isEqualizerEnabled }
@@ -682,6 +686,7 @@ internal fun PlayerUtilityControls(
                 shape = RoundedCornerShape(8.dp),
                 iconSize = iconSize,
                 useGlass = glass,
+                isTranslucent = translucent,
                 modifier = Modifier.weight(1f).fillMaxHeight(),
                 haptic = HapticFeedbackType.ContextClick,
             )
@@ -702,6 +707,7 @@ internal fun PlayerUtilityControls(
                 ),
                 iconSize = iconSize,
                 useGlass = glass,
+                isTranslucent = translucent,
                 modifier = Modifier.weight(1f).fillMaxHeight(),
                 // Repeat one is the last stop before off.
                 haptic = if (state.repeatMode == Player.REPEAT_MODE_ONE) HapticFeedbackType.ToggleOff else HapticFeedbackType.ToggleOn,
