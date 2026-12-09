@@ -63,7 +63,7 @@ jobs:
 
       - name: Verify download, playback and scrobbler regressions
         run: >-
-          ./gradlew :app:testDebugUnitTest
+          ./gradlew :app:testDebugUnitTest :core:testDebugUnitTest
           --tests 'com.aelokia.music.data.download.YouTubeDownloadResolverTest'
           --tests 'com.aelokia.music.data.download.TrackDownloadTransferTest'
           --tests 'com.aelokia.music.data.download.DownloadPayloadValidationTest'
