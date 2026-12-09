@@ -2166,6 +2166,7 @@ internal fun FullPlayer(
                 trigger = likeAnimationTrigger,
                 trackKey = lyricsTrackKey(track),
                 modifier = Modifier.fillMaxSize(),
+                isOpen = isOpen,
             )
         }
     }
