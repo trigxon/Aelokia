@@ -98,6 +98,7 @@ jobs:
           --tests 'com.aelokia.music.data.repository.ScrobbleRepositoryTest'
           --tests 'com.aelokia.music.data.backup.BackupScrobblerCredentialsTest'
           --tests 'com.aelokia.music.ui.settings.SettingsClearAllDataTest'
+          --tests 'com.aelokia.music.ui.wrapped.components.WrappedPaletteHueTest'
           :core:testDebugUnitTest --tests 'com.aelokia.core.*'
           -Dorg.gradle.jvmargs="${GRADLE_HEAP} -XX:+UseParallelGC -XX:MaxMetaspaceSize=1g"
           -Dkotlin.daemon.jvmargs="${KOTLIN_HEAP} -XX:+UseParallelGC"
