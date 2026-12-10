@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AELOKIA</string>
+    <string name="app_name" translatable="false">AELOKIA</string>
     <string name="widget_name">AELOKIA Player</string>
     <string name="widget_description">Artwork, track details and playback controls for every media app</string>
     <string name="widget_obsidian_name">AELOKIA Obsidian Glass</string>
