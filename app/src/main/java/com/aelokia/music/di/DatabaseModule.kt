@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.room.Room
 import androidx.room.migration.Migration
 import com.aelokia.music.data.local.db.AppDatabase
+import com.aelokia.music.data.local.db.COMPANION_PLAYLIST_MIGRATION
 import com.aelokia.music.data.local.db.ArtworkCacheDao
 import com.aelokia.music.data.local.db.SavedPlaylistDao
 import com.aelokia.music.data.local.db.RecommendationExclusionDao
@@ -336,6 +337,7 @@ object DatabaseModule {
                 migration13To14,
                 migration14To15,
                 com.aelokia.music.data.local.db.LISTENING_HISTORY_MIGRATION,
+                COMPANION_PLAYLIST_MIGRATION,
             )
             .build()
 

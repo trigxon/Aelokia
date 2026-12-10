@@ -16,7 +16,7 @@ import com.aelokia.music.data.podcast.PodcastProgressEntity
         RelatedGraphEdgeEntity::class,
         PodcastProgressEntity::class,
     ],
-    version = 16,
+    version = 17,
     exportSchema = false,
 )
 abstract class AppDatabase : RoomDatabase() {
