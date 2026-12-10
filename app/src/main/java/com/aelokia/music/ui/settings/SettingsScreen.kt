@@ -1545,6 +1545,7 @@ fun SettingsScreen(
                                 },
                                 checked = misc.fluidBeatSyncEnabled,
                                 onCheckedChange = viewModel::setFluidBeatSyncEnabled,
+                                enabled = misc.nowPlayingBackgroundStyle == com.aelokia.music.data.local.NowPlayingBackgroundStyle.FLUID,
                                 position = position,
                                 isHighlighted = (highlightedSettingId == "appearance.fluid_beat_sync"),
                             )
