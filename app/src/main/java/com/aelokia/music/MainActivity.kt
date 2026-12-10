@@ -293,7 +293,7 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
      */
     override fun onStop() {
         super.onStop()
-        com.aelokia.music.diagnostics.AppLog.flush()
+        com.aelokia.music.diagnostics.AppLog.flushAsync()
     }
 
     /**
