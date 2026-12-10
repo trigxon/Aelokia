@@ -9,11 +9,13 @@ import com.aelokia.music.data.wrapped.WrappedListeningPeriod
 import com.aelokia.music.data.wrapped.WrappedPreparationStage
 import com.aelokia.music.data.wrapped.WrappedRepository
 import com.aelokia.music.data.wrapped.WrappedSourceCoverage
+import com.aelokia.music.playback.WrappedSoundtrack
 import com.aelokia.music.ui.wrapped.data.WrappedMockData
 import com.aelokia.music.ui.wrapped.data.WrappedStats
 import com.aelokia.music.ui.wrapped.data.toWrappedStats
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
+import javax.inject.Provider
 import kotlin.random.Random
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -77,7 +79,10 @@ sealed interface WrappedUiState {
 class WrappedViewModel @Inject constructor(
     private val wrappedRepository: WrappedRepository,
     private val artworkPreparer: WrappedArtworkPreparer,
+    soundtrackProvider: Provider<WrappedSoundtrack>,
 ) : ViewModel() {
+    private val preview = lazy(soundtrackProvider::get)
+    val soundtrack: WrappedSoundtrack by preview
 
     private val _uiState = MutableStateFlow<WrappedUiState>(WrappedUiState.Preparing())
     val uiState: StateFlow<WrappedUiState> = _uiState.asStateFlow()
@@ -95,7 +100,10 @@ class WrappedViewModel @Inject constructor(
     fun cancel() {
         loadJob?.cancel()
         loadJob = null
+        if (preview.isInitialized()) soundtrack.close()
     }
+
+    override fun onCleared() = cancel()
 
     fun openDebugPrototype() {
         loadJob?.cancel()
