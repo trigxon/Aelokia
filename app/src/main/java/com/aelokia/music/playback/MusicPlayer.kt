@@ -2830,7 +2830,6 @@ class MusicPlayer @Inject constructor(
                     }
                     internalDirectPrefEnabled = false
                     applicationScope.launch {
-                        runCatching { UsbExclusivePrefs.setEnabled(appContext, false) }
                         runCatching {
                             com.aelokia.music.playback.usb.InternalDirectPrefs.setEnabled(appContext, false)
                         }
