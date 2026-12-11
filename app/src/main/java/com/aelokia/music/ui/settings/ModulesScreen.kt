@@ -418,7 +418,7 @@ fun ModulesScreen(
 
             item {
                 Card(
-                    onClick = { if (!busy) picker.launch(arrayOf("*/*")) },
+                    onClick = { if (!busy) com.aelokia.music.ui.common.launchSafely(picker, arrayOf("*/*"), textContext) },
                     shape = RoundedCornerShape(20.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer),
                     modifier = Modifier.fillMaxWidth(),

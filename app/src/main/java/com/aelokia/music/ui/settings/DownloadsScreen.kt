@@ -798,8 +798,10 @@ fun DownloadsScreen(
             isUsable = !customLocationStale,
             onChoose = {
                 showLocationDialog = false
-                locationPicker.launch(
+                com.aelokia.music.ui.common.launchSafely(
+                    locationPicker,
                     runCatching { android.net.Uri.parse(downloadTreeUri) }.getOrNull(),
+                    context,
                 )
             },
             onReset = {
