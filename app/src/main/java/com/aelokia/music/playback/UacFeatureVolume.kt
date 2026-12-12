@@ -46,9 +46,11 @@ class UacFeatureVolume(
     private var minRaw: Int = DEFAULT_MIN_RAW
     private var maxRaw: Int = DEFAULT_MAX_RAW
     private var resRaw: Int = DEFAULT_RES_RAW
+    private var lastWrittenMuted: Boolean? = null
 
     fun attach(): Boolean {
         available = false
+        lastWrittenMuted = null
         val ids = parseFeatureUnitIds().ifEmpty { FALLBACK_UNIT_IDS.toList() }
         for (id in ids.distinct()) {
             val found = discoverChannels(id)
@@ -62,7 +64,7 @@ class UacFeatureVolume(
             featureUnitId = id
             channels = verifiedChannels
             available = true
-            writeMute(id, false)
+            if (writeMute(id, false)) lastWrittenMuted = false
             Log.i(
                 TAG,
                 "Feature Unit volume verified id=0x${id.toString(16)} " +
@@ -111,7 +113,12 @@ class UacFeatureVolume(
         for (channel in channels) {
             if (writeVolume(featureUnitId, channel, coded)) ok = true
         }
-        writeMute(featureUnitId, clamped <= 0f)
+        val shouldMute = clamped <= 0f
+        if (shouldMute || lastWrittenMuted != false) {
+            if (writeMute(featureUnitId, shouldMute)) {
+                lastWrittenMuted = shouldMute
+            }
+        }
         return ok
     }
 
@@ -470,7 +477,7 @@ class UacFeatureVolume(
         const val DEFAULT_MIN_RAW = -15872 // -62.0 dB in 1/256 dB units
         const val DEFAULT_MAX_RAW = 0      //   0.0 dB
         const val DEFAULT_RES_RAW = 256    //   1.0 dB step alignment
-        private const val PERCEPTUAL_FLOOR_DB = -62.0
+        private const val PERCEPTUAL_FLOOR_DB = -48.0
         val CHANNELS_TO_TRY = intArrayOf(0, 1, 2)
         val FALLBACK_UNIT_IDS = intArrayOf(0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A)
 
