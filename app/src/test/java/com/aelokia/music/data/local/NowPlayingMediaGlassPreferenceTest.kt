@@ -36,7 +36,8 @@ class NowPlayingMediaGlassPreferenceTest {
 
             prefs.setNowPlayingMediaGlassEnabled(true)
             withTimeout(5_000L) { prefs.settings.first { it.nowPlayingMediaGlassEnabled } }
-            assertThat(theme.prefs.first().liquidGlass).isFalse()
+            // Liquid Glass (the iOS-style layout) is enabled by default now.
+            assertThat(theme.prefs.first().liquidGlass).isTrue()
 
             theme.setLiquidGlass(true)
             prefs.setNowPlayingMediaGlassEnabled(false)

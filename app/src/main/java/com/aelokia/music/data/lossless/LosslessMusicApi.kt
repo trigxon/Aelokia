@@ -1427,7 +1427,7 @@ class LosslessMusicApi @Inject constructor(
                     continue
                 }
 
-                Log.i("AELOKIAAddonChoice", "searchCandidateIndex=${candidatePositions[trackId] ?: -1} requestedQuality=$q formatId=$formatId hybrid=${hybridUrl != null}")
+                Log.i("AelokiaAddonChoice", "searchCandidateIndex=${candidatePositions[trackId] ?: -1} requestedQuality=$q formatId=$formatId hybrid=${hybridUrl != null}")
                 Log.i(TAG, "resolveFromAddon: Acquired stream for track $trackId: formatId=$formatId, bitDepth=${effectiveBitDepth ?: "unknown"}, sampleRate=${effectiveSampleRate}Hz, codec=$streamCodec")
                 consecutiveFailures = 0
                 failureCooldownUntilMs = 0L

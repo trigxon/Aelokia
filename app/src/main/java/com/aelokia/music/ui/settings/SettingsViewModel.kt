@@ -975,7 +975,18 @@ class SettingsViewModel @Inject constructor(
             settingsPreferences.setPersistentShuffle(enabled)
         }
 
+    fun setAutoSaveLikedOnPlay(enabled: Boolean) =
+        launchSettingsAction("update auto-save liked songs setting") {
+            settingsPreferences.setAutoSaveLikedOnPlay(enabled)
+        }
+
+    fun setAutoSaveLikedQuality(quality: Int) =
+        launchSettingsAction("update auto-save liked songs quality") {
+            settingsPreferences.setAutoSaveLikedQuality(quality)
+        }
+
     fun setWordByWordLyrics(enabled: Boolean) = launchSettingsAction("update word-by-word lyrics") { settingsPreferences.setWordByWordLyrics(enabled) }
+    fun setContributeLyrics(enabled: Boolean) = launchSettingsAction("update contribute lyrics") { settingsPreferences.setContributeLyrics(enabled) }
     fun setLyricsProvider(provider: com.aelokia.music.data.local.LyricsProvider) = launchSettingsAction("update lyrics provider") { settingsPreferences.setLyricsProvider(provider) }
     fun setLyricsOffsetMs(offsetMs: Long) = launchSettingsAction("update lyrics sync offset") {
         settingsPreferences.setLyricsOffsetMs(offsetMs.coerceIn(-10000L, 10000L))

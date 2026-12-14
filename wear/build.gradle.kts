@@ -132,7 +132,7 @@ dependencies {
 // source context and native symbols so crashes read as real code. Without it nothing uploads.
 sentry {
     val sentryToken = System.getenv("SENTRY_AUTH_TOKEN")?.takeIf { it.isNotBlank() }
-    org.set("clash-projects")
+    org.set("aelokia")
     projectName.set("aelokia-wear")
     authToken.set(sentryToken)
     autoUploadProguardMapping.set(sentryToken != null)

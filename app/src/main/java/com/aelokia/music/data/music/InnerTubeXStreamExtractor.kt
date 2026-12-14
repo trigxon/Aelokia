@@ -409,7 +409,7 @@ class InnerTubeXStreamExtractor @Inject constructor(
                 "prewarm", "close" -> Unit
                 "equals" -> proxy === args?.firstOrNull()
                 "hashCode" -> System.identityHashCode(proxy)
-                "toString" -> "AELOKIABotGuardTokenProvider"
+                "toString" -> "AelokiaBotGuardTokenProvider"
                 else -> null
             }
         }

@@ -2,6 +2,7 @@
 
 package com.aelokia.music.ui.player
 
+import com.aelokia.music.R
 import com.aelokia.music.data.local.SeekbarStyle
 import androidx.compose.material.icons.rounded.AddCircleOutline
 import androidx.compose.material.icons.rounded.CheckCircle
@@ -305,7 +306,6 @@ import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget
 import com.aelokia.music.ui.common.GroupGap
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.groupShape
 import com.aelokia.music.ui.theme.LocalLiquidGlass
@@ -349,6 +349,7 @@ internal fun FullPlayerLandscape(
     lyricsOffsetMs: Long = 0L,
     nowPlayingMiniLyricsEnabled: Boolean = false,
     seekbarStyle: SeekbarStyle = SeekbarStyle.DEFAULT,
+    nowPlayingDesign: com.aelokia.music.data.local.NowPlayingDesign = com.aelokia.music.data.local.NowPlayingDesign.CLASSIC,
     wavySeekbarEnabled: Boolean = (seekbarStyle == SeekbarStyle.WAVY),
     showSleeveCanvas: Boolean,
     canvas: com.aelokia.music.data.canvas.CanvasArtwork?,
@@ -363,7 +364,7 @@ internal fun FullPlayerLandscape(
     onToggleYouTubeLike: () -> Unit,
     onOpenArtist: (String) -> Unit,
     onTabChange: (FullPlayerTab) -> Unit,
-    shownDismissY: Float,
+    dismissPaused: Boolean,
     swipeThreshold: Float,
     onOpenSignalPath: () -> Unit = {},
     autoMixUi: AutoMixPopupState,
@@ -373,7 +374,12 @@ internal fun FullPlayerLandscape(
     onEnterFullscreen: () -> Unit = {},
     resolvedArtworkUrl: String? = null,
 ) {
+    val textContext = LocalContext.current
+
     val playerForeground = LocalPlayerForeground.current
+    val solidContainer = LocalPlayerButtonContainer.current
+    val solidContent = LocalPlayerButtonContent.current
+    val overlayControls = LocalLiquidGlass.current || solidContainer == null
     val windowActive = rememberPlayerWindowActive()
 
     Row(
@@ -391,7 +397,7 @@ internal fun FullPlayerLandscape(
             fullBleed = canvasFullBleed,
             resolvedArtworkUrl = resolvedArtworkUrl,
             onDoubleTapLike = onDoubleTapLike,
-            shownDismissY = shownDismissY,
+            dismissPaused = dismissPaused,
             swipeThreshold = swipeThreshold,
             isVideoActive = isVideoActive,
             onCloseVideo = onCloseVideo,
@@ -412,6 +418,10 @@ internal fun FullPlayerLandscape(
         ) {
             val resolvedProgressState = progressState ?: player.progressState
 
+            Column(
+                modifier = Modifier.fillMaxWidth().offset(y = (-8).dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
             NowPlayingMiniLyrics(
                 enabled = nowPlayingMiniLyricsEnabled,
                 trackKey = lyricsTrackKey(track),
@@ -513,8 +523,8 @@ internal fun FullPlayerLandscape(
                         onClick = hapticClick { onTabChange(FullPlayerTab.LYRICS) },
                         interactionSource = lyricsInteraction,
                         shape = CircleShape,
-                        color = liquidGlassContainerColor(playerForeground.copy(alpha = 0.14f)),
-                        contentColor = playerForeground.copy(alpha = 0.90f),
+                        color = liquidGlassContainerColor(solidContainer ?: playerForeground.copy(alpha = 0.14f)),
+                        contentColor = (solidContent ?: playerForeground).copy(alpha = 0.90f),
                         tonalElevation = 0.dp,
                         shadowElevation = 0.dp,
                         modifier = Modifier
@@ -527,7 +537,7 @@ internal fun FullPlayerLandscape(
                         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                             Icon(
                                 Icons.Rounded.FormatQuote,
-                                contentDescription = "Show lyrics",
+                                contentDescription = textContext.getString(R.string.player_show_lyrics_cd),
                                 modifier = Modifier.size(26.dp),
                             )
                         }
@@ -544,7 +554,7 @@ internal fun FullPlayerLandscape(
                 seekbarStyle = seekbarStyle,
                 wavyEnabled = wavySeekbarEnabled,
                 onSeek = player::seekTo,
-                isTranslucent = LocalLiquidGlass.current,
+                isTranslucent = overlayControls,
                 fallbackDurationMs = track.durationMs ?: state.durationMs,
                 primaryColor = ambientColor,
                 secondaryColor = ambientColor,
@@ -554,11 +564,10 @@ internal fun FullPlayerLandscape(
 
             Spacer(Modifier.height(0.dp))
 
-            val signalPath by player.signalPath.collectAsStateWithLifecycle()
             AppleMusicQualityBadge(
                 state = state,
-                signalPath = signalPath,
-                isTranslucent = LocalLiquidGlass.current,
+                signalPathFlow = player.signalPath,
+                isTranslucent = overlayControls,
                 autoMixUi = autoMixUi,
                 progressState = progressState,
                 onClick = onOpenSignalPath,
@@ -566,14 +575,15 @@ internal fun FullPlayerLandscape(
             )
             Spacer(Modifier.height(if (nowPlayingMiniLyricsEnabled) 10.dp else 14.dp))
 
-            MainControls(state, player, isTranslucent = LocalLiquidGlass.current)
+            MainControls(state, player, isTranslucent = overlayControls, design = nowPlayingDesign)
+            }
 
-            Spacer(Modifier.height(if (nowPlayingMiniLyricsEnabled) 16.dp else 26.dp))
+            Spacer(Modifier.height(if (nowPlayingMiniLyricsEnabled) 8.dp else 18.dp))
 
             PlayerUtilityControls(
                 state = state,
                 player = player,
-                isTranslucent = LocalLiquidGlass.current,
+                isTranslucent = overlayControls,
                 onOpenAudioControls = onOpenAudioControls,
                 modifier = Modifier.padding(top = 4.dp),
             )
@@ -596,7 +606,7 @@ internal fun LandscapeArtworkPane(
     canvas: com.aelokia.music.data.canvas.CanvasArtwork?,
     resolvedArtworkUrl: String?,
     onDoubleTapLike: () -> Unit,
-    shownDismissY: Float,
+    dismissPaused: Boolean,
     swipeThreshold: Float,
     isVideoActive: Boolean,
     onCloseVideo: () -> Unit,
@@ -605,6 +615,8 @@ internal fun LandscapeArtworkPane(
     fullBleed: Boolean,
     modifier: Modifier = Modifier,
 ) {
+    val textContext = LocalContext.current
+
     val haptics = LocalHapticFeedback.current
     var isArtworkDragging by remember { mutableStateOf(false) }
     var artworkDragX by remember { mutableFloatStateOf(0f) }
@@ -755,7 +767,7 @@ internal fun LandscapeArtworkPane(
                         canvas = canvas,
                         resolvedArtworkUrl = resolvedArtworkUrl,
                         isVideoActive = isVideoActive,
-                        pausedForTransition = shownDismissY > 1f,
+                        pausedForTransition = dismissPaused,
                         onCloseVideo = onCloseVideo,
                         onEnterFullscreen = onEnterFullscreen,
                         modifier = Modifier.fillMaxSize(),
@@ -785,7 +797,7 @@ internal fun LandscapeArtworkPane(
                             canvas = canvas,
                             resolvedArtworkUrl = resolvedArtworkUrl,
                             isVideoActive = false,
-                            pausedForTransition = shownDismissY > 1f,
+                            pausedForTransition = dismissPaused,
                             onCloseVideo = onCloseVideo,
                             onEnterFullscreen = onEnterFullscreen,
                             modifier = Modifier.fillMaxSize(),
@@ -823,7 +835,7 @@ internal fun LandscapeArtworkPane(
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
                                     Icons.Rounded.FastRewind,
-                                    contentDescription = "Seek rewind",
+                                    contentDescription = textContext.getString(R.string.player_seek_back_cd),
                                     tint = Color.White,
                                     modifier = Modifier.size(28.dp),
                                 )
@@ -868,7 +880,7 @@ internal fun LandscapeArtworkPane(
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
                                     Icons.Rounded.FastForward,
-                                    contentDescription = "Seek forward",
+                                    contentDescription = textContext.getString(R.string.player_seek_fwd_cd),
                                     tint = Color.White,
                                     modifier = Modifier.size(28.dp),
                                 )

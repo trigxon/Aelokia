@@ -68,5 +68,5 @@ internal object MetadataLog {
         android.util.Log.i(TAG, "[METADATA_SKIPPED] source=$source videoId=${videoId.orEmpty()} priority=low")
     }
 
-    private const val TAG = "AELOKIAMetadata"
+    private const val TAG = "AelokiaMetadata"
 }

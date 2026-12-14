@@ -16,45 +16,6 @@
 
 ---
 
-## Sponsors
-
-<table align="center">
-  <tr>
-    <td align="center" width="300">
-      <a href="https://app.greptile.com/signup?ref=MTY0NjAxOjkxMmI2MWJhLTU4NTEtNDJjNS04NTcxLTRjNDQ2ZTk1ZGYwYQ==">
-        <img src="docs/badges/btn_greptile.svg" height="32" alt="Code Reviews By Greptile" />
-      </a>
-      <br />
-      <sub>Code Review</sub>
-    </td>
-    <td align="center" width="300">
-      <a href="https://crowdin.com/project/aelokia-native">
-        <img src="https://img.shields.io/badge/Crowdin-Localization-2E3340?style=for-the-badge&logo=crowdin&logoColor=white" height="32" alt="Crowdin" />
-      </a>
-      <br />
-      <sub>Community Localization</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="300">
-      <a href="https://www.blacksmith.sh/">
-        <img src="docs/badges/btn_blacksmith.svg" height="32" alt="CI Powered By Blacksmith" />
-      </a>
-      <br />
-      <sub>CI Runners &amp; Caching</sub>
-    </td>
-    <td align="center" width="300">
-      <a href="https://sentry.io/">
-        <img src="docs/badges/btn_sentry.svg" height="32" alt="Error Monitoring By Sentry" />
-      </a>
-      <br />
-      <sub>Error Monitoring</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Overview
 
 Aelokia is a fast, native YouTube Music client for Android that looks great and sounds even better. Built with Material 3 Expressive and Liquid Glass UI, it gives you a clean, fluid design that adapts to your music.
@@ -132,6 +93,7 @@ For audio lovers, Aelokia packs Bit-Perfect USB DAC output, Lossless FLAC addon 
 - Dynamic Monet theming + 19 preset color palettes
 - Light, Dark, Pure Black (AMOLED), and Dynamic modes
 - Interactive home screen widgets & fluid tactile haptics
+- Wear OS companion app & Android TV build
 
 </td>
   </tr>
@@ -145,15 +107,18 @@ For audio lovers, Aelokia packs Bit-Perfect USB DAC output, Lossless FLAC addon 
 
 ### Installation
 
-[![Download APK](https://img.shields.io/badge/Download-Latest_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-universal-v5.3.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-Latest_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-universal-v5.4.0.apk)
 
-**[⬇ Aelokia v5.3.0 — Universal APK](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-universal-v5.3.0.apk)** — **the recommended build for most devices** (Android 10+). R8-optimized, works on all modern phones and tablets.
+**[⬇ Aelokia v5.4.0 — Universal APK](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-universal-v5.4.0.apk)** — **the recommended build for most devices** (Android 10+). R8-optimized, works on all modern phones and tablets.
 
-**Other variants** (same app, different packaging — see the [release page](https://github.com/trigxon/Aelokia/releases/tag/5.3.0) for details):
-1. **[Universal](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-universal-v5.3.0.apk)** — Android 10+ · recommended · smallest download with full optimizations
-2. **[Universal Uncompressed](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-v5.3.0-universal-uncompressed.apk)** — Android 10+ · raw unminified build for debugging and custom firmware
-3. **[Android 7 Legacy](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-v5.3.0-android7.apk)** — Android 7.0 – 9.0 · compressed native libraries for older package managers
-4. **[vivo Origin](https://github.com/trigxon/Aelokia/releases/download/5.3.0/Aelokia-v5.3.0-vivo-origin.apk)** — vivo OriginOS only · allowlisted package for Origin Island & music widget
+**Other variants** (same app, different packaging — see the [release page](https://github.com/trigxon/Aelokia/releases/tag/5.4.0) for details):
+1. **[Universal](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-universal-v5.4.0.apk)** — Android 10+ · recommended · smallest download with full optimizations
+2. **[Universal Uncompressed](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-universal-uncompressed.apk)** — Android 10+ · raw unminified build for debugging and custom firmware
+3. **[Android 7 Legacy](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-android7.apk)** — Android 7.0 – 9.0 · compressed native libraries for older package managers
+4. **[Android TV](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-tv.apk)** — Android TV / Google TV · landscape layouts and remote navigation
+5. **[Wear OS](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-wear.apk)** — Wear OS 3+ companion · controls playback from the paired watch
+6. **[vivo Origin](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-vivo-origin.apk)** — vivo OriginOS only · allowlisted package for Origin Island & music widget
+7. **[Wear OS (vivo Origin)](https://github.com/trigxon/Aelokia/releases/download/5.4.0/Aelokia-v5.4.0-wear-vivo-origin.apk)** — companion build that matches the vivo Origin app's package and signature
 
 ### Quick Setup
 

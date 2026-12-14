@@ -39,9 +39,9 @@ Automix transitions, lossless addons, and Bit-Perfect USB DAC output).
   and C++20 JNI (`app/src/main/cpp/`, 16 KB page-aligned) bundling `libsoxr`
   `0.1.3`, `DspProcessor`, `ParametricEq`, `DirectOutputStream`, and `automix/`.
 - **Tests:** JUnit 4, Truth, MockK, Robolectric, `kotlinx-coroutines-test` under
-  `app/src/test/java/com/aelokia/app/`.
+  `app/src/test/java/com/aelokia/music/`.
 
-### Architecture & package map (`app/src/main/java/com/aelokia/app/`)
+### Architecture & package map (`app/src/main/java/com/aelokia/music/`)
 
 - **Entry points & navigation:**
   - `AelokiaApplication` (`@HiltAndroidApp`, `ImageLoaderFactory`, installs
