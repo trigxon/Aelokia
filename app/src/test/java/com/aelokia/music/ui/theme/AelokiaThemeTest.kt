@@ -11,7 +11,7 @@ class AelokiaThemeTest {
         val scheme = Md3SchemeBuilder.buildAelokiaDarkScheme(amoled = false)
 
         assertThat(scheme.primary).isEqualTo(Color(0xFF8B5CF6))
-        assertThat(scheme.onPrimary).isEqualTo(Color(0xFF0A060F))
+        assertThat(scheme.onPrimary).isEqualTo(Color(0xFF140825))
         assertThat(scheme.surface).isEqualTo(Color(0xFF0A060F))
         assertThat(scheme.background).isEqualTo(Color(0xFF0D0812))
     }
@@ -21,7 +21,7 @@ class AelokiaThemeTest {
         val scheme = Md3SchemeBuilder.buildAelokiaDarkScheme(amoled = true)
 
         assertThat(scheme.primary).isEqualTo(Color(0xFF8B5CF6))
-        assertThat(scheme.onPrimary).isEqualTo(Color(0xFF0A060F))
+        assertThat(scheme.onPrimary).isEqualTo(Color(0xFF140825))
         assertThat(scheme.background).isEqualTo(Color.Black)
         assertThat(scheme.surface).isEqualTo(Color.Black)
         assertThat(scheme.surfaceContainerLowest).isEqualTo(Color.Black)
@@ -32,8 +32,8 @@ class AelokiaThemeTest {
     fun aelokiaLightScheme_usesBrandHighlights() {
         val scheme = Md3SchemeBuilder.buildAelokiaLightScheme()
 
-        assertThat(scheme.onPrimaryContainer).isEqualTo(Color(0xFF0A060F))
-        assertThat(scheme.inversePrimary).isEqualTo(Color(0xFF8B5CF6))
-        assertThat(scheme.inverseSurface).isEqualTo(Color(0xFF0A060F))
+        assertThat(scheme.onPrimaryContainer).isEqualTo(Color(0xFF17102A))
+        assertThat(scheme.inversePrimary).isEqualTo(Color(0xFFC9A0F0))
+        assertThat(scheme.inverseSurface).isEqualTo(Color(0xFF17102A))
     }
 }

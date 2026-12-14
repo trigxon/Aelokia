@@ -41,11 +41,11 @@ enum class ThemeMode(val storageValue: String) {
 
 data class ThemePrefs(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
-    val accentColor: String = "#006B58",
-    val accentLight: String = "#5ADBBC",
+    val accentColor: String = "#8B5CF6",
+    val accentLight: String = "#C9A0F0",
     val accentMode: AccentMode = AccentMode.DYNAMIC,
     val amoled: Boolean = false,
-    /** Optional translucent glass chrome. Off by default for clean Material You Expressive surfaces. */
+    /** iOS-style liquid-glass materials across the app. Enabled by default. */
     val liquidGlass: Boolean = true,
     /** Optional compact Material 3 floating dock instead of the standard bottom tabs. */
     val md3NavBar: Boolean = false,
@@ -53,7 +53,7 @@ data class ThemePrefs(
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures across the app. */
     val uiHaptics: Boolean = true,
-    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#8B5CF6 & #0A060F). */
+    /** Dedicated AELOKIA Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val aelokiaTheme: Boolean = false,
     val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,
@@ -85,8 +85,8 @@ class ThemePreferences @Inject constructor(
         .map { p ->
             ThemePrefs(
                 themeMode = ThemeMode.fromStorage(p.readSafely(Keys.THEME_MODE)),
-                accentColor = p.readSafely(Keys.ACCENT_COLOR) ?: "#006B58",
-                accentLight = p.readSafely(Keys.ACCENT_LIGHT) ?: "#5ADBBC",
+                accentColor = p.readSafely(Keys.ACCENT_COLOR) ?: "#8B5CF6",
+                accentLight = p.readSafely(Keys.ACCENT_LIGHT) ?: "#C9A0F0",
                 accentMode = AccentMode.fromStorage(p.readSafely(Keys.ACCENT_MODE)),
                 amoled = p.readSafely(Keys.AMOLED) ?: false,
                 liquidGlass = p.readSafely(Keys.LIQUID_GLASS) ?: true,

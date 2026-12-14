@@ -65,7 +65,7 @@ data class ThemeUiState(
      *  (wallpaper) only takes over when no now-playing color is active:
      *  now-playing wins, wallpaper-dynamic is next, manual/mono last. */
     val isNowPlayingThemed: Boolean = false,
-    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#8B5CF6 & #0A060F). */
+    /** Dedicated AELOKIA Signature Theme inspired by the app logo icon (#8B5CF6 & #0A060F). */
     val isAelokiaTheme: Boolean = false,
     val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,
@@ -317,13 +317,13 @@ class ThemeRepository @Inject constructor(
         applicationScope,
         SharingStarted.Eagerly,
         ThemeUiState(
-            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#006B58", false),
+            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#8B5CF6", false, false, useLegacyColors = true),
+            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#8B5CF6", false),
             themeMode = ThemeMode.SYSTEM,
-            colorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
+            colorScheme = Md3SchemeBuilder.buildDarkScheme("#8B5CF6", false, false, useLegacyColors = true),
             amoled = false,
             mode = AccentMode.DYNAMIC,
-            accentColorHex = "#006B58",
+            accentColorHex = "#8B5CF6",
             useCustomFont = true,
             liquidGlass = true,
             md3NavBar = false,
