@@ -115,7 +115,6 @@ import com.aelokia.music.ui.common.ExpressiveHeader
 import com.aelokia.music.ui.common.ExpressiveMotion
 import com.aelokia.music.ui.common.GroupOuterRadius
 import com.aelokia.music.ui.common.PlaylistCover
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget

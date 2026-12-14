@@ -160,7 +160,6 @@ import com.aelokia.music.ui.common.HeaderActionIcon
 import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMiniTrayData
 import com.aelokia.music.ui.common.TrackMiniTraySheet
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.WindowSizeClass
 import com.aelokia.music.ui.common.rememberWindowSizeClass
 import com.aelokia.music.ui.common.TrackMenuCapabilities

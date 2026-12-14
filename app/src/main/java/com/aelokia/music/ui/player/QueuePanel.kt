@@ -295,7 +295,6 @@ import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget
 import com.aelokia.music.ui.common.GroupGap
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.groupShape
 import com.aelokia.music.ui.theme.Backdrop
@@ -522,7 +521,7 @@ internal fun QueuePanel(
             state = listState,
             modifier = Modifier
                 .fillMaxSize()
-                .clip(TopCurvedSectionClipShape(horizontalInset = 0.dp, cornerRadius = 28.dp)),
+                .clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)),
             contentPadding = PaddingValues(bottom = bottomPadding),
             verticalArrangement = Arrangement.spacedBy(GroupGap),
         ) {

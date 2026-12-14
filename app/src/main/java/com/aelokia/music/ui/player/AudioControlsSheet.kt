@@ -314,7 +314,6 @@ import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget
 import com.aelokia.music.ui.common.GroupGap
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.groupShape
 import com.aelokia.music.ui.theme.LocalLiquidGlass

@@ -109,7 +109,6 @@ import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveHeader
 import com.aelokia.music.ui.common.PlaylistCover
-import com.aelokia.music.ui.common.TopCurvedSectionClipShape
 import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget
