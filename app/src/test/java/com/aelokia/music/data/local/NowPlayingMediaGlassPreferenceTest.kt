@@ -32,16 +32,16 @@ class NowPlayingMediaGlassPreferenceTest {
             val store = PreferenceDataStoreFactory.create(scope = scope, produceFile = { File(tmpDir.root, "media_glass.preferences_pb") })
             val prefs = SettingsPreferences(store, mockk<Context>(relaxed = true))
             val theme = ThemePreferences(store)
-            assertThat(prefs.settings.first().nowPlayingMediaGlassEnabled).isFalse()
+            assertThat(prefs.settings.first().nowPlayingMediaGlassEnabled).isTrue()
 
-            prefs.setNowPlayingMediaGlassEnabled(true)
-            withTimeout(5_000L) { prefs.settings.first { it.nowPlayingMediaGlassEnabled } }
+            prefs.setNowPlayingMediaGlassEnabled(false)
+            withTimeout(5_000L) { prefs.settings.first { !it.nowPlayingMediaGlassEnabled } }
             // Liquid Glass (the iOS-style layout) is enabled by default now.
             assertThat(theme.prefs.first().liquidGlass).isTrue()
 
             theme.setLiquidGlass(true)
-            prefs.setNowPlayingMediaGlassEnabled(false)
-            withTimeout(5_000L) { prefs.settings.first { !it.nowPlayingMediaGlassEnabled } }
+            prefs.setNowPlayingMediaGlassEnabled(true)
+            withTimeout(5_000L) { prefs.settings.first { it.nowPlayingMediaGlassEnabled } }
             assertThat(withTimeout(5_000L) { theme.prefs.first { it.liquidGlass } }.liquidGlass).isTrue()
         } finally {
             scope.coroutineContext.job.cancelAndJoin()
