@@ -1,5 +1,22 @@
 # Changelog
 
+## [5.4.1] - 2026-12-15
+
+### ✨ What's New
+
+* **Fresh Defaults, Your Sound:** Aelokia now starts exactly right — Wavy seekbar, fluid artwork background with beat-synced motion, full-screen music video, mini lyrics, gradient-blurred canvas, Music Haptics, pause-at-zero-volume, fast-start playback and the Material 3 navigation bar are all on out of the box.
+* **About, Reworked:** Made by Developer Pathan — and our project section now spotlights **JEE ADV OSINT**.
+* **Support That Reaches Us:** Buy Me a Coffee and a single USDT address (with one-tap copy) now go straight to this project's developer.
+
+### 🛠️ Fixed / Changed
+
+* **No more pop-ups at hello:** the "Join With Us" community dialog and its old-brand Telegram/Discord links are gone completely.
+* **Honest desktop status:** the desktop app is clearly marked as under development — no download claims.
+* Old-brand community entries, contributor listings and stale links were scrubbed from Settings, docs and templates.
+* Includes all upstream LastWave-Native 5.4.0 fixes: Ktor JSON playback fixes, mood playlist loading, scrobble key handling, lyrics romanization, UI jank and launch-CPU reductions, and optional pause/resume at zero media volume.
+
+---
+
 ## [5.2.1] - 2026-11-13
 
 ### ✨ What's New

@@ -116,9 +116,9 @@ enum class SeekbarStyle(val id: String) {
         fun fromId(id: String?, legacyWavyEnabled: Boolean?): SeekbarStyle {
             if (id != null) {
                 return entries.firstOrNull { it.id == id }
-                    ?: if (legacyWavyEnabled == true) WAVY else DEFAULT
+                    ?: if (legacyWavyEnabled == false) DEFAULT else WAVY
             }
-            return if (legacyWavyEnabled == true) WAVY else DEFAULT
+            return if (legacyWavyEnabled == false) DEFAULT else WAVY
         }
     }
 }
@@ -174,7 +174,7 @@ enum class HiResStart(val id: String, val title: String, val subtitle: String) {
 
     companion object {
         fun fromId(id: String?, legacyAutoUpgrade: Boolean?): HiResStart =
-            entries.firstOrNull { it.id == id } ?: if (legacyAutoUpgrade == false) NEVER else DIRECT
+            entries.firstOrNull { it.id == id } ?: if (legacyAutoUpgrade == false) NEVER else FAST
     }
 }
 
@@ -215,7 +215,7 @@ data class MiscSettings(
      *  updating live as that track changes. Falls back to the user's
      *  regular selected accent whenever nothing is playing or artwork
      *  colors can't be extracted — see ThemeRepository.updateNowPlayingArtwork. */
-    val dynamicNowPlayingEnabled: Boolean = false,
+    val dynamicNowPlayingEnabled: Boolean = true,
     /** "Use Application Font" — on: the bundled Google Sans Flex variable
      *  font (see ui/theme/Type.kt); off: the device's own system font.
      *  Defaults on so the app ships with its own identity out of the box. */
@@ -227,7 +227,7 @@ data class MiscSettings(
     /** When true, the player attempts to resolve and stream lossless / Hi-Res audio
      *  directly from lossless CDN when a high-confidence match exists. Falls back to YouTube Music. */
     val preferLosslessStreaming: Boolean = true,
-    val hiResStart: HiResStart = HiResStart.DIRECT,
+    val hiResStart: HiResStart = HiResStart.FAST,
     /** When true, the player also queries installed provider modules in
      *  parallel with the addon; a module hit plays instantly on miss. */
     val preferProviderModules: Boolean = true,
@@ -255,11 +255,11 @@ data class MiscSettings(
     /** When true, shows floating button now playing instead of the bottom mini player card (Settings -> Experimental). */
     val buttonNowPlayingEnabled: Boolean = false,
     val miniPlayerTimelineEnabled: Boolean = false,
-    /** Opt-in: show the active synced lyric line above the progress bar on Now Playing. */
-    val nowPlayingMiniLyricsEnabled: Boolean = false,
+    /** Show the active synced lyric line above the progress bar on Now Playing. On by default. */
+    val nowPlayingMiniLyricsEnabled: Boolean = true,
     /** When true, shows synced music video option in the Now Playing menu (Settings -> Experimental). On by default. */
     val musicVideoEnabled: Boolean = true,
-    val musicVideoFullBleed: Boolean = false,
+    val musicVideoFullBleed: Boolean = true,
     val nowPlayingDesign: NowPlayingDesign = NowPlayingDesign.CLASSIC,
     /** When true (default), shows AutoEQ and Parametric EQ card in Now Playing audio controls sheet. */
     val showAutoEqInVolumePanel: Boolean = true,
@@ -290,14 +290,14 @@ data class MiscSettings(
     val crossfadeSeconds: Int = 5,
     /** Player seekbar visual style (Default, Wavy, Waveform). */
     val lyricsStyle: LyricsStyle = LyricsStyle.WAVE,
-    val seekbarStyle: SeekbarStyle = SeekbarStyle.DEFAULT,
+    val seekbarStyle: SeekbarStyle = SeekbarStyle.WAVY,
     /** Animated wavy seekbar in the player (kept for backward compatibility). */
     val wavySeekbarEnabled: Boolean = (seekbarStyle == SeekbarStyle.WAVY),
     val rotatingBackgroundEnabled: Boolean = true,
     /** Background visual style behind Now Playing. */
     val nowPlayingBackgroundStyle: NowPlayingBackgroundStyle = NowPlayingBackgroundStyle.FLUID,
-    /** Enable glass in Now Playing over videos or Canvas independently of the app theme. */
-    val nowPlayingMediaGlassEnabled: Boolean = false,
+    /** Enable glass in Now Playing over videos or Canvas independently of the app theme. On by default. */
+    val nowPlayingMediaGlassEnabled: Boolean = true,
     /** Monet color source when Now Playing background uses Monet Dynamic Color. */
     val nowPlayingMonetMode: NowPlayingMonetMode = NowPlayingMonetMode.ARTWORK,
     /** Custom hex seed for Now Playing Monet Dynamic Color when [nowPlayingMonetMode] is CUSTOM. */
@@ -307,7 +307,7 @@ data class MiscSettings(
     val lyricsRotatingBackgroundEnabled: Boolean = false,
     /** When true (default), fluid background motion dynamically surges and pulses to musical beats.
      *  When false, fluid background moves at a steady constant speed. */
-    val fluidBeatSyncEnabled: Boolean = false,
+    val fluidBeatSyncEnabled: Boolean = true,
     /** When true, keeps the screen from turning off when the user has the lyrics view open. */
     val keepLyricsScreenAwake: Boolean = true,
     /** Seconds of inactivity before the floating lyrics buttons (font size,
@@ -372,8 +372,8 @@ data class MiscSettings(
     val canvasEnabled: Boolean = true,
     /** When true, portrait motion artwork is displayed edge-to-edge behind player controls. */
     val canvasFullBleed: Boolean = true,
-    /** When true, canvas video loops melt into ambient background gradients with a bottom fade. */
-    val canvasGradientBlurEnabled: Boolean = false,
+    /** When true (default), canvas video loops melt into ambient background gradients with a bottom fade. */
+    val canvasGradientBlurEnabled: Boolean = true,
     /** When true, canvas video loops may be fetched over cellular data. */
     val canvasOverCellular: Boolean = true,
     /** When false, podcast shelves, screens and episode search stay hidden.
@@ -383,18 +383,17 @@ data class MiscSettings(
      *  tears down the playback service. When false, playback keeps running in
      *  the background after the task is removed. */
     val stopPlaybackOnTaskRemoved: Boolean = false,
-    val pauseOnZeroVolume: Boolean = false,
+    val pauseOnZeroVolume: Boolean = true,
     val persistentShuffle: Boolean = false,
     val suppressYouTubeLoginPrompt: Boolean = false,
-    val hasDismissedJoinSupportPrompt: Boolean = false,
     /** Display name used in AELOKIA Jam sessions. */
     val jamDisplayName: String = "",
     /** Custom Jam WebSocket server URL. */
     val jamServerUrl: String = "wss://jam.clashgram.org/ws",
     /** Jam Room Mode default: "collaborative" or "host_only". */
     val jamRoomMode: String = "collaborative",
-    /** Apple Music-style tactile rhythm synchronization. */
-    val musicHapticsEnabled: Boolean = false,
+    /** Apple Music-style tactile rhythm synchronization. On by default. */
+    val musicHapticsEnabled: Boolean = true,
     val musicHapticsMode: MusicHapticsMode = MusicHapticsMode.WHOLE_SONG,
     val musicHapticsIntensity: MusicHapticsIntensity = MusicHapticsIntensity.MEDIUM,
     val musicHapticsEngineMode: MusicHapticsEngineMode = MusicHapticsEngineMode.AUTO,
@@ -634,7 +633,6 @@ class SettingsPreferences @Inject constructor(
         val PAUSE_ON_ZERO_VOLUME = booleanPreferencesKey("ak_pause_on_zero_volume")
         val PERSISTENT_SHUFFLE = booleanPreferencesKey("persistent_shuffle")
         val SUPPRESS_YOUTUBE_LOGIN_PROMPT = booleanPreferencesKey("ak_suppress_youtube_login_prompt")
-        val HAS_DISMISSED_JOIN_SUPPORT_PROMPT = booleanPreferencesKey("ak_has_dismissed_join_support_prompt")
         val JAM_DISPLAY_NAME = stringPreferencesKey("ak_jam_display_name")
         val JAM_SERVER_URL = stringPreferencesKey("ak_jam_server_url")
         val JAM_ROOM_MODE = stringPreferencesKey("ak_jam_room_mode")
@@ -676,7 +674,7 @@ class SettingsPreferences @Inject constructor(
             val primaryAddon = resolvedAddons.firstOrNull { it.enabled } ?: resolvedAddons.firstOrNull()
 
             MiscSettings(
-                dynamicNowPlayingEnabled = p.readSafely(Keys.DYNAMIC_NOW_PLAYING) ?: false,
+                dynamicNowPlayingEnabled = p.readSafely(Keys.DYNAMIC_NOW_PLAYING) ?: true,
                 useCustomFont = p.readSafely(Keys.USE_CUSTOM_FONT) ?: true,
                 useBoldFont = p.readSafely(Keys.USE_BOLD_FONT) ?: false,
                 collapsingNavBar = p.readSafely(Keys.COLLAPSING_NAV_BAR) ?: true,
@@ -695,9 +693,9 @@ class SettingsPreferences @Inject constructor(
                 systemEffectsMode = p.readSafely(Keys.SYSTEM_EFFECTS_MODE) ?: false,
                 buttonNowPlayingEnabled = p.readSafely(Keys.BUTTON_NOW_PLAYING_ENABLED) ?: false,
                 miniPlayerTimelineEnabled = p.readSafely(Keys.MINI_PLAYER_TIMELINE_ENABLED) ?: false,
-                nowPlayingMiniLyricsEnabled = p.readSafely(Keys.NOW_PLAYING_MINI_LYRICS_ENABLED) ?: false,
+                nowPlayingMiniLyricsEnabled = p.readSafely(Keys.NOW_PLAYING_MINI_LYRICS_ENABLED) ?: true,
                 musicVideoEnabled = p.readSafely(Keys.MUSIC_VIDEO_ENABLED) ?: true,
-                musicVideoFullBleed = p.readSafely(Keys.MUSIC_VIDEO_FULL_BLEED) ?: false,
+                musicVideoFullBleed = p.readSafely(Keys.MUSIC_VIDEO_FULL_BLEED) ?: true,
                 nowPlayingDesign = NowPlayingDesign.fromId(p.readSafely(Keys.NOW_PLAYING_DESIGN)),
                 showAutoEqInVolumePanel = p.readSafely(Keys.SHOW_AUTO_EQ_IN_VOLUME_PANEL) ?: true,
                 isStudioMasterClarityEnabled = p.readSafely(Keys.MUSIC_ENHANCER) ?: true,
@@ -730,11 +728,11 @@ class SettingsPreferences @Inject constructor(
                     p.readSafely(Keys.ROTATING_BACKGROUND_ENABLED),
                 ),
                 nowPlayingMonetMode = NowPlayingMonetMode.fromId(p.readSafely(Keys.NOW_PLAYING_MONET_MODE)),
-                nowPlayingMediaGlassEnabled = p.readSafely(Keys.NOW_PLAYING_MEDIA_GLASS_ENABLED) ?: false,
+                nowPlayingMediaGlassEnabled = p.readSafely(Keys.NOW_PLAYING_MEDIA_GLASS_ENABLED) ?: true,
                 nowPlayingMonetColorHex = p.readSafely(Keys.NOW_PLAYING_MONET_COLOR)
                     ?.takeIf { it.isNotBlank() } ?: "#7C4DFF",
                 lyricsRotatingBackgroundEnabled = p.readSafely(Keys.LYRICS_ROTATING_BACKGROUND_ENABLED) ?: false,
-                fluidBeatSyncEnabled = p.readSafely(Keys.FLUID_BEAT_SYNC_ENABLED) ?: false,
+                fluidBeatSyncEnabled = p.readSafely(Keys.FLUID_BEAT_SYNC_ENABLED) ?: true,
                 keepLyricsScreenAwake = p.readSafely(Keys.KEEP_LYRICS_SCREEN_AWAKE) ?: true,
                 lyricsButtonsAutoHideSeconds =
                     sanitizeLyricsButtonsAutoHideSeconds(p.readSafely(Keys.LYRICS_BUTTONS_AUTO_HIDE_SECONDS)),
@@ -766,14 +764,13 @@ class SettingsPreferences @Inject constructor(
                 addonRace = p.readSafely(Keys.ADDON_RACE) ?: true,
                 canvasEnabled = p.readSafely(Keys.CANVAS_ENABLED) ?: true,
                 canvasFullBleed = p.readSafely(Keys.CANVAS_FULL_BLEED) ?: true,
-                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: false,
+                canvasGradientBlurEnabled = p.readSafely(Keys.CANVAS_GRADIENT_BLUR_ENABLED) ?: true,
                 canvasOverCellular = p.readSafely(Keys.CANVAS_OVER_CELLULAR) ?: true,
                 podcastsEnabled = p.readSafely(Keys.PODCASTS_ENABLED) ?: true,
                 stopPlaybackOnTaskRemoved = p.readSafely(Keys.STOP_PLAYBACK_ON_TASK_REMOVED) ?: false,
-                pauseOnZeroVolume = p.readSafely(Keys.PAUSE_ON_ZERO_VOLUME) ?: false,
+                pauseOnZeroVolume = p.readSafely(Keys.PAUSE_ON_ZERO_VOLUME) ?: true,
                 persistentShuffle = p.readSafely(Keys.PERSISTENT_SHUFFLE) ?: false,
                 suppressYouTubeLoginPrompt = p.readSafely(Keys.SUPPRESS_YOUTUBE_LOGIN_PROMPT) ?: false,
-                hasDismissedJoinSupportPrompt = p.readSafely(Keys.HAS_DISMISSED_JOIN_SUPPORT_PROMPT) ?: false,
                 jamDisplayName = p.readSafely(Keys.JAM_DISPLAY_NAME)?.trim().orEmpty(),
                 jamServerUrl = p.readSafely(Keys.JAM_SERVER_URL)?.trim().let { raw ->
                     when {
@@ -782,7 +779,7 @@ class SettingsPreferences @Inject constructor(
                     }
                 },
                 jamRoomMode = p.readSafely(Keys.JAM_ROOM_MODE)?.trim().takeIf { it == "host_only" || it == "collaborative" } ?: "collaborative",
-                musicHapticsEnabled = p.readSafely(Keys.MUSIC_HAPTICS_ENABLED) ?: false,
+                musicHapticsEnabled = p.readSafely(Keys.MUSIC_HAPTICS_ENABLED) ?: true,
                 musicHapticsMode = MusicHapticsMode.fromName(p.readSafely(Keys.MUSIC_HAPTICS_MODE)),
                 musicHapticsIntensity = MusicHapticsIntensity.fromName(p.readSafely(Keys.MUSIC_HAPTICS_INTENSITY)),
                 musicHapticsEngineMode = MusicHapticsEngineMode.fromName(p.readSafely(Keys.MUSIC_HAPTICS_ENGINE_MODE)),
@@ -1065,10 +1062,6 @@ class SettingsPreferences @Inject constructor(
 
     suspend fun setSuppressYouTubeLoginPrompt(suppress: Boolean) {
         dataStore.edit { it[Keys.SUPPRESS_YOUTUBE_LOGIN_PROMPT] = suppress }
-    }
-
-    suspend fun setDismissedJoinSupportPrompt(dismissed: Boolean = true) {
-        dataStore.edit { it[Keys.HAS_DISMISSED_JOIN_SUPPORT_PROMPT] = dismissed }
     }
 
     suspend fun setPreferLosslessStreaming(enabled: Boolean) {

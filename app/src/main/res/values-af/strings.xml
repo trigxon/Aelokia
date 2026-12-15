@@ -277,14 +277,11 @@
     <string name="settings_restore">Herstel</string>
     <string name="settings_restore_sub">Laai \'n rugsteun- of speellys-JSON</string>
     <string name="settings_section_about">Oor</string>
-    <string name="settings_updates_support">Bywerkings &amp; Ondersteuning</string>
-    <string name="settings_more_from_us">Meer van ons</string>
     <string name="settings_diagnostics">Voer diagnostiek uit</string>
     <string name="settings_diagnostics_sub">Deel logboeke vir probleemoplossing</string>
     <string name="settings_check_updates">Kyk vir bywerkings</string>
     <string name="settings_source_code">Bronkode</string>
-    <string name="settings_desktop_app">Laai rekenaarprogram af</string>
-    <string name="about_made_by">Gemaak deur die AELOKIA-span</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Kanselleer</string>
     <string name="common_done">Klaar</string>
@@ -1099,11 +1096,6 @@
     <string name="set_discord_paused_title">Wys wanneer onderbreek</string>
     <string name="set_discord_paused_on">Op • \'n Gestopte kaart bly vir tot 10 minute</string>
     <string name="set_discord_paused_off">Af • die kaart word skoongemaak sodra jy pouseer</string>
-    <string name="set_tg_sub">Sluit aan by @clashprojects op Telegram</string>
-    <string name="set_discord_support">Discord Ondersteuning</string>
-    <string name="set_discord_support_sub">Sluit aan by ons Discord-gemeenskap</string>
-    <string name="set_more_apps_sub">Sluit aan by @MaterialYouApp op Telegram</string>
-    <string name="toast_no_browser_tg">Geen versoenbare blaaier of Telegram-toepassing is beskikbaar nie</string>
     <string name="toast_no_browser">Geen versoenbare blaaier is beskikbaar nie</string>
     <string name="toast_no_browser_plain">Geen blaaier is beskikbaar nie</string>
     <string name="toast_no_browser_lfm">Geen blaaier beskikbaar om Last.fm te koppel nie</string>

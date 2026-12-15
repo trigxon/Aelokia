@@ -1,8 +1,6 @@
 # Credits
 
-Here are many more who helped us a lot, thankuuuuuuuuu >3333
-
-Everyone and everything Aelokia builds on, in one place.
+Everything Aelokia builds on, in one place.
 
 ## Open-source projects
 
@@ -42,25 +40,5 @@ Everyone and everything Aelokia builds on, in one place.
 
 - **[ListenBrainz](https://listenbrainz.org/)**, **[MusicBrainz](https://musicbrainz.org/)** & **[Cover Art Archive](https://coverartarchive.org/)**: listening history, metadata & covers
 - **[Libre.fm](https://libre.fm/)**: open scrobbling
-- **[lastfm.ghan.nl](https://lastfm.ghan.nl/)** & **[mainstream.ghan.nl](https://mainstream.ghan.nl/)**: scrobble CSV exports
+- **[lastfm.ghan.nl](https://lastfm.ghan.nl/)**: scrobble CSV exports
 - **[lrc.red](https://lrc.red/)**: community synced lyrics
-
-## Sister projects
-
-- **[Aelokia Desktop](https://github.com/trigxon/Aelokia)**: client order and resolver ideas shared with Native
-- **[Aelokia-X](https://github.com/trigxon/Aelokia-X)**: auto-Premium stream detection
-- **[Aelokia Lyrics API](https://github.com/trigxon/AelokiaLyricsAPI)**: Aelokia's own lyrics server
-
-## People
-
-Everyone who has committed to Aelokia Native, including those the contributors graph misses:
-
-Aadit-A, Ajisth Singh (ajisth69), Aman Raj Aryan, Andrea, Arunkumar-Anbazhagan, aurabreaker7, Centurion-Rome, clonion,
-Code-withAni, Deku-iuto.Rudra, Dhananjay, Duxtami, Goyam (masivoTosan), JacksonJones2003, Jaival, Karnaa~~~,
-Kehan Liyanage (SYR3X), legendjunior0, liongalahad, Luca Tramacere, mallula, Matt Van Horn, Mertcan Atmaca,
-Mrinmoy Haloi, Musaibbhat120605, NONDEADER, Nox-Wizard-py, Pan, Pedro Flores, Rabkaps, Rahul Kumar, Rajat,
-RecurSID, Robin, Sahan C Poojari (Sahank29), sawongam, shaktixdev, Shreyas, Simone20031,
-sing8513sheridancollegeca-spec, sinisterchill, Srishanth Goud, Sudheer, Vin, Vishnuu S, wiwek13, xppenTC,
-Yadnesh Teli, yash ajay magar, 𝗔𝘆𝘂𝘀𝗵 𝗞
-
-[All contributors on GitHub](https://github.com/trigxon/Aelokia/graphs/contributors)

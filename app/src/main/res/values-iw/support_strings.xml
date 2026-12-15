@@ -14,13 +14,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">תסתכל</string>
-    <string name="support_donate_title">תמשיך את הגלים להגיע</string>
     <string name="support_donate_body">בחר דרך לתמוך ב-AELOKIA. כל מעט אומר הרבה.</string>
     <string name="support_back">חזרה לאפשרויות התמיכה</string>
     <string name="support_coffee">קנה לי קפה</string>
     <string name="support_crypto">קריפטו</string>
-    <string name="support_crypto_network_hint">USDT בלבד. בחר את הרשת המתאימה לפני השליחה.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">העתק כתובת %1$s</string>
     <string name="support_copied">הועתק</string>
 </resources>

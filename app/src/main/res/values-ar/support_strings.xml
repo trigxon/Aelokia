@@ -17,13 +17,9 @@
         <item quantity="other">يمكن الإغلاق بعد %1$d ثانية</item>
     </plurals>
     <string name="support_expand_short">ألقِ نظرة</string>
-    <string name="support_donate_title">لتستمر الأمواج</string>
     <string name="support_donate_body">اختر طريقة لدعم لاست ويڤ. كل مساهمة صغيرة تعني الكثير.</string>
     <string name="support_back">العودة إلى خيارات الدعم</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">العملات الرقمية</string>
-    <string name="support_crypto_network_hint">USDT فقط. اختر الشبكة المطابقة قبل الإرسال.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">نسخ عنوان %1$s</string>
     <string name="support_copied">تم النسخ</string>
 </resources>

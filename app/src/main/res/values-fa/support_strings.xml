@@ -13,13 +13,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">نگاهی بیندازید</string>
-    <string name="support_donate_title">امواج را نگه دارید</string>
     <string name="support_donate_body">راهی برای پشتیبانی از AELOKIA انتخاب کنید. هر ذره ای معنای زیادی دارد.</string>
     <string name="support_back">بازگشت به گزینه های پشتیبانی</string>
     <string name="support_coffee">برای من یک قهوه بخر</string>
     <string name="support_crypto">رمزنگاری</string>
-    <string name="support_crypto_network_hint">فقط USDT. قبل از ارسال، شبکه منطبق را انتخاب کنید.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">آدرس %1$s را کپی کنید</string>
     <string name="support_copied">کپی شده است</string>
 </resources>

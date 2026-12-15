@@ -13,13 +13,9 @@
         <item quantity="other">Schließen in %1$d Sekunden verfügbar</item>
     </plurals>
     <string name="support_expand_short">Schau dir an</string>
-    <string name="support_donate_title">Lass die Wellen kommen</string>
     <string name="support_donate_body">Wähle einen Weg, um LastWelle zu unterstützen. Jedes kleine Stück bedeutet viel.</string>
     <string name="support_back">Zurück zu den Support-Optionen</string>
     <string name="support_coffee">Kaufe mir einen Kaffee</string>
     <string name="support_crypto">Crypto</string>
-    <string name="support_crypto_network_hint">Nur USDT. Wählen Sie vor dem Senden das passende Netzwerk aus.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">%1$s Adresse kopieren</string>
     <string name="support_copied">Kopiert</string>
 </resources>

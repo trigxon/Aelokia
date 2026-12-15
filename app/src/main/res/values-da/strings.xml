@@ -276,14 +276,11 @@
     <string name="settings_restore">Gendan</string>
     <string name="settings_restore_sub">Indlæs en sikkerhedskopi eller afspilningsliste JSON</string>
     <string name="settings_section_about">Om</string>
-    <string name="settings_updates_support">Opdaterer &amp; Understøttelse</string>
-    <string name="settings_more_from_us">Mere Fra Os</string>
     <string name="settings_diagnostics">Eksporter diagnostik</string>
     <string name="settings_diagnostics_sub">Del logs til fejlfinding</string>
     <string name="settings_check_updates">Søg efter opdateringer</string>
     <string name="settings_source_code">Kilde Kode</string>
-    <string name="settings_desktop_app">Download Desktopapp</string>
-    <string name="about_made_by">Lavet af AELOKIA Team</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuller</string>
     <string name="common_done">Udført</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Vis Når Pause</string>
     <string name="set_discord_paused_on">På • et Pauset kort forbliver op i op til 10 minutter</string>
     <string name="set_discord_paused_off">Slukket • kortet ryddes, så snart du holder pause</string>
-    <string name="set_tg_sub">Tilmeld dig @clashprojects på Telegram</string>
-    <string name="set_discord_support">Discord Support</string>
-    <string name="set_discord_support_sub">Tilmeld dig vores Discord fællesskab</string>
-    <string name="set_more_apps_sub">Tilmeld dig @MaterialeYouApp på Telegram</string>
-    <string name="toast_no_browser_tg">Ingen kompatibel browser eller Telegram app er tilgængelig</string>
     <string name="toast_no_browser">Ingen kompatibel browser er tilgængelig</string>
     <string name="toast_no_browser_plain">Ingen browser er tilgængelig</string>
     <string name="toast_no_browser_lfm">Ingen browser tilgængelig til at forbinde til Last.fm</string>

@@ -15,13 +15,9 @@
         <item quantity="other">Zamknij dostępne w %1$d sekund</item>
     </plurals>
     <string name="support_expand_short">Spójrz</string>
-    <string name="support_donate_title">Utrzymuj fale nadchodzące</string>
     <string name="support_donate_body">Wybierz sposób obsługi AELOKIA. Każdy mały bit znaczy dużo.</string>
     <string name="support_back">Wróć do opcji wsparcia</string>
     <string name="support_coffee">Kup kawę</string>
     <string name="support_crypto">Crypto</string>
-    <string name="support_crypto_network_hint">Tylko USDT. Wybierz dopasowaną sieć przed wysłaniem.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">Kopiuj adres %1$s</string>
     <string name="support_copied">Skopiowano</string>
 </resources>

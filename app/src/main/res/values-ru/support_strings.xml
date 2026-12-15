@@ -15,13 +15,9 @@
         <item quantity="other">Закрыть доступно через %1$d секунд</item>
     </plurals>
     <string name="support_expand_short">Взгляните</string>
-    <string name="support_donate_title">Держите волны в наступающем</string>
     <string name="support_donate_body">Выберите способ поддержки AELOKIA. Каждый бит значит много.</string>
     <string name="support_back">Вернуться к настройкам поддержки</string>
     <string name="support_coffee">Купить мне кофе</string>
     <string name="support_crypto">Crypto</string>
-    <string name="support_crypto_network_hint">Только USDT. Выберите подходящую сеть перед отправкой.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">Копировать адрес %1$s</string>
     <string name="support_copied">Скопировано</string>
 </resources>

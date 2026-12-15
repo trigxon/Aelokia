@@ -13,13 +13,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Fes una ullada</string>
-    <string name="support_donate_title">Seguiu arribant les onades</string>
     <string name="support_donate_body">Trieu una manera d\'admetre AELOKIA. Cada petita mica significa molt.</string>
     <string name="support_back">Torna a les opcions de suport</string>
     <string name="support_coffee">Compra\'m un cafè</string>
     <string name="support_crypto">Cripto</string>
-    <string name="support_crypto_network_hint">Només USDT. Trieu la xarxa corresponent abans d\'enviar.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">Copia l\'adreça %1$s</string>
     <string name="support_copied">Copiat</string>
 </resources>

@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"یک یا چند لیست پخش را انتخاب کنید"</string>
     <string name="set_quality_hint" formatted="false">"کیفیت مورد نظر را برای این اتصال انتخاب کنید"</string>
     <string name="player_choose_video" formatted="false">"ویدیو را انتخاب کنید"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects در تلگرام"</string>
-    <string name="profile_clashprojects_support" formatted="false">"پشتیبانی از ClashProjects"</string>
     <string name="player_close_video" formatted="false">"بستن ویدیو"</string>
     <string name="player_close_video_show_album_art" formatted="false">"بستن ویدیو، نمایش هنر آلبوم"</string>
-    <string name="profile_community_and_discussions" formatted="false">"بحث های انجمن &amp;"</string>
     <string name="set_connect_an_account_first" formatted="false">"ابتدا یک حساب کاربری وصل کنید"</string>
     <string name="set_account" formatted="false">"حساب Spotify را وصل کنید"</string>
     <string name="mod_connect_sub" formatted="false">"به URL سرور افزونه شخصی یا سفارشی خود متصل شوید"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"پالس های با قدرت کامل برای افت باس."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"متن ترانه تمام صفحه"</string>
     <string name="profile_get_better_recommendations" formatted="false">"توصیه های بهتری دریافت کنید"</string>
-    <string name="set_community_support_sub" formatted="false">"کمک هم‌زمان دریافت کنید، اشکالات را گزارش کنید، نسخه‌های جدید را کشف کنید و مستقیماً با جامعه توسعه‌دهندگان ارتباط برقرار کنید."</string>
     <string name="set_haptic_mode" formatted="false">"حالت لمسی"</string>
     <string name="haptics_usb_paused" formatted="false">"وقتی بای پس Bit-Perfect USB DAC فعال است، هاپتیک به حالت تعلیق درآمد"</string>
     <string name="set_hardware" formatted="false">"سخت افزار"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm فقط اجازه می دهد تا از طریق یک جلسه امضا شده اسکروب کنید، و تنها راه برای دریافت آن بدون مرورگر، رمز عبور است. یک بار، مستقیماً از طریق HTTPS به Last.fm ارسال می‌شود و هرگز ذخیره نمی‌شود."</string>
     <string name="set_sync_retry" formatted="false">"آخرین پاس ناموفق - به طور خودکار دوباره امتحان می شود"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"عبارت آوازی اصلی · 300–3200 هرتز"</string>
     <string name="player_likely_match" formatted="false">" • تطابق احتمالی"</string>
     <string name="player_linked" formatted="false">"پیوند داده شده است"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 کیلوهرتز باز"</string>
     <string name="player_lyrics_options" formatted="false">"گزینه های متن ترانه"</string>
     <string name="common_lyrics_style" formatted="false">"سبک شعر"</string>
-    <string name="profile_material_you_apps" formatted="false">"برنامه های Material You"</string>
-    <string name="profile_material_you_channel" formatted="false">"کانال متریال شما"</string>
     <string name="player_minimize_to_player" formatted="false">"به حداقل رساندن به Now Playing"</string>
     <string name="set_more_from_us" formatted="false">"بیشتر از ما"</string>
     <string name="common_music_haptics" formatted="false">"موسیقی هپتیک"</string>
     <string name="haptics_native_filters" formatted="false">"بومی برای کل آهنگ. DSP برای فیلترها"</string>
-    <string name="profile_browser_hint" formatted="false">"هیچ مرورگری برای باز کردن پیوند موجود نیست"</string>
-    <string name="profile_no_browser" formatted="false">"مرورگر یا برنامه تلگرام موجود نیست"</string>
     <string name="video_no_match_hint" formatted="false">"هیچ منطبق احتمالی یافت نشد. لینک دقیق یوتیوب را در بالا قرار دهید."</string>
     <string name="pl_create_hint" formatted="false">"هنوز لیست پخشی وجود ندارد. اولین لیست پخش خود را در زیر ایجاد کنید."</string>
     <string name="profile_ok_thanks" formatted="false">"باشه، ممنون"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"برای دانلود نسخه جدید ضربه بزنید"</string>
     <string name="set_tap_to_manage_session" formatted="false">"برای مدیریت جلسه ضربه بزنید"</string>
     <string name="player_tap_to_retry" formatted="false">"برای امتحان مجدد ضربه بزنید"</string>
-    <string name="profile_telegram_support" formatted="false">"پشتیبانی تلگرام"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"آهنگ Tempo &amp; پیوند داده شد"</string>
     <string name="player_text_size" formatted="false">"اندازه متن"</string>
     <string name="pl_merge_confirm">"با این کار لیست(های) پخش %1$s از فایل JSON محلی ادغام می شود و همگام سازی خودکار دوباره وصل می شود."</string>

@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Выберите один или несколько плейлистов"</string>
     <string name="set_quality_hint" formatted="false">"Выберите предпочтительное качество для этого подключения"</string>
     <string name="player_choose_video" formatted="false">"Выбрать видео"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects в Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Поддержка ClashProjects"</string>
     <string name="player_close_video" formatted="false">"Закрыть видео"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Закрыть видео, показать обложку альбома"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Обсуждения сообщества &amp;"</string>
     <string name="set_connect_an_account_first" formatted="false">"Сначала подключите аккаунт"</string>
     <string name="set_account" formatted="false">"Подключить аккаунт Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Подключиться к вашему персональному или пользовательскому URL сервера Addon"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Полномощные импульсы для басовых капель."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Полноэкранный текст"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Получите лучшие рекомендации"</string>
-    <string name="set_community_support_sub" formatted="false">"Получите помощь в реальном времени, сообщайте об ошибках, находите новые релизы и связывайтесь напрямую с сообществом разработчиков."</string>
     <string name="set_haptic_mode" formatted="false">"Режим капли"</string>
     <string name="haptics_usb_paused" formatted="false">"Взвешенная дезактивация, пока активен Bit-Perfect USB DAC байпасс"</string>
     <string name="set_hardware" formatted="false">"Аппаратное"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"ВЫБРАТЬ КУПИТЬ +%1$sмс"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm позволяет скробблинг только через подписанный сеанс, и единственный способ получить его без браузера - ваш пароль. Отправляется один раз, непосредственно на Last.fm по HTTPS, и никогда не хранится."</string>
     <string name="set_sync_retry" formatted="false">"Последняя передача не удалась — повторить попытку автоматически"</string>
-    <string name="profile_aelokia_discord" formatted="false">"Последняя волна Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ведущая вокальная фраза · 300–3200 Гц"</string>
     <string name="player_likely_match" formatted="false">" • вероятный матч"</string>
     <string name="player_linked" formatted="false">"Связанные"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Параметры текста песни"</string>
     <string name="common_lyrics_style" formatted="false">"Стиль текста песни"</string>
-    <string name="profile_material_you_apps" formatted="false">"Приложения для ваших материалов"</string>
-    <string name="profile_material_you_channel" formatted="false">"Материал, который вы Канал"</string>
     <string name="player_minimize_to_player" formatted="false">"Сворачивать в настоящее время"</string>
     <string name="set_more_from_us" formatted="false">"Больше от нас"</string>
     <string name="common_music_haptics" formatted="false">"Музыкальные проигрыватели"</string>
     <string name="haptics_native_filters" formatted="false">"Родной для всей песни; DSP для фильтров"</string>
-    <string name="profile_browser_hint" formatted="false">"Нет доступных браузеров для открытия ссылки"</string>
-    <string name="profile_no_browser" formatted="false">"Браузер или приложение Telegram не доступно"</string>
     <string name="video_no_match_hint" formatted="false">"Скорее всего совпадений не найдено. Вставьте ссылку на YouTube выше."</string>
     <string name="pl_create_hint" formatted="false">"Плейлисты пока не созданы. Создайте свой первый плейлист ниже."</string>
     <string name="profile_ok_thanks" formatted="false">"ОК, спасибо"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Нажмите, чтобы загрузить новую версию"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Нажмите, чтобы управлять сессией"</string>
     <string name="player_tap_to_retry" formatted="false">"Повторить попытку"</string>
-    <string name="profile_telegram_support" formatted="false">"Поддержка Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Темп &amp; Высота привязана"</string>
     <string name="player_text_size" formatted="false">"Размер текста"</string>
     <string name="pl_merge_confirm">"Это объединит плейлист %1$s из локального файла JSON и переподключит автоматическую синхронизацию."</string>

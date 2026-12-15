@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Kies een of meer afspeellijsten"</string>
     <string name="set_quality_hint" formatted="false">"Kies de gewenste kwaliteit voor deze verbinding"</string>
     <string name="player_choose_video" formatted="false">"Kies video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashProjecten op Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjecten Ondersteuning"</string>
     <string name="player_close_video" formatted="false">"Video sluiten"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Sluit video, toon albumhoes"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Community &amp; discussies"</string>
     <string name="set_connect_an_account_first" formatted="false">"Verbind eerst een account"</string>
     <string name="set_account" formatted="false">"Verbind Spotify-account"</string>
     <string name="mod_connect_sub" formatted="false">"Verbind met uw persoonlijke of aangepaste Addon server URL"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Full-strength pulseert voor basstromen."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Volledig scherm songteksten"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Betere aanbevelingen verkrijgen"</string>
-    <string name="set_community_support_sub" formatted="false">"Krijg real-time bijstand, rapporteer bugs, ontdek nieuwe releases en maak rechtstreeks verbinding met de developer community."</string>
     <string name="set_haptic_mode" formatted="false">"Haptische modus"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics geschorst terwijl Bit-Perfect USB DAC bypass actief is"</string>
     <string name="set_hardware" formatted="false">"Hardware"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm kan alleen scrobben door een ondertekende sessie, en de enige manier om er een te krijgen zonder een browser is met uw wachtwoord. Het wordt eenmaal verzonden, rechtstreeks naar Last.fm boven HTTPS, en nooit opgeslagen."</string>
     <string name="set_sync_retry" formatted="false">"Laatste pas mislukt - zal automatisch opnieuw proberen"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Leadzangfrasering · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • waarschijnlijke wedstrijd"</string>
     <string name="player_linked" formatted="false">"Gekoppeld"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Songtekst opties"</string>
     <string name="common_lyrics_style" formatted="false">"Songtekst stijl"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiaal U Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiaal uw kanaal"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimaliseer naar nu aan het spelen"</string>
     <string name="set_more_from_us" formatted="false">"Meer van ons"</string>
     <string name="common_music_haptics" formatted="false">"Muziek captieken"</string>
     <string name="haptics_native_filters" formatted="false">"Oorspronkelijk voor het hele nummer; DSP voor filters"</string>
-    <string name="profile_browser_hint" formatted="false">"Geen browser beschikbaar om link te openen"</string>
-    <string name="profile_no_browser" formatted="false">"Geen browser of Telegram app beschikbaar"</string>
     <string name="video_no_match_hint" formatted="false">"Geen waarschijnlijke overeenkomsten gevonden. Plak de exacte YouTube-link hierboven."</string>
     <string name="pl_create_hint" formatted="false">"Nog geen afspeellijsten. Maak hieronder je eerste afspeellijst."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, bedankt"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Tik om nieuwe versie te downloaden"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Tik om sessie te beheren"</string>
     <string name="player_tap_to_retry" formatted="false">"Tik om opnieuw te proberen"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram Ondersteuning"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; pitch gekoppeld"</string>
     <string name="player_text_size" formatted="false">"Tekst grootte"</string>
     <string name="pl_merge_confirm">"Dit zal %1$s afspeellijst(en) samenvoegen van het lokale JSON-bestand en opnieuw verbinden met automatische synchronisatie."</string>

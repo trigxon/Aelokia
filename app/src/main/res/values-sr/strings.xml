@@ -276,14 +276,11 @@
     <string name="settings_restore">Врати</string>
     <string name="settings_restore_sub">Учитајте резервну копију или JSON плејлисте</string>
     <string name="settings_section_about">О апликацији</string>
-    <string name="settings_updates_support">Ажурирања &amp; подршка</string>
-    <string name="settings_more_from_us">Још од нас</string>
     <string name="settings_diagnostics">Извези дијагностику</string>
     <string name="settings_diagnostics_sub">Поделите евиденције за решавање проблема</string>
     <string name="settings_check_updates">Провери ажурирања</string>
     <string name="settings_source_code">Изворни код</string>
-    <string name="settings_desktop_app">Преузми десктоп апликацију</string>
-    <string name="about_made_by">Направио AELOKIA тим</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Откажи</string>
     <string name="common_done">Готово</string>
@@ -1099,11 +1096,6 @@
     <string name="set_discord_paused_title">Show When Paused</string>
     <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
     <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
-    <string name="set_tg_sub">Join @clashprojects on Telegram</string>
-    <string name="set_discord_support">Discord Support</string>
-    <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Join @MaterialYouApp on Telegram</string>
-    <string name="toast_no_browser_tg">No compatible browser or Telegram app is available</string>
     <string name="toast_no_browser">No compatible browser is available</string>
     <string name="toast_no_browser_plain">No browser is available</string>
     <string name="toast_no_browser_lfm">No browser available to connect Last.fm</string>

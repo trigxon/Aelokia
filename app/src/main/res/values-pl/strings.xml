@@ -276,14 +276,11 @@
     <string name="settings_restore">Przywróć</string>
     <string name="settings_restore_sub">Załaduj kopię zapasową lub playlistę JSON</string>
     <string name="settings_section_about">O programie</string>
-    <string name="settings_updates_support">Aktualizacje &amp; Wsparcie</string>
-    <string name="settings_more_from_us">Więcej od nas</string>
     <string name="settings_diagnostics">Eksportuj diagnostykę</string>
     <string name="settings_diagnostics_sub">Udostępnij dzienniki do rozwiązywania problemów</string>
     <string name="settings_check_updates">Sprawdź aktualizacje</string>
     <string name="settings_source_code">Kod źródłowy</string>
-    <string name="settings_desktop_app">Pobierz aplikację pulpitową</string>
-    <string name="about_made_by">Wykonane przez Zespół AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Anuluj</string>
     <string name="common_done">Gotowe</string>
@@ -1100,11 +1097,6 @@
     <string name="set_discord_paused_title">Pokaż po wstrzymaniu</string>
     <string name="set_discord_paused_on">• Wstrzymana karta pozostaje do 10 minut</string>
     <string name="set_discord_paused_off">• Karta wyczyści się natychmiast po wstrzymaniu</string>
-    <string name="set_tg_sub">Dołącz do @clashprojects na Telegramie</string>
-    <string name="set_discord_support">Wsparcie Discorda</string>
-    <string name="set_discord_support_sub">Dołącz do naszej społeczności Discorda</string>
-    <string name="set_more_apps_sub">Dołącz do @MaterialYouApp na Telegramie</string>
-    <string name="toast_no_browser_tg">Brak kompatybilnej przeglądarki lub aplikacji Telegram</string>
     <string name="toast_no_browser">Brak dostępnej przeglądarki</string>
     <string name="toast_no_browser_plain">Brak dostępnej przeglądarki</string>
     <string name="toast_no_browser_lfm">Brak dostępnej przeglądarki do połączenia Last.fm</string>

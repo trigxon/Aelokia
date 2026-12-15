@@ -172,6 +172,10 @@ If Aelokia has been useful to you, consider supporting its development.
   </table>
 </div>
 
+**USDT:** `0x0594c6816E35E71E51bFc4322565e8D94A2ae406`
+
+> USDT only. Verify the address and network in your wallet before sending.
+
 
 
 ---

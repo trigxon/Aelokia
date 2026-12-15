@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"选择一个或多个播放列表"</string>
     <string name="set_quality_hint" formatted="false">"选择此网络连接的首选音质"</string>
     <string name="player_choose_video" formatted="false">"选择视频"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram 上的 @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects 支持"</string>
     <string name="player_close_video" formatted="false">"关闭视频"</string>
     <string name="player_close_video_show_album_art" formatted="false">"关闭视频，显示专辑封面"</string>
-    <string name="profile_community_and_discussions" formatted="false">"社区与讨论"</string>
     <string name="set_connect_an_account_first" formatted="false">"请先连接账号"</string>
     <string name="set_account" formatted="false">"连接 Spotify 账号"</string>
     <string name="mod_connect_sub" formatted="false">"连接个人或自定义扩展服务器地址"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"适合重低音的强劲脉冲。"</string>
     <string name="player_fullscreen_lyrics" formatted="false">"全屏歌词"</string>
     <string name="profile_get_better_recommendations" formatted="false">"获取更合适的推荐"</string>
-    <string name="set_community_support_sub" formatted="false">"获取实时帮助、反馈问题、发现新版本，并直接与开发者社区交流。"</string>
     <string name="set_haptic_mode" formatted="false">"触感模式"</string>
     <string name="haptics_usb_paused" formatted="false">"Bit-Perfect USB DAC 直通输出启用时暂停触感反馈"</string>
     <string name="set_hardware" formatted="false">"硬件"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"底鼓起始点 +%1$s 毫秒"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm 仅允许通过已签名的会话提交听歌记录；不使用浏览器时，需要密码获取会话。密码仅通过 HTTPS 直接发送给 Last.fm 一次，绝不会保存。"</string>
     <string name="set_sync_retry" formatted="false">"上次同步失败，将自动重试"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord 社区"</string>
     <string name="haptics_vocals_sub" formatted="false">"主唱乐句 · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • 可能匹配"</string>
     <string name="player_linked" formatted="false">"已关联"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"低通：20 kHz 开放"</string>
     <string name="player_lyrics_options" formatted="false">"歌词选项"</string>
     <string name="common_lyrics_style" formatted="false">"歌词样式"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You 应用"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You 频道"</string>
     <string name="player_minimize_to_player" formatted="false">"最小化到正在播放"</string>
     <string name="set_more_from_us" formatted="false">"我们的更多项目"</string>
     <string name="common_music_haptics" formatted="false">"音乐触感"</string>
     <string name="haptics_native_filters" formatted="false">"整首使用原生引擎，滤波使用 DSP"</string>
-    <string name="profile_browser_hint" formatted="false">"没有可用于打开链接的浏览器"</string>
-    <string name="profile_no_browser" formatted="false">"未找到浏览器或 Telegram 应用"</string>
     <string name="video_no_match_hint" formatted="false">"未找到可能的匹配项，请在上方粘贴准确的 YouTube 链接。"</string>
     <string name="pl_create_hint" formatted="false">"还没有播放列表，在下方创建第一个吧。"</string>
     <string name="profile_ok_thanks" formatted="false">"好的，谢谢"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"点按下载新版本"</string>
     <string name="set_tap_to_manage_session" formatted="false">"点按管理会话"</string>
     <string name="player_tap_to_retry" formatted="false">"点按重试"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram 支持"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"速度与音高联动"</string>
     <string name="player_text_size" formatted="false">"文字大小"</string>
     <string name="pl_merge_confirm">"这会从本地 JSON 文件合并 %1$s 个播放列表，并重新连接自动同步。"</string>

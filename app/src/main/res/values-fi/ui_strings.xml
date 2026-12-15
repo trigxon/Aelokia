@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Valitse yksi tai useampi soittolista"</string>
     <string name="set_quality_hint" formatted="false">"Valitse haluamasi laatu tälle yhteydelle"</string>
     <string name="player_choose_video" formatted="false">"Valitse video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects Telegramissa"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects -tuki"</string>
     <string name="player_close_video" formatted="false">"Sulje video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Sulje video, näytä albumin kansikuva"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Yhteisö &amp; keskustelut"</string>
     <string name="set_connect_an_account_first" formatted="false">"Yhdistä tili ensin"</string>
     <string name="set_account" formatted="false">"Yhdistä Spotify-tili"</string>
     <string name="mod_connect_sub" formatted="false">"Yhdistä henkilökohtaiseen tai mukautettuun Addon-palvelimen URL-osoitteeseen"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Täysi lujuus pulssit basso tippaa."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Koko näytön sanoitukset"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Saat parempia suosituksia"</string>
-    <string name="set_community_support_sub" formatted="false">"Hanki reaaliaikaista apua, raportoi vikoja, löydä uusia julkaisuja ja ota yhteyttä suoraan kehittäjäyhteisöön."</string>
     <string name="set_haptic_mode" formatted="false">"Haptinen Tila"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics keskeytetty kun Bit-Perfect USB DAC ohitus on aktiivinen"</string>
     <string name="set_hardware" formatted="false">"Laitteisto"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm sallii scrobblaamisen vain allekirjoitetun istunnon läpi, ja ainoa tapa saada se ilman selainta on salasanasi. Se lähetetään kerran, suoraan Last.fm-palveluun HTTPS:n kautta, eikä koskaan tallennettu."</string>
     <string name="set_sync_retry" formatted="false">"Viimeisin syöte epäonnistui — yritä uudelleen automaattisesti"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Päälaulun fraseeraus · 300–3 200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • todennäköisesti täsmää"</string>
     <string name="player_linked" formatted="false">"Linkitetty"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Sanoitusten asetukset"</string>
     <string name="common_lyrics_style" formatted="false">"Sanoitusten tyyli"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiaali Sovellukset"</string>
-    <string name="profile_material_you_channel" formatted="false">"Kanava Materiaali"</string>
     <string name="player_minimize_to_player" formatted="false">"Pienennä pelaamiseen"</string>
     <string name="set_more_from_us" formatted="false">"Lisää meistä"</string>
     <string name="common_music_haptics" formatted="false">"Musiikin Haptiikka"</string>
     <string name="haptics_native_filters" formatted="false">"Natiivi koko kappaleella; DSP suodattimet"</string>
-    <string name="profile_browser_hint" formatted="false">"Ei selainta saatavilla linkin avaamiseen"</string>
-    <string name="profile_no_browser" formatted="false">"Selainta tai Telegram-sovellusta ei ole saatavilla"</string>
     <string name="video_no_match_hint" formatted="false">"Ei todennäköisesti täsmää. Liitä tarkka YouTube-linkki yllä."</string>
     <string name="pl_create_hint" formatted="false">"Ei vielä soittolistoja. Luo ensimmäinen soittolistasi alle."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, kiitos"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Lataa uusi versio napauttamalla"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Napauta hallitaksesi istuntoa"</string>
     <string name="player_tap_to_retry" formatted="false">"Yritä uudelleen napauttamalla"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegramin Tuki"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; piki linkitetty"</string>
     <string name="player_text_size" formatted="false">"Tekstin koko"</string>
     <string name="pl_merge_confirm">"Tämä yhdistää %1$s soittolistat paikallisesta JSON-tiedostosta ja yhdistää automaattinen synkronointi."</string>

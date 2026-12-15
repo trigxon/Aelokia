@@ -342,7 +342,7 @@ private fun DonationOptions(openLink: (String) -> Unit) {
     AnimatedVisibility(cryptoExpanded, enter = fadeIn(ExpressiveMotion.effectsDefault()) + slideInVertically(ExpressiveMotion.spatialDefault()) { -it / 8 }, exit = fadeOut(ExpressiveMotion.effectsDefault())) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(stringResource(R.string.support_crypto_network_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            SupportLinks.usdtNetworks.forEach { CryptoAddress(it) }
+            CryptoAddress()
         }
     }
 }
@@ -357,22 +357,21 @@ private fun DonationRow(icon: androidx.compose.ui.graphics.vector.ImageVector, t
 }
 
 @Composable
-private fun CryptoAddress(network: SupportLinks.CryptoNetwork) {
+private fun CryptoAddress() {
     val context = LocalContext.current
     val clipboard = LocalClipboardManager.current
-    val name = stringResource(network.network)
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(stringResource(R.string.support_usdt_network, name), style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(R.string.support_usdt_title), style = MaterialTheme.typography.titleSmall)
             SelectionContainer {
-                Text(network.address, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(SupportLinks.USDT_ADDRESS, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
         IconButton(onClick = {
-            clipboard.setText(AnnotatedString(network.address))
+            clipboard.setText(AnnotatedString(SupportLinks.USDT_ADDRESS))
             Toast.makeText(context, R.string.support_copied, Toast.LENGTH_SHORT).show()
         }, modifier = Modifier.size(48.dp)) {
-            Icon(Icons.Rounded.ContentCopy, stringResource(R.string.support_copy_address, name), Modifier.size(20.dp))
+            Icon(Icons.Rounded.ContentCopy, stringResource(R.string.support_copy_address), Modifier.size(20.dp))
         }
     }
 }

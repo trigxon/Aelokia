@@ -276,14 +276,11 @@
     <string name="settings_restore">Restaurer</string>
     <string name="settings_restore_sub">Charge une sauvegarde ou un JSON de playlist</string>
     <string name="settings_section_about">À propos</string>
-    <string name="settings_updates_support">Mises à jour et assistance</string>
-    <string name="settings_more_from_us">Plus de notre part</string>
     <string name="settings_diagnostics">Exporter le diagnostic</string>
     <string name="settings_diagnostics_sub">Partage les journaux pour le dépannage</string>
     <string name="settings_check_updates">Vérifier les mises à jour</string>
     <string name="settings_source_code">Code source</string>
-    <string name="settings_desktop_app">Télécharger l\'application de bureau</string>
-    <string name="about_made_by">Fabriqué par l\'équipe AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuler</string>
     <string name="common_done">Terminé</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Afficher lorsque mis en pause</string>
     <string name="set_discord_paused_on">Activé • une carte en pause reste jusqu\'à 10 minutes</string>
     <string name="set_discord_paused_off">Désactivé • la carte s\'efface dès que vous mettez en pause</string>
-    <string name="set_tg_sub">Rejoignez @clashprojects sur Telegram</string>
-    <string name="set_discord_support">Prise en charge de Discorde</string>
-    <string name="set_discord_support_sub">Rejoignez notre communauté Discord</string>
-    <string name="set_more_apps_sub">Rejoignez @MaterialYouApp sur Telegram</string>
-    <string name="toast_no_browser_tg">Aucun navigateur ou application Telegram compatible n\'est disponible</string>
     <string name="toast_no_browser">Aucun navigateur compatible n\'est disponible</string>
     <string name="toast_no_browser_plain">Aucun navigateur n\'est disponible</string>
     <string name="toast_no_browser_lfm">Aucun navigateur disponible pour se connecter Last.fm</string>

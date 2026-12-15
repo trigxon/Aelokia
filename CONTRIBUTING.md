@@ -21,9 +21,8 @@ cd Aelokia-native
 ```
 
 ### Community & Questions
-For real-time development discussion and support:
-* Telegram Channel: https://t.me/clashprojects
-* Discussion Group: https://t.me/clashdiscussion
+For development discussion and support, open an issue or start a thread in
+[GitHub Discussions](https://github.com/trigxon/Aelokia/discussions).
 
 ### Local Configuration
 Copy `.env.example` to `.env` to supply build-time environment properties:

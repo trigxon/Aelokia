@@ -276,14 +276,11 @@
     <string name="settings_restore">恢复</string>
     <string name="settings_restore_sub">加载备份或歌单 JSON</string>
     <string name="settings_section_about">关于</string>
-    <string name="settings_updates_support">更新与支持</string>
-    <string name="settings_more_from_us">我们的更多作品</string>
     <string name="settings_diagnostics">导出诊断日志</string>
     <string name="settings_diagnostics_sub">分享日志以排查问题</string>
     <string name="settings_check_updates">检查更新</string>
     <string name="settings_source_code">源代码</string>
-    <string name="settings_desktop_app">下载桌面版应用</string>
-    <string name="about_made_by">由 AELOKIA 团队精心制作</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">取消</string>
     <string name="common_done">完成</string>
@@ -1097,11 +1094,6 @@
     <string name="set_discord_paused_title">暂停时显示状态</string>
     <string name="set_discord_paused_on">开启 • 暂停状态卡片最多保留 10 分钟</string>
     <string name="set_discord_paused_off">关闭 • 暂停播放后立即清除状态卡片</string>
-    <string name="set_tg_sub">在 Telegram 上加入 @clashprojects</string>
-    <string name="set_discord_support">不和谐支持</string>
-    <string name="set_discord_support_sub">加入我们的 Discord 社区</string>
-    <string name="set_more_apps_sub">在 Telegram 上加入 @MaterialYouApp</string>
-    <string name="toast_no_browser_tg">没有可用的兼容浏览器或 Telegram 应用程序</string>
     <string name="toast_no_browser">没有可用的兼容浏览器</string>
     <string name="toast_no_browser_plain">没有可用的浏览器</string>
     <string name="toast_no_browser_lfm">没有可用于连接 Last.fm 的浏览器</string>

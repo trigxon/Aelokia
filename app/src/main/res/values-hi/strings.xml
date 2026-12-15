@@ -276,14 +276,11 @@
     <string name="settings_restore">पुनर्स्थापित करें</string>
     <string name="settings_restore_sub">बैकअप या प्लेलिस्ट JSON लोड करें</string>
     <string name="settings_section_about">परिचय</string>
-    <string name="settings_updates_support">अपडेट व सहायता</string>
-    <string name="settings_more_from_us">हमारी ओर से और</string>
     <string name="settings_diagnostics">डायग्नोस्टिक्स निर्यात करें</string>
     <string name="settings_diagnostics_sub">समस्या-निवारण हेतु लॉग साझा करें</string>
     <string name="settings_check_updates">अपडेट जाँचें</string>
     <string name="settings_source_code">स्रोत कोड</string>
-    <string name="settings_desktop_app">डेस्कटॉप ऐप डाउनलोड करें</string>
-    <string name="about_made_by">AELOKIA टीम द्वारा निर्मित</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">रद्द करें</string>
     <string name="common_done">पूर्ण</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">पॉज़ होने पर दिखाएं</string>
     <string name="set_discord_paused_on">चालू • पॉज़ किया गया कार्ड 10 मिनट तक दिखता रहता है</string>
     <string name="set_discord_paused_off">बंद • पॉज़ करते ही कार्ड हट जाता है</string>
-    <string name="set_tg_sub">टेलीग्राम पर @clashprojects से जुड़ें</string>
-    <string name="set_discord_support">कलह समर्थन</string>
-    <string name="set_discord_support_sub">हमारे डिस्कोर्ड समुदाय में शामिल हों</string>
-    <string name="set_more_apps_sub">टेलीग्राम पर @MaterialYouApp से जुड़ें</string>
-    <string name="toast_no_browser_tg">कोई संगत ब्राउज़र या टेलीग्राम ऐप उपलब्ध नहीं है</string>
     <string name="toast_no_browser">कोई संगत ब्राउज़र उपलब्ध नहीं है</string>
     <string name="toast_no_browser_plain">कोई ब्राउज़र उपलब्ध नहीं है</string>
     <string name="toast_no_browser_lfm">Last.fm को कनेक्ट करने के लिए कोई ब्राउज़र उपलब्ध नहीं है</string>

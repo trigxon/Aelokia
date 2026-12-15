@@ -13,13 +13,9 @@
         <item quantity="other">%1$d সেকেন্ড পর বন্ধ করা যাবে</item>
     </plurals>
     <string name="support_expand_short">দেখে নিন</string>
-    <string name="support_donate_title">সুরের এই তরঙ্গ অব্যাহত রাখুন</string>
     <string name="support_donate_body">AELOKIA-কে সহায়তা করার একটি মাধ্যম বেছে নিন। আপনার প্রতিটি ক্ষুদ্র অবদানও আমাদের কাছে অনেক মূল্যবান।</string>
     <string name="support_back">সহায়তার অপশনগুলোতে ফিরে যান</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">ক্রিপ্টো</string>
-    <string name="support_crypto_network_hint">শুধুমাত্র USDT। পাঠানোর আগে সঠিক নেটওয়ার্ক বেছে নিন।</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">%1$s অ্যাড্রেস কপি করুন</string>
     <string name="support_copied">কপি করা হয়েছে</string>
 </resources>

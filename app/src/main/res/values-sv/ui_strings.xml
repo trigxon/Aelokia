@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Välj en eller flera spellistor"</string>
     <string name="set_quality_hint" formatted="false">"Välj önskad kvalitet för denna anslutning"</string>
     <string name="player_choose_video" formatted="false">"Välj video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects på Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects support"</string>
     <string name="player_close_video" formatted="false">"Stäng video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Stäng video, visa skivomslag"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Community &amp; diskussioner"</string>
     <string name="set_connect_an_account_first" formatted="false">"Anslut ett konto först"</string>
     <string name="set_account" formatted="false">"Anslut Spotify-konto"</string>
     <string name="mod_connect_sub" formatted="false">"Anslut till din personliga eller anpassade Addon server URL"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Fullhållfasta pulser för basdroppar."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Helskärm låttexter"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Få bättre rekommendationer"</string>
-    <string name="set_community_support_sub" formatted="false">"Få hjälp i realtid, rapportera buggar, upptäcka nya utgåvor och ansluta direkt till utvecklargemenskapen."</string>
     <string name="set_haptic_mode" formatted="false">"Haptiskt läge"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptikerna stängs av medan Bit-Perfect USB DAC bypass är aktiv"</string>
     <string name="set_hardware" formatted="false">"Hårdvara"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICKA CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm tillåter bara scrobbling genom en signerad session, och det enda sättet att få en utan en webbläsare är med ditt lösenord. Den skickas en gång, direkt till Last.fm över HTTPS, och lagras aldrig."</string>
     <string name="set_sync_retry" formatted="false">"Senaste passeringen misslyckades — försöker automatiskt igen"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Ledande röstfras · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • sannolikt match"</string>
     <string name="player_linked" formatted="false">"Länkad"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Låttexter alternativ"</string>
     <string name="common_lyrics_style" formatted="false">"Låttexter stil"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material du appar"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You Channel"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimera till nu uppspelning"</string>
     <string name="set_more_from_us" formatted="false">"Mer från oss"</string>
     <string name="common_music_haptics" formatted="false">"Musik Haptiker"</string>
     <string name="haptics_native_filters" formatted="false">"Inhemsk för hela låten; DSP för filter"</string>
-    <string name="profile_browser_hint" formatted="false">"Ingen webbläsare tillgänglig för att öppna länk"</string>
-    <string name="profile_no_browser" formatted="false">"Ingen webbläsare eller Telegram-app tillgänglig"</string>
     <string name="video_no_match_hint" formatted="false">"Inga troliga matchningar hittades. Klistra in den exakta YouTube-länken ovan."</string>
     <string name="pl_create_hint" formatted="false">"Inga spellistor ännu. Skapa din första spellista nedan."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, tack"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Tryck för att ladda ner ny version"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Tryck för att hantera sessionen"</string>
     <string name="player_tap_to_retry" formatted="false">"Tryck för att försöka igen"</string>
-    <string name="profile_telegram_support" formatted="false">"Stöd för Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; tonhöjd länkad"</string>
     <string name="player_text_size" formatted="false">"Textens storlek"</string>
     <string name="pl_merge_confirm">"Detta kommer att slå ihop %1$s spellistor från den lokala JSON-filen och återansluta automatisk synkronisering."</string>

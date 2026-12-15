@@ -276,14 +276,11 @@
     <string name="settings_restore">Geri Yükle</string>
     <string name="settings_restore_sub">Yedek veya liste JSON\'u yükleyin</string>
     <string name="settings_section_about">Hakkında</string>
-    <string name="settings_updates_support">Güncellemeler ve Destek</string>
-    <string name="settings_more_from_us">Bizden Daha Fazlası</string>
     <string name="settings_diagnostics">Tanılama verisini dışa aktar</string>
     <string name="settings_diagnostics_sub">Sorun giderme için günlükleri paylaşın</string>
     <string name="settings_check_updates">Güncellemeleri Denetle</string>
     <string name="settings_source_code">Kaynak Kodu</string>
-    <string name="settings_desktop_app">Masaüstü Uygulamasını İndir</string>
-    <string name="about_made_by">AELOKIA Ekibi tarafından geliştirildi</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Vazgeç</string>
     <string name="common_done">Bitti</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Duraklatıldığında Göster</string>
     <string name="set_discord_paused_on">Açık • Duraklatıldı kartı 10 dakikaya kadar görünür kalır</string>
     <string name="set_discord_paused_off">Kapalı • duraklattığınız anda kart temizlenir</string>
-    <string name="set_tg_sub">Telegram’da @clashprojects’e katılın</string>
-    <string name="set_discord_support">Discord Desteği</string>
-    <string name="set_discord_support_sub">Discord topluluğumuza katılın</string>
-    <string name="set_more_apps_sub">Telegram’da @MaterialYouApp’e katılın</string>
-    <string name="toast_no_browser_tg">Uyumlu tarayıcı veya Telegram uygulaması yok</string>
     <string name="toast_no_browser">Uyumlu tarayıcı yok</string>
     <string name="toast_no_browser_plain">Tarayıcı yok</string>
     <string name="toast_no_browser_lfm">Last.fm bağlamak için tarayıcı yok</string>

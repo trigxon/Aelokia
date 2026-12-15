@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"재생목록을 하나 이상 선택하세요"</string>
     <string name="set_quality_hint" formatted="false">"이 연결에 선호하는 음질을 선택하세요"</string>
     <string name="player_choose_video" formatted="false">"동영상 선택"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram의 @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects 지원"</string>
     <string name="player_close_video" formatted="false">"동영상 닫기"</string>
     <string name="player_close_video_show_album_art" formatted="false">"동영상 닫고 앨범 아트 표시"</string>
-    <string name="profile_community_and_discussions" formatted="false">"커뮤니티 &amp; 토론"</string>
     <string name="set_connect_an_account_first" formatted="false">"먼저 계정을 연결하세요"</string>
     <string name="set_account" formatted="false">"Spotify 계정 연결"</string>
     <string name="mod_connect_sub" formatted="false">"개인 또는 사용자 정의 애드온 서버 URL에 연결"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"베이스 드롭을 위한 최대 강도의 펄스."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"전체 화면 가사"</string>
     <string name="profile_get_better_recommendations" formatted="false">"더 나은 추천 받기"</string>
-    <string name="set_community_support_sub" formatted="false">"실시간 지원을 받고, 버그를 보고하고, 새 릴리스를 발견하고, 개발자 커뮤니티와 직접 소통하세요."</string>
     <string name="set_haptic_mode" formatted="false">"햅틱 모드"</string>
     <string name="haptics_usb_paused" formatted="false">"Bit-Perfect USB DAC 바이패스가 활성화된 동안 햅틱이 정지됩니다."</string>
     <string name="set_hardware" formatted="false">"하드웨어"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"킥 큐 +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm는 서명된 세션을 통한 스크롤만 허용하며, 브라우저 없이 이를 얻을 수 있는 유일한 방법은 비밀번호를 사용하는 것입니다. HTTPS를 통해 Last.fm로 직접 한 번 전송되며 저장되지 않습니다."</string>
     <string name="set_sync_retry" formatted="false">"마지막 패스 실패 — 자동으로 다시 시도합니다."</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"리드 보컬 프레이징 · 300~3,200Hz"</string>
     <string name="player_likely_match" formatted="false">" • 일치할 가능성이 높음"</string>
     <string name="player_linked" formatted="false">"연결됨"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz 개방"</string>
     <string name="player_lyrics_options" formatted="false">"가사 옵션"</string>
     <string name="common_lyrics_style" formatted="false">"가사 스타일"</string>
-    <string name="profile_material_you_apps" formatted="false">"머티리얼 당신 앱"</string>
-    <string name="profile_material_you_channel" formatted="false">"자료 당신 채널"</string>
     <string name="player_minimize_to_player" formatted="false">"지금 재생 중으로 최소화"</string>
     <string name="set_more_from_us" formatted="false">"우리에게서 더 많은 것"</string>
     <string name="common_music_haptics" formatted="false">"음악 햅틱"</string>
     <string name="haptics_native_filters" formatted="false">"노래 전체에 대한 네이티브입니다. 필터용 DSP"</string>
-    <string name="profile_browser_hint" formatted="false">"링크를 열 수 있는 브라우저가 없습니다."</string>
-    <string name="profile_no_browser" formatted="false">"브라우저나 텔레그램 앱을 사용할 수 없습니다."</string>
     <string name="video_no_match_hint" formatted="false">"일치하는 가능성이 있는 항목이 없습니다. 위에 정확한 YouTube 링크를 붙여넣으세요."</string>
     <string name="pl_create_hint" formatted="false">"아직 재생목록이 없습니다. 아래에서 첫 번째 재생목록을 만들어보세요."</string>
     <string name="profile_ok_thanks" formatted="false">"알았어, 고마워"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"새 버전을 다운로드하려면 탭하세요."</string>
     <string name="set_tap_to_manage_session" formatted="false">"세션을 관리하려면 탭하세요."</string>
     <string name="player_tap_to_retry" formatted="false">"다시 시도하려면 탭하세요."</string>
-    <string name="profile_telegram_support" formatted="false">"전보 지원"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; 피치 링크됨"</string>
     <string name="player_text_size" formatted="false">"텍스트 크기"</string>
     <string name="pl_merge_confirm">"이렇게 하면 로컬 JSON 파일의 %1$s 재생 목록이 병합되고 자동 동기화가 다시 연결됩니다."</string>

@@ -276,14 +276,11 @@
     <string name="settings_restore">Tiklash</string>
     <string name="settings_restore_sub">Zaxira nusxa yoki pleylist JSON faylini yuklash</string>
     <string name="settings_section_about">Ilova haqida</string>
-    <string name="settings_updates_support">Yangilanishlar &amp; Yordam</string>
-    <string name="settings_more_from_us">Bizning boshqa ilovalarimiz</string>
     <string name="settings_diagnostics">Diagnostikani eksport qilish</string>
     <string name="settings_diagnostics_sub">Nosozliklarni bartaraf etish uchun jurnallarni ulashing</string>
     <string name="settings_check_updates">Yangilanishlarni tekshirish</string>
     <string name="settings_source_code">Manba kodi</string>
-    <string name="settings_desktop_app">Kompyuter ilovasini yuklab olish</string>
-    <string name="about_made_by">AELOKIA jamoasi tomonidan yaratilgan</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Bekor qilish</string>
     <string name="common_done">Tayyor</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">To\'xtatilganda ko\'rsatish</string>
     <string name="set_discord_paused_on">Yoqilgan • Pauza qilingan karta 10 daqiqagacha ishlaydi</string>
     <string name="set_discord_paused_off">Oʻchirilgan • toʻxtatib turishingiz bilan karta tozalanadi</string>
-    <string name="set_tg_sub">Telegramda @clashprojects ga qo\'shiling</string>
-    <string name="set_discord_support">Discord qo\'llab-quvvatlash</string>
-    <string name="set_discord_support_sub">Join our Discord community</string>
-    <string name="set_more_apps_sub">Telegramda @MaterialYouApp-ga qo\'shiling</string>
-    <string name="toast_no_browser_tg">Hech qanday mos brauzer yoki Telegram ilovasi mavjud emas</string>
     <string name="toast_no_browser">Hech qanday mos brauzer mavjud emas</string>
     <string name="toast_no_browser_plain">Hech qanday brauzer mavjud emas</string>
     <string name="toast_no_browser_lfm">Last.fm ulanish uchun brauzer mavjud emas</string>

@@ -14,18 +14,13 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Take a look</string>
-    <string name="support_donate_title">Keep the waves coming</string>
+    <string name="support_donate_title">Keep the music coming</string>
     <string name="support_donate_body">Choose a way to support AELOKIA. Every little bit means a lot.</string>
     <string name="support_back">Back to support options</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Crypto</string>
-    <string name="support_crypto_network_hint">USDT only. Choose the matching network before sending.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_network_aptos" translatable="false">Aptos</string>
-    <string name="support_network_bep20" translatable="false">BEP20 (BNB Smart Chain)</string>
-    <string name="support_network_trc20" translatable="false">TRC20 (Tron)</string>
-    <string name="support_network_solana" translatable="false">Solana</string>
-    <string name="support_network_ton" translatable="false">TON</string>
-    <string name="support_copy_address">Copy %1$s address</string>
+    <string name="support_crypto_network_hint">USDT only. Verify the address and network in your wallet before sending.</string>
+    <string name="support_usdt_title">USDT</string>
+    <string name="support_copy_address">Copy USDT address</string>
     <string name="support_copied">Copied</string>
 </resources>

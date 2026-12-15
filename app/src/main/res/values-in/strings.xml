@@ -276,14 +276,11 @@
     <string name="settings_restore">Pulihkan</string>
     <string name="settings_restore_sub">Muat cadangan atau JSON playlist</string>
     <string name="settings_section_about">Tentang</string>
-    <string name="settings_updates_support">Pembaruan &amp; Dukungan</string>
-    <string name="settings_more_from_us">Lainnya dari kami</string>
     <string name="settings_diagnostics">Ekspor diagnostik</string>
     <string name="settings_diagnostics_sub">Bagikan log untuk pemecahan masalah</string>
     <string name="settings_check_updates">Periksa pembaruan</string>
     <string name="settings_source_code">Kode sumber</string>
-    <string name="settings_desktop_app">Unduh Aplikasi Desktop</string>
-    <string name="about_made_by">Dibuat oleh Tim AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Batal</string>
     <string name="common_done">Selesai</string>
@@ -1097,11 +1094,6 @@
     <string name="set_discord_paused_title">Tampilkan Saat Dijeda</string>
     <string name="set_discord_paused_on">Aktif • kartu Dijeda tetap tampil hingga 10 menit</string>
     <string name="set_discord_paused_off">Nonaktif • kartu langsung hilang saat Anda menjeda</string>
-    <string name="set_tg_sub">Bergabunglah dengan @clashprojects di Telegram</string>
-    <string name="set_discord_support">Dukungan Perselisihan</string>
-    <string name="set_discord_support_sub">Bergabunglah dengan komunitas Perselisihan kami</string>
-    <string name="set_more_apps_sub">Bergabunglah dengan @MaterialYouApp di Telegram</string>
-    <string name="toast_no_browser_tg">Tidak ada browser atau aplikasi Telegram yang kompatibel yang tersedia</string>
     <string name="toast_no_browser">Tidak ada browser yang kompatibel tersedia</string>
     <string name="toast_no_browser_plain">Tidak ada peramban yang tersedia</string>
     <string name="toast_no_browser_lfm">Tidak ada browser yang tersedia untuk menghubungkan Last.fm</string>

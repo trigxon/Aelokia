@@ -276,14 +276,11 @@
     <string name="settings_restore">بازیابی</string>
     <string name="settings_restore_sub">بارگذاری فایل پشتیبان یا JSON فهرست پخش</string>
     <string name="settings_section_about">درباره</string>
-    <string name="settings_updates_support">به‌روزرسانی‌ها &amp; پشتیبانی</string>
-    <string name="settings_more_from_us">موارد بیشتر از ما</string>
     <string name="settings_diagnostics">خروجی گرفتن از اطلاعات عیب‌یابی</string>
     <string name="settings_diagnostics_sub">اشتراک‌گذاری گزارش‌ها برای رفع مشکل</string>
     <string name="settings_check_updates">بررسی به‌روزرسانی‌ها</string>
     <string name="settings_source_code">کد منبع</string>
-    <string name="settings_desktop_app">دانلود برنامه دسکتاپ</string>
-    <string name="about_made_by">ساخته‌شده توسط تیم AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">لغو</string>
     <string name="common_done">انجام شد</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">نمایش هنگامی که متوقف می شود</string>
     <string name="set_discord_paused_on">روشن • کارت Paused تا 10 دقیقه روشن می ماند</string>
     <string name="set_discord_paused_off">خاموش • کارت به محض مکث پاک می شود</string>
-    <string name="set_tg_sub">به @clashprojects در تلگرام بپیوندید</string>
-    <string name="set_discord_support">پشتیبانی از Discord</string>
-    <string name="set_discord_support_sub">به انجمن Discord ما بپیوندید</string>
-    <string name="set_more_apps_sub">به @MaterialYouApp در تلگرام بپیوندید</string>
-    <string name="toast_no_browser_tg">هیچ مرورگر یا برنامه تلگرام سازگاری در دسترس نیست</string>
     <string name="toast_no_browser">هیچ مرورگر سازگاری در دسترس نیست</string>
     <string name="toast_no_browser_plain">هیچ مرورگری در دسترس نیست</string>
     <string name="toast_no_browser_lfm">هیچ مرورگری برای اتصال Last.fm در دسترس نیست</string>

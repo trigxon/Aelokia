@@ -14,10 +14,8 @@ Security fixes are provided for the latest stable release of Aelokia.
 If you discover a security vulnerability in Aelokia, please report it privately rather than creating a public issue.
 
 ### How to Report
-* Reach out privately to the maintainers on Telegram:
-  * Channel: https://t.me/clashprojects
-  * Discussion Group: https://t.me/clashdiscussion
-* Alternatively, submit a private security advisory through the GitHub repository.
+* Submit a private security advisory through the GitHub repository at
+  https://github.com/trigxon/Aelokia/security/advisories/new.
 * Include:
   * Description of the vulnerability
   * Affected versions and components

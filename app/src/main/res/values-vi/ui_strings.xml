@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Chọn một hoặc nhiều danh sách phát"</string>
     <string name="set_quality_hint" formatted="false">"Chọn chất lượng ưu tiên cho kết nối này"</string>
     <string name="player_choose_video" formatted="false">"Chọn video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects trên Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Hỗ trợ ClashProjects"</string>
     <string name="player_close_video" formatted="false">"Đóng video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Đóng video, hiển thị ảnh bìa album"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Cộng đồng &amp; thảo luận"</string>
     <string name="set_connect_an_account_first" formatted="false">"Trước tiên hãy kết nối một tài khoản"</string>
     <string name="set_account" formatted="false">"Kết nối tài khoản Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Kết nối với URL máy chủ Addon cá nhân hoặc tùy chỉnh của bạn"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Xung mạnh nhất để giảm âm trầm."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Lời bài hát toàn màn hình"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Nhận đề xuất tốt hơn"</string>
-    <string name="set_community_support_sub" formatted="false">"Nhận hỗ trợ theo thời gian thực, báo cáo lỗi, khám phá các bản phát hành mới và kết nối trực tiếp với cộng đồng nhà phát triển."</string>
     <string name="set_haptic_mode" formatted="false">"Chế độ xúc giác"</string>
     <string name="haptics_usb_paused" formatted="false">"Xúc giác bị tạm dừng trong khi bỏ qua Bit-Perfect USB DAC đang hoạt động"</string>
     <string name="set_hardware" formatted="false">"Phần cứng"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm chỉ cho phép tìm kiếm thông qua phiên đã ký và cách duy nhất để có được một phiên mà không cần trình duyệt là sử dụng mật khẩu của bạn. Nó được gửi một lần, trực tiếp tới Last.fm qua HTTPS và không bao giờ được lưu trữ."</string>
     <string name="set_sync_retry" formatted="false">"Lần vượt qua cuối cùng không thành công - sẽ tự động thử lại"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Phân đoạn giọng hát chính · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • có thể trùng khớp"</string>
     <string name="player_linked" formatted="false">"Đã liên kết"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: Mở 20kHz"</string>
     <string name="player_lyrics_options" formatted="false">"Tùy chọn lời bài hát"</string>
     <string name="common_lyrics_style" formatted="false">"Phong cách lời bài hát"</string>
-    <string name="profile_material_you_apps" formatted="false">"Tài liệu ứng dụng của bạn"</string>
-    <string name="profile_material_you_channel" formatted="false">"Kênh tài liệu của bạn"</string>
     <string name="player_minimize_to_player" formatted="false">"Thu nhỏ thành Đang phát"</string>
     <string name="set_more_from_us" formatted="false">"Thêm từ chúng tôi"</string>
     <string name="common_music_haptics" formatted="false">"Âm nhạc Haptics"</string>
     <string name="haptics_native_filters" formatted="false">"Bản địa cho toàn bộ bài hát; DSP cho bộ lọc"</string>
-    <string name="profile_browser_hint" formatted="false">"Không có trình duyệt nào để mở liên kết"</string>
-    <string name="profile_no_browser" formatted="false">"Không có trình duyệt hoặc ứng dụng Telegram"</string>
     <string name="video_no_match_hint" formatted="false">"Không có khả năng phù hợp được tìm thấy. Dán liên kết YouTube chính xác ở trên."</string>
     <string name="pl_create_hint" formatted="false">"Chưa có danh sách phát nào. Tạo danh sách phát đầu tiên của bạn bên dưới."</string>
     <string name="profile_ok_thanks" formatted="false">"Được rồi, cảm ơn"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Nhấn để tải xuống phiên bản mới"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Nhấn để quản lý phiên"</string>
     <string name="player_tap_to_retry" formatted="false">"Nhấn để thử lại"</string>
-    <string name="profile_telegram_support" formatted="false">"Hỗ trợ Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Liên kết cao độ Tempo &amp;"</string>
     <string name="player_text_size" formatted="false">"Kích thước văn bản"</string>
     <string name="pl_merge_confirm">"Thao tác này sẽ hợp nhất (các) danh sách phát %1$s từ tệp JSON cục bộ và kết nối lại quá trình đồng bộ hóa tự động."</string>

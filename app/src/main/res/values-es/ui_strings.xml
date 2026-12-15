@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Escoge una o más playlists"</string>
     <string name="set_quality_hint" formatted="false">"Escoge la calidad preferida para esta conexión"</string>
     <string name="player_choose_video" formatted="false">"Escoge el video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects en Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Soporte de ClashProjects"</string>
     <string name="player_close_video" formatted="false">"Cerrar video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Cerrar video, mostrar carátula"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Comunidad y discusiones"</string>
     <string name="set_connect_an_account_first" formatted="false">"Conecta una cuenta primero"</string>
     <string name="set_account" formatted="false">"Conectar cuenta de Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Conectar a tu URL de Servidor de extensiones personalizado"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Pulsos de fuerza completa para gotas de bajo."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Letras a pantalla completa"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Obtener mejores recomendaciones"</string>
-    <string name="set_community_support_sub" formatted="false">"Obtenga asistencia en tiempo real, reporte errores, descubra nuevas versiones y conéctese directamente con la comunidad de desarrolladores."</string>
     <string name="set_haptic_mode" formatted="false">"Modo táctico"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics suspendidos mientras Bit-Perfect USB DAC bypass está activo"</string>
     <string name="set_hardware" formatted="false">"Hardware"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm sólo permite scrobbling a través de una sesión firmada, y la única manera de obtener una sin navegador es con su contraseña. Se envía una vez, directamente a Last.fm sobre HTTPS y nunca se almacena."</string>
     <string name="set_sync_retry" formatted="false">"Última pasada fallida — se reintentará automáticamente"</string>
-    <string name="profile_aelokia_discord" formatted="false">"Discord de AELOKIA"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frases vocales principales · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • Probablemente coincida"</string>
     <string name="player_linked" formatted="false">"Vinculado"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Opciones de letras"</string>
     <string name="common_lyrics_style" formatted="false">"Estilo de letras"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material que Aplicas"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material que Canal"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimizar hasta ahora jugando"</string>
     <string name="set_more_from_us" formatted="false">"Más de nosotros"</string>
     <string name="common_music_haptics" formatted="false">"Hápticas de música"</string>
     <string name="haptics_native_filters" formatted="false">"Nativo para toda la canción; DSP para filtros"</string>
-    <string name="profile_browser_hint" formatted="false">"No hay navegador disponible para abrir el enlace"</string>
-    <string name="profile_no_browser" formatted="false">"No hay navegador o aplicación de Telegram disponible"</string>
     <string name="video_no_match_hint" formatted="false">"No se encontraron coincidencias probables. Pegue el enlace de YouTube exacto arriba."</string>
     <string name="pl_create_hint" formatted="false">"Aún no hay listas de reproducción. Crea tu primera lista a continuación."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, gracias"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Pulse para descargar la nueva versión"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Toca para administrar la sesión"</string>
     <string name="player_tap_to_retry" formatted="false">"Toca para reintentar"</string>
-    <string name="profile_telegram_support" formatted="false">"Soporte de Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; tono vinculado"</string>
     <string name="player_text_size" formatted="false">"Tamaño del texto"</string>
     <string name="pl_merge_confirm">"Esto fusionará %1$s lista(s) de reproducción del archivo JSON local y reconectará la sincronización automática."</string>

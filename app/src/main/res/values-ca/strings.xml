@@ -276,14 +276,11 @@
     <string name="settings_restore">Restaura</string>
     <string name="settings_restore_sub">Carrega una còpia de seguretat o un JSON de llista de reproducció</string>
     <string name="settings_section_about">Quant a</string>
-    <string name="settings_updates_support">Actualitzacions i suport</string>
-    <string name="settings_more_from_us">Més de nosaltres</string>
     <string name="settings_diagnostics">Exporta els diagnòstics</string>
     <string name="settings_diagnostics_sub">Comparteix registres per solucionar problemes</string>
     <string name="settings_check_updates">Cerca actualitzacions</string>
     <string name="settings_source_code">Codi font</string>
-    <string name="settings_desktop_app">Baixa l\'aplicació d\'escriptori</string>
-    <string name="about_made_by">Creat per l\'equip de AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancel·la</string>
     <string name="common_done">Fet</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Mostra en pausa</string>
     <string name="set_discord_paused_on">Activat • la targeta d\'En pausa es manté visible fins a 10 minuts</string>
     <string name="set_discord_paused_off">Desactivat • la targeta s\'esborra tan bon punt pauses la reproducció</string>
-    <string name="set_tg_sub">Uneix-te a @clashprojects a Telegram</string>
-    <string name="set_discord_support">Assistència a Discord</string>
-    <string name="set_discord_support_sub">Uneix-te a la nostra comunitat de Discord</string>
-    <string name="set_more_apps_sub">Uneix-te a @MaterialYouApp a Telegram</string>
-    <string name="toast_no_browser_tg">No hi ha cap navegador compatible ni aplicació de Telegram disponible</string>
     <string name="toast_no_browser">No hi ha cap navegador compatible disponible</string>
     <string name="toast_no_browser_plain">No hi ha cap navegador disponible</string>
     <string name="toast_no_browser_lfm">No hi ha cap navegador disponible per connectar Last.fm</string>

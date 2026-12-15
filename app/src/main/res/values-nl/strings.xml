@@ -276,14 +276,11 @@
     <string name="settings_restore">Herstellen</string>
     <string name="settings_restore_sub">Laad een back-up of afspeellijst JSON</string>
     <string name="settings_section_about">Informatie</string>
-    <string name="settings_updates_support">Updates &amp; Ondersteuning</string>
-    <string name="settings_more_from_us">Meer van ons</string>
     <string name="settings_diagnostics">Diagnose exporteren</string>
     <string name="settings_diagnostics_sub">Deel logs voor het oplossen van problemen</string>
     <string name="settings_check_updates">Controleren op updates</string>
     <string name="settings_source_code">Bron code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
-    <string name="about_made_by">Gemaakt door het AELOKIA Team</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">annuleren</string>
     <string name="common_done">Voltooid</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Toon wanneer gepauzeerd</string>
     <string name="set_discord_paused_on">Op • een onderbroken kaart blijft tot 10 minuten staan</string>
     <string name="set_discord_paused_off">Uit • de kaart verwijdert zodra je pauzeert</string>
-    <string name="set_tg_sub">Doe mee met @clashprojects op Telegram</string>
-    <string name="set_discord_support">Discord Ondersteuning</string>
-    <string name="set_discord_support_sub">Word lid van onze Discord gemeenschap</string>
-    <string name="set_more_apps_sub">Doe mee met @MaterialYouApp op Telegram</string>
-    <string name="toast_no_browser_tg">Geen compatibele browser of Telegram app beschikbaar</string>
     <string name="toast_no_browser">Geen compatibele browser beschikbaar</string>
     <string name="toast_no_browser_plain">Geen browser beschikbaar</string>
     <string name="toast_no_browser_lfm">Geen browser beschikbaar om Last.fm te verbinden</string>

@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Alege una sau mai multe liste de redare"</string>
     <string name="set_quality_hint" formatted="false">"Alegeți calitatea preferată pentru această conexiune"</string>
     <string name="player_choose_video" formatted="false">"Alege videoclipul"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@ciocnire pe Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Suport proiecte ClashProjects"</string>
     <string name="player_close_video" formatted="false">"Închide videoclipul"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Închide video, arată coperta de album"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Comunitatea &amp; discuții"</string>
     <string name="set_connect_an_account_first" formatted="false">"Conectează mai întâi un cont"</string>
     <string name="set_account" formatted="false">"Conectare cont Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Conectează-te la URL-ul serverului tău personal sau personalizat Addon"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Pulsuri de rezistenţă completă pentru picăturile de bas"</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Versuri ecran complet"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Obțineți recomandări mai bune"</string>
-    <string name="set_community_support_sub" formatted="false">"Primește asistență în timp real, raportează erori, descoperă noi versiuni și conectează-te direct cu comunitatea dezvoltatorilor."</string>
     <string name="set_haptic_mode" formatted="false">"Mod Haptic"</string>
     <string name="haptics_usb_paused" formatted="false">"Hapticele au fost suspendate în timp ce bypass USB Bit-Perfect USB este activ"</string>
     <string name="set_hardware" formatted="false">"Hardware"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm permite doar scrobbling printr-o sesiune semnată, iar singura modalitate de a obține unul fără browser este parola ta. Este trimis o singură dată, direct la Last.fm peste HTTPS, și nu a fost niciodată stocat."</string>
     <string name="set_sync_retry" formatted="false">"Ultima trecere a eșuat — se va reîncerca automat"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frazare vocală principală · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • potrivire probabilă"</string>
     <string name="player_linked" formatted="false">"Legat"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Opțiuni versuri"</string>
     <string name="common_lyrics_style" formatted="false">"Stil versuri"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material Aplicații"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiale pe care le canalizezi"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimizează la redarea acum"</string>
     <string name="set_more_from_us" formatted="false">"Mai multe de la noi"</string>
     <string name="common_music_haptics" formatted="false">"Haptice muzicale"</string>
     <string name="haptics_native_filters" formatted="false">"Nativ pentru melodia întreagă; DSP pentru filtre"</string>
-    <string name="profile_browser_hint" formatted="false">"Nici un browser disponibil pentru a deschide link-ul"</string>
-    <string name="profile_no_browser" formatted="false">"Nici un browser sau Telegramă disponibilă"</string>
     <string name="video_no_match_hint" formatted="false">"Nici o potrivire probabilă găsită. Lipiţi exact linkul YouTube de mai sus."</string>
     <string name="pl_create_hint" formatted="false">"Nicio listă de redare încă. Creează-ți prima ta listă de redare mai jos."</string>
     <string name="profile_ok_thanks" formatted="false">"Bine, mulțumesc"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Atingeți pentru a descărca noua versiune"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Atingeți pentru a gestiona sesiunea"</string>
     <string name="player_tap_to_retry" formatted="false">"Atingeți pentru a reîncerca"</string>
-    <string name="profile_telegram_support" formatted="false">"Suport Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; pitch legat"</string>
     <string name="player_text_size" formatted="false">"Dimensiune text"</string>
     <string name="pl_merge_confirm">"Aceasta va îmbina lista (listele) de redare %1$s din fișierul local JSON și va reconecta sincronizarea automată."</string>

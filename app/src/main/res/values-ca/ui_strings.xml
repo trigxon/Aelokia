@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Trieu una o més llistes de reproducció"</string>
     <string name="set_quality_hint" formatted="false">"Trieu la qualitat preferida per a aquesta connexió"</string>
     <string name="player_choose_video" formatted="false">"Tria el vídeo"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects a Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Suport a ClashProjects"</string>
     <string name="player_close_video" formatted="false">"Tanca el vídeo"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Tanca el vídeo, mostra la caràtula de l'àlbum"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Debats de la comunitat &amp;"</string>
     <string name="set_connect_an_account_first" formatted="false">"Connecteu primer un compte"</string>
     <string name="set_account" formatted="false">"Connecta el compte Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Connecteu-vos a l'URL del vostre servidor de complements personal o personalitzat"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Polsos de força total per a caigudes de baix."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Lletres de pantalla completa"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Obteniu millors recomanacions"</string>
-    <string name="set_community_support_sub" formatted="false">"Obteniu assistència en temps real, informeu d'errors, descobriu noves versions i connecteu-vos directament amb la comunitat de desenvolupadors."</string>
     <string name="set_haptic_mode" formatted="false">"Mode hàptic"</string>
     <string name="haptics_usb_paused" formatted="false">"Hàptics suspesos mentre el bypass Bit-Perfect USB DAC està actiu"</string>
     <string name="set_hardware" formatted="false">"Maquinari"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm només permet navegar per una sessió signada i l'única manera d'aconseguir-ne una sense navegador és amb la vostra contrasenya. S'envia una vegada, directament a Last.fm per HTTPS i mai s'emmagatzema."</string>
     <string name="set_sync_retry" formatted="false">"L'última passada ha fallat: es tornarà a intentar automàticament"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frase vocal principal · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • coincidència probable"</string>
     <string name="player_linked" formatted="false">"Enllaçat"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 kHz obert"</string>
     <string name="player_lyrics_options" formatted="false">"Opcions de lletres"</string>
     <string name="common_lyrics_style" formatted="false">"Estil de lletres"</string>
-    <string name="profile_material_you_apps" formatted="false">"Material You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Material You Channel"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimitza a Jugant ara"</string>
     <string name="set_more_from_us" formatted="false">"Més de nosaltres"</string>
     <string name="common_music_haptics" formatted="false">"Hàptica musical"</string>
     <string name="haptics_native_filters" formatted="false">"Natiu per a la cançó sencera; DSP per a filtres"</string>
-    <string name="profile_browser_hint" formatted="false">"No hi ha navegador disponible per obrir l'enllaç"</string>
-    <string name="profile_no_browser" formatted="false">"No hi ha cap navegador ni aplicació de Telegram disponible"</string>
     <string name="video_no_match_hint" formatted="false">"No s'han trobat coincidències probables. Enganxeu l'enllaç exacte de YouTube anterior."</string>
     <string name="pl_create_hint" formatted="false">"Encara no hi ha llistes de reproducció. Crea la teva primera llista de reproducció a continuació."</string>
     <string name="profile_ok_thanks" formatted="false">"D'acord, gràcies"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Toqueu per baixar la versió nova"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Toca per gestionar la sessió"</string>
     <string name="player_tap_to_retry" formatted="false">"Toca per tornar-ho a provar"</string>
-    <string name="profile_telegram_support" formatted="false">"Suport de Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; to enllaçat"</string>
     <string name="player_text_size" formatted="false">"Mida del text"</string>
     <string name="pl_merge_confirm">"Això combinarà les llistes de reproducció %1$s del fitxer JSON local i es tornarà a connectar la sincronització automàtica."</string>

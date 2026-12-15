@@ -12,13 +12,9 @@
         <item quantity="other">%1$d 秒后可关闭</item>
     </plurals>
     <string name="support_expand_short">看一看</string>
-    <string name="support_donate_title">支持 AELOKIA 继续开发</string>
     <string name="support_donate_body">选择一种方式支持 AELOKIA。每一份支持都很重要。</string>
     <string name="support_back">返回支持选项</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">加密货币</string>
-    <string name="support_crypto_network_hint">仅支持 USDT。转账前请选择对应的网络。</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">复制 %1$s 地址</string>
     <string name="support_copied">已复制</string>
 </resources>

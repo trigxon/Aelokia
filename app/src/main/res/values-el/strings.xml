@@ -276,14 +276,11 @@
     <string name="settings_restore">Επαναφορά</string>
     <string name="settings_restore_sub">Φόρτωση αντιγράφου ασφαλείας ή λίστας αναπαραγωγής JSON</string>
     <string name="settings_section_about">Σχετικά</string>
-    <string name="settings_updates_support">Ενημερώσεις &amp; Υποστήριξη</string>
-    <string name="settings_more_from_us">Περισσότερα Από Εμάς</string>
     <string name="settings_diagnostics">Εξαγωγή διαγνωστικών</string>
     <string name="settings_diagnostics_sub">Κοινή χρήση αρχείων καταγραφής για την αντιμετώπιση προβλημάτων</string>
     <string name="settings_check_updates">Έλεγχος για ενημερώσεις</string>
     <string name="settings_source_code">Πηγαίος Κωδικός</string>
-    <string name="settings_desktop_app">Λήψη Εφαρμογής Επιφάνειας Εργασίας</string>
-    <string name="about_made_by">Κατασκευάστηκε από την Ομάδα AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Ακύρωση</string>
     <string name="common_done">Ολοκληρώθηκε</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Εμφάνιση Κατά Την Παύση</string>
     <string name="set_discord_paused_on">Σε • μια κάρτα σε παύση παραμένει για έως και 10 λεπτά</string>
     <string name="set_discord_paused_off">Off • Η κάρτα καθαρίζει αμέσως μόλις σταματήσετε</string>
-    <string name="set_tg_sub">Γίνετε μέλος του @clashprojects στο Telegram</string>
-    <string name="set_discord_support">Υποστήριξη Discord</string>
-    <string name="set_discord_support_sub">Γίνετε μέλος της κοινότητας του Discord</string>
-    <string name="set_more_apps_sub">Συμμετοχή στο @MaterialYouApp στο Telegram</string>
-    <string name="toast_no_browser_tg">Δεν υπάρχει συμβατός περιηγητής ή εφαρμογή Telegram</string>
     <string name="toast_no_browser">Δεν υπάρχει διαθέσιμο συμβατό πρόγραμμα περιήγησης</string>
     <string name="toast_no_browser_plain">Δεν υπάρχει διαθέσιμο πρόγραμμα περιήγησης</string>
     <string name="toast_no_browser_lfm">Δεν υπάρχει διαθέσιμο πρόγραμμα περιήγησης για σύνδεση Last.fm</string>

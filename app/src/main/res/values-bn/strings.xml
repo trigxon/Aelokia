@@ -281,14 +281,11 @@
     <string name="settings_restore">পুনরুদ্ধার করুন</string>
     <string name="settings_restore_sub">একটি ব্যাকআপ বা প্লেলিস্ট JSON লোড করুন</string>
     <string name="settings_section_about">সম্পর্কে</string>
-    <string name="settings_updates_support">আপডেট এবং সমর্থন</string>
-    <string name="settings_more_from_us">আমাদের কাছ থেকে আরও</string>
     <string name="settings_diagnostics">এক্সপোর্ট ডায়াগনস্টিকস</string>
     <string name="settings_diagnostics_sub">সমস্যা সমাধানের জন্য লগ শেয়ার করুন৷</string>
     <string name="settings_check_updates">আপডেটের জন্য চেক করুন</string>
     <string name="settings_source_code">সোর্স কোড</string>
-    <string name="settings_desktop_app">ডেস্কটপ অ্যাপ ডাউনলোড করুন</string>
-    <string name="about_made_by">AELOKIA টিম দ্বারা তৈরি</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">বাতিল</string>
     <string name="common_done">সম্পন্ন</string>
@@ -1111,11 +1108,6 @@
     <string name="set_discord_paused_title">দেখান৷</string>
     <string name="set_discord_paused_on">চালু • একটি পজ করা কার্ড 10 মিনিট পর্যন্ত থাকে৷</string>
     <string name="set_discord_paused_off">বন্ধ • আপনি বিরতির সাথে সাথে কার্ডটি পরিষ্কার হয়ে যায়</string>
-    <string name="set_tg_sub">টেলিগ্রামে @clashprojects-এ যোগ দিন</string>
-    <string name="set_discord_support">ডিসকর্ড সমর্থন</string>
-    <string name="set_discord_support_sub">আমাদের ডিসকর্ড সম্প্রদায়ে যোগ দিন</string>
-    <string name="set_more_apps_sub">টেলিগ্রামে @MaterialYouApp এ যোগ দিন</string>
-    <string name="toast_no_browser_tg">কোন সামঞ্জস্যপূর্ণ ব্রাউজার বা টেলিগ্রাম অ্যাপ উপলব্ধ নেই</string>
     <string name="toast_no_browser">কোনো সামঞ্জস্যপূর্ণ ব্রাউজার উপলব্ধ নেই৷</string>
     <string name="toast_no_browser_plain">কোনো ব্রাউজার উপলব্ধ নেই৷</string>
     <string name="toast_no_browser_lfm">Last.fm কানেক্ট করার জন্য কোনো ব্রাউজার উপলব্ধ নেই</string>

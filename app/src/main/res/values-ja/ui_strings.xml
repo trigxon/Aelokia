@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"1つ以上のプレイリストを選択してください"</string>
     <string name="set_quality_hint" formatted="false">"この接続に適した品質を選択してください"</string>
     <string name="player_choose_video" formatted="false">"動画を選択"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"Telegram で @clashprojects"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects サポート"</string>
     <string name="player_close_video" formatted="false">"ビデオを閉じる"</string>
     <string name="player_close_video_show_album_art" formatted="false">"ビデオを閉じる、アルバムアートを表示"</string>
-    <string name="profile_community_and_discussions" formatted="false">"コミュニティ &amp; ディスカッション"</string>
     <string name="set_connect_an_account_first" formatted="false">"最初にアカウントを接続する"</string>
     <string name="set_account" formatted="false">"Spotifyアカウントに接続"</string>
     <string name="mod_connect_sub" formatted="false">"個人またはカスタムアドオンサーバーのURLに接続します"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"低音ドロップ用のフル強度パルス。"</string>
     <string name="player_fullscreen_lyrics" formatted="false">"全画面表示の歌詞"</string>
     <string name="profile_get_better_recommendations" formatted="false">"より良いおすすめを入手する"</string>
-    <string name="set_community_support_sub" formatted="false">"リアルタイムの支援、バグの報告、新しいリリースの発見、開発者コミュニティと直接つながりましょう。"</string>
     <string name="set_haptic_mode" formatted="false">"Haptic Mode"</string>
     <string name="haptics_usb_paused" formatted="false">"ビットパーフェクトUSB DACバイパスがアクティブ中にハプティクスが一時停止されます"</string>
     <string name="set_hardware" formatted="false">"ハードウェア"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm は署名されたセッションを通してのみscrobbling を許可し、ブラウザなしで得る唯一の方法はあなたのパスワードである。 HTTPS経由でLast.fmに直接送信され、保存されることはありません。"</string>
     <string name="set_sync_retry" formatted="false">"最終パスに失敗しました — 自動的に再試行されます"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"リードボーカルフレーズ· 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • おそらく一致する"</string>
     <string name="player_linked" formatted="false">"リンク"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"歌詞のオプション"</string>
     <string name="common_lyrics_style" formatted="false">"歌詞のスタイル"</string>
-    <string name="profile_material_you_apps" formatted="false">"あなたのアプリの素材"</string>
-    <string name="profile_material_you_channel" formatted="false">"自分のチャンネルの素材"</string>
     <string name="player_minimize_to_player" formatted="false">"再生中に最小化する"</string>
     <string name="set_more_from_us" formatted="false">"私たちからもっと見る"</string>
     <string name="common_music_haptics" formatted="false">"音楽ハプティックス"</string>
     <string name="haptics_native_filters" formatted="false">"全曲用ネイティブ; フィルタ用 DSP"</string>
-    <string name="profile_browser_hint" formatted="false">"リンクを開くためのブラウザがありません"</string>
-    <string name="profile_no_browser" formatted="false">"ブラウザまたはTelegramアプリが利用できません"</string>
     <string name="video_no_match_hint" formatted="false">"一致する可能性がありません。上記のYouTubeリンクを貼り付けてください。"</string>
     <string name="pl_create_hint" formatted="false">"プレイリストはまだありません。以下に最初のプレイリストを作成してください。"</string>
     <string name="profile_ok_thanks" formatted="false">"ありがとうございます"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"タップして新しいバージョンをダウンロード"</string>
     <string name="set_tap_to_manage_session" formatted="false">"タップしてセッションを管理する"</string>
     <string name="player_tap_to_retry" formatted="false">"タップして再試行する"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram サポート"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"テンポ &amp; ピッチがリンクされました"</string>
     <string name="player_text_size" formatted="false">"文字サイズ"</string>
     <string name="pl_merge_confirm">"これはローカルJSONファイルから %1$s プレイリストをマージし、自動同期を再接続します。"</string>

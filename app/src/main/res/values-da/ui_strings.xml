@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Vælg en eller flere afspilningslister"</string>
     <string name="set_quality_hint" formatted="false">"Vælg den foretrukne kvalitet for denne forbindelse"</string>
     <string name="player_choose_video" formatted="false">"Vælg video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects på Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects Support"</string>
     <string name="player_close_video" formatted="false">"Luk video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Luk video, vis albumillustrationer"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Community &amp; diskussioner"</string>
     <string name="set_connect_an_account_first" formatted="false">"Forbind først en konto"</string>
     <string name="set_account" formatted="false">"Forbind Spotify Konto"</string>
     <string name="mod_connect_sub" formatted="false">"Opret forbindelse til din personlige eller brugerdefinerede Addon server URL"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Fuld-styrke pulser til bas dråber."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Fuldskærm sangtekster"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Få bedre anbefalinger"</string>
-    <string name="set_community_support_sub" formatted="false">"Få hjælp i realtid, rapportfejl, find nye udgivelser, og forbind dig direkte med udviklerfællesskabet."</string>
     <string name="set_haptic_mode" formatted="false">"Haptisk Tilstand"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics suspenderet, mens Bit-Perfect USB DAC bypass er aktiv"</string>
     <string name="set_hardware" formatted="false">"Hardware"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"VIK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm tillader kun scrobbling gennem en underskrevet session, og den eneste måde at få en uden en browser er med din adgangskode. Det er sendt én gang, direkte til Last.fm over HTTPS, og aldrig gemt."</string>
     <string name="set_sync_retry" formatted="false">"Sidste pass fejlede — vil forsøge igen automatisk"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Bly vokal frasering · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • sandsynlig match"</string>
     <string name="player_linked" formatted="false">"Linket"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Indstillinger for sangtekster"</string>
     <string name="common_lyrics_style" formatted="false">"Sangtekst stil"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiale Dig Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiale Dig Kanal"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimér til at spille nu"</string>
     <string name="set_more_from_us" formatted="false">"Mere fra os"</string>
     <string name="common_music_haptics" formatted="false">"Musik Haptik"</string>
     <string name="haptics_native_filters" formatted="false">"Indfødt for hele sang; DSP for filtre"</string>
-    <string name="profile_browser_hint" formatted="false">"Ingen browser tilgængelig til at åbne link"</string>
-    <string name="profile_no_browser" formatted="false">"Ingen browser eller Telegram app tilgængelig"</string>
     <string name="video_no_match_hint" formatted="false">"Ingen sandsynlige matches fundet. Indsæt det nøjagtige YouTube-link ovenfor."</string>
     <string name="pl_create_hint" formatted="false">"Ingen afspilningslister endnu. Opret din første afspilningsliste nedenfor."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, tak"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Tryk for at downloade ny version"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Tryk for at administrere session"</string>
     <string name="player_tap_to_retry" formatted="false">"Tryk for at prøve igen"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram Support"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; pitch linket"</string>
     <string name="player_text_size" formatted="false">"Tekst størrelse"</string>
     <string name="pl_merge_confirm">"Dette vil flette %1$s afspilningsliste(r) fra den lokale JSON-fil og genoprette automatisk synkronisering."</string>

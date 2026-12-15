@@ -13,13 +13,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Vessen egy pillantást</string>
-    <string name="support_donate_title">Jöjjenek a hullámok</string>
     <string name="support_donate_body">Válassza ki az AELOKIA támogatásának módját. Minden apróság sokat jelent.</string>
     <string name="support_back">Vissza a támogatási lehetőségekhez</string>
     <string name="support_coffee">Vegyél nekem egy kávét</string>
     <string name="support_crypto">Crypto</string>
-    <string name="support_crypto_network_hint">csak USDT. Küldés előtt válassza ki a megfelelő hálózatot.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">Másolja az %1$s címet</string>
     <string name="support_copied">Másolva</string>
 </resources>

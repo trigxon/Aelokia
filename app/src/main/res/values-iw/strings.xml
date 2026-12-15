@@ -276,14 +276,11 @@
     <string name="settings_restore">שחזור</string>
     <string name="settings_restore_sub">טעינת קובץ גיבוי או פלייליסט בפורמט JSON</string>
     <string name="settings_section_about">אודות</string>
-    <string name="settings_updates_support">עדכונים &amp; תמיכה</string>
-    <string name="settings_more_from_us">עוד מאיתנו</string>
     <string name="settings_diagnostics">ייצוא נתוני אבחון</string>
     <string name="settings_diagnostics_sub">שיתוף יומנים לפתרון תקלות</string>
     <string name="settings_check_updates">בדיקת עדכונים</string>
     <string name="settings_source_code">קוד מקור</string>
-    <string name="settings_desktop_app">הורדת אפליקציית שולחן העבודה</string>
-    <string name="about_made_by">נוצר על ידי צוות AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">ביטול</string>
     <string name="common_done">סיום</string>
@@ -1099,11 +1096,6 @@
     <string name="set_discord_paused_title">הצג כאשר מושהה</string>
     <string name="set_discord_paused_on">מופעל • כרטיס מושהה נשאר עד 10 דקות</string>
     <string name="set_discord_paused_off">כבוי • הכרטיס מתנקה ברגע שתשהה</string>
-    <string name="set_tg_sub">הצטרף ל-@clashprojects בטלגרם</string>
-    <string name="set_discord_support">תמיכה ב-Discord</string>
-    <string name="set_discord_support_sub">הצטרף לקהילת Discord שלנו</string>
-    <string name="set_more_apps_sub">הצטרף ל-@MaterialYouApp בטלגרם</string>
-    <string name="toast_no_browser_tg">אין דפדפן תואם או אפליקציית טלגרם זמינה</string>
     <string name="toast_no_browser">אין דפדפן תואם זמין</string>
     <string name="toast_no_browser_plain">אין דפדפן זמין</string>
     <string name="toast_no_browser_lfm">אין דפדפן זמין לחיבור Last.fm</string>

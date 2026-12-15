@@ -276,14 +276,11 @@
     <string name="settings_restore">RESTAURAR</string>
     <string name="settings_restore_sub">Carregar um backup ou lista de reprodução JSON</string>
     <string name="settings_section_about">SOBRE</string>
-    <string name="settings_updates_support">Atualizações &amp; Suporte</string>
-    <string name="settings_more_from_us">Mais de Nós</string>
     <string name="settings_diagnostics">Exportar diagnósticos</string>
     <string name="settings_diagnostics_sub">Compartilhar logs para solucionar problemas</string>
     <string name="settings_check_updates">Procurar por atualizações</string>
     <string name="settings_source_code">Código fonte</string>
-    <string name="settings_desktop_app">Baixar aplicativo no computador</string>
-    <string name="about_made_by">Feito pela Equipe AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">cancelar</string>
     <string name="common_done">Concluído</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Mostrar quando pausado</string>
     <string name="set_discord_paused_on">Em • um cartão pausado fica até 10 minutos</string>
     <string name="set_discord_paused_off">Desativado• o cartão limpa assim que você pausar</string>
-    <string name="set_tg_sub">Participar de @clashProjetos no Telegram</string>
-    <string name="set_discord_support">Suporte do Discord</string>
-    <string name="set_discord_support_sub">Junte-se à nossa comunidade do Discord</string>
-    <string name="set_more_apps_sub">Entre no @MaterialYouApp no Telegram</string>
-    <string name="toast_no_browser_tg">Nenhum navegador ou aplicativo do Telegram compatível está disponível</string>
     <string name="toast_no_browser">Nenhum navegador compatível está disponível</string>
     <string name="toast_no_browser_plain">Nenhum navegador disponível</string>
     <string name="toast_no_browser_lfm">Nenhum navegador disponível para conectar o Last.fm</string>

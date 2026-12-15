@@ -13,13 +13,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Göz at</string>
-    <string name="support_donate_title">Dalgalar gelmeye devam etsin</string>
     <string name="support_donate_body">AELOKIA\'i desteklemek için bir yöntem seçin. Her küçük katkı bizim için çok değerli.</string>
     <string name="support_back">Destek seçeneklerine dön</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Kripto</string>
-    <string name="support_crypto_network_hint">Yalnızca USDT. Göndermeden önce eşleşen ağı seçin.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">%1$s adresini kopyala</string>
     <string name="support_copied">Kopyalandı</string>
 </resources>

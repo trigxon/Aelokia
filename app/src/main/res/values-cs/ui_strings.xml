@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Vyberte jeden nebo více seznamů skladeb"</string>
     <string name="set_quality_hint" formatted="false">"Vyberte preferovanou kvalitu pro toto připojení"</string>
     <string name="player_choose_video" formatted="false">"Vybrat video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects na Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Podpora lashprojektů"</string>
     <string name="player_close_video" formatted="false">"Zavřít video"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Zavřít video, zobrazit obal alba"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Komunita &amp; diskuze"</string>
     <string name="set_connect_an_account_first" formatted="false">"Nejprve propojte účet"</string>
     <string name="set_account" formatted="false">"Připojit Spotify účet"</string>
     <string name="mod_connect_sub" formatted="false">"Připojte se k vašemu osobnímu nebo vlastnímu serveru"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Plná pevnost pulsů pro kapky basů."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Texty na celou obrazovku"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Získejte lepší doporučení"</string>
-    <string name="set_community_support_sub" formatted="false">"Získejte pomoc v reálném čase, nahlašujte chyby, objevte nové verze a spojte se přímo s vývojářskou komunitou."</string>
     <string name="set_haptic_mode" formatted="false">"Hmatový režim"</string>
     <string name="haptics_usb_paused" formatted="false">"Hapticy pozastaveny, zatímco je aktivní bit-perfektní USB DAC"</string>
     <string name="set_hardware" formatted="false">"Hardware"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm umožňuje pouze scrobbling přes podepsanou relaci a jediným způsobem, jak se dostat bez prohlížeče, je vaše heslo. Je odesláno jednou, přímo na Last.fm přes HTTPS a nikdy neuloženo."</string>
     <string name="set_sync_retry" formatted="false">"Poslední chyba - zkusí se znovu automaticky"</string>
-    <string name="profile_aelokia_discord" formatted="false">"Discord s trvalou vlnou"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frázování hlavního zpěvu · 300–3 200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • pravděpodobná shoda"</string>
     <string name="player_linked" formatted="false">"Propojeno"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Open"</string>
     <string name="player_lyrics_options" formatted="false">"Možnosti textů"</string>
     <string name="common_lyrics_style" formatted="false">"Styl textů"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materiál aplikace"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materiál kanálu"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimalizovat na teď přehrávané"</string>
     <string name="set_more_from_us" formatted="false">"Více od nás"</string>
     <string name="common_music_haptics" formatted="false">"Hudební hmaty"</string>
     <string name="haptics_native_filters" formatted="false">"Nativní pro celou píseň; DSP pro filtry"</string>
-    <string name="profile_browser_hint" formatted="false">"Žádný prohlížeč není k dispozici k otevření odkazu"</string>
-    <string name="profile_no_browser" formatted="false">"Není k dispozici žádný prohlížeč nebo aplikace Telegram"</string>
     <string name="video_no_match_hint" formatted="false">"Nebyly nalezeny žádné pravděpodobné shody. Vložte přesný odkaz na YouTube výše."</string>
     <string name="pl_create_hint" formatted="false">"Žádné seznamy skladeb. Vytvořte svůj první seznam skladeb níže."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, děkujeme"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Klepnutím stáhnete novou verzi"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Klepnutím můžete spravovat relaci"</string>
     <string name="player_tap_to_retry" formatted="false">"Klepnutím zkusíte znovu"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram podpora"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; rozteč propojen"</string>
     <string name="player_text_size" formatted="false">"Velikost textu"</string>
     <string name="pl_merge_confirm">"Tímto se sloučí %1$s playlisty z lokálního JSON souboru a znovu připojí automatickou synchronizaci."</string>

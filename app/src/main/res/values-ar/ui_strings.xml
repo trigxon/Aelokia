@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"اختر قائمة تشغيل واحدة أو أكثر"</string>
     <string name="set_quality_hint" formatted="false">"اختر الجودة المفضلة لهذا الاتصال"</string>
     <string name="player_choose_video" formatted="false">"اختيار الفيديو"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects على Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"دعم ClashProjects"</string>
     <string name="player_close_video" formatted="false">"إغلاق الفيديو"</string>
     <string name="player_close_video_show_album_art" formatted="false">"إغلاق الفيديو وعرض صورة الألبوم"</string>
-    <string name="profile_community_and_discussions" formatted="false">"المجتمع &amp; النقاشات"</string>
     <string name="set_connect_an_account_first" formatted="false">"اربط حسابًا أولًا"</string>
     <string name="set_account" formatted="false">"ربط حساب سبوتيفاي"</string>
     <string name="mod_connect_sub" formatted="false">"الاتصال بعنوان URL لخادم الملحقات الشخصي أو المخصص"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"نبضات بكامل القوة لانخفاضات الجهير."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"كلمات الأغاني بملء الشاشة"</string>
     <string name="profile_get_better_recommendations" formatted="false">"احصل على توصيات أفضل"</string>
-    <string name="set_community_support_sub" formatted="false">"احصل على مساعدة فورية، وأبلغ عن الأخطاء، واكتشف الإصدارات الجديدة، وتواصل مباشرة مع مجتمع المطورين."</string>
     <string name="set_haptic_mode" formatted="false">"وضع الاهتزاز"</string>
     <string name="haptics_usb_paused" formatted="false">"الاهتزاز معلّق أثناء تفعيل تجاوز Bit-Perfect لـ USB DAC"</string>
     <string name="set_hardware" formatted="false">"العتاد"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"نقطة بدء الكيك +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"لا يسمح Last.fm بتسجيل الاستماع إلا عبر جلسة موقّعة، والطريقة الوحيدة للحصول عليها دون متصفح هي باستخدام كلمة المرور. تُرسل مرة واحدة مباشرة إلى Last.fm عبر HTTPS ولا يتم حفظها أبدًا."</string>
     <string name="set_sync_retry" formatted="false">"فشلت المحاولة الأخيرة — ستتم إعادة المحاولة تلقائيًا"</string>
-    <string name="profile_aelokia_discord" formatted="false">"Discord لاست ويڤ"</string>
     <string name="haptics_vocals_sub" formatted="false">"عبارات الغناء الرئيسي · 300–3,200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • تطابق محتمل"</string>
     <string name="player_linked" formatted="false">"مرتبط"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz مفتوح"</string>
     <string name="player_lyrics_options" formatted="false">"خيارات كلمات الأغاني"</string>
     <string name="common_lyrics_style" formatted="false">"نمط كلمات الأغاني"</string>
-    <string name="profile_material_you_apps" formatted="false">"تطبيقات Material You"</string>
-    <string name="profile_material_you_channel" formatted="false">"قناة Material You"</string>
     <string name="player_minimize_to_player" formatted="false">"تصغير إلى قيد التشغيل الآن"</string>
     <string name="set_more_from_us" formatted="false">"المزيد منا"</string>
     <string name="common_music_haptics" formatted="false">"اهتزاز الموسيقى"</string>
     <string name="haptics_native_filters" formatted="false">"أصلي للأغنية كاملة; وDSP للمرشحات"</string>
-    <string name="profile_browser_hint" formatted="false">"لا يتوفر متصفح لفتح الرابط"</string>
-    <string name="profile_no_browser" formatted="false">"لا يتوفر متصفح أو تطبيق Telegram"</string>
     <string name="video_no_match_hint" formatted="false">"لم يتم العثور على تطابقات محتملة. الصق رابط يوتيوب الصحيح أعلاه."</string>
     <string name="pl_create_hint" formatted="false">"لا توجد قوائم تشغيل بعد. أنشئ قائمة التشغيل الأولى أدناه."</string>
     <string name="profile_ok_thanks" formatted="false">"حسنًا، شكرًا"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"انقر لتنزيل الإصدار الجديد"</string>
     <string name="set_tap_to_manage_session" formatted="false">"انقر لإدارة الجلسة"</string>
     <string name="player_tap_to_retry" formatted="false">"انقر لإعادة المحاولة"</string>
-    <string name="profile_telegram_support" formatted="false">"دعم Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"الإيقاع &amp; طبقة الصوت مرتبطان"</string>
     <string name="player_text_size" formatted="false">"حجم النص"</string>
     <string name="pl_merge_confirm">"سيؤدي هذا إلى دمج %1$s قائمة (قوائم) تشغيل من ملف JSON المحلي وإعادة ربط المزامنة التلقائية."</string>

@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Válasszon ki egy vagy több lejátszási listát"</string>
     <string name="set_quality_hint" formatted="false">"Válassza ki a kívánt minőséget ehhez a kapcsolathoz"</string>
     <string name="player_choose_video" formatted="false">"Válassz videót"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects a Telegramon"</string>
-    <string name="profile_clashprojects_support" formatted="false">"ClashProjects támogatás"</string>
     <string name="player_close_video" formatted="false">"Videó bezárása"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Videó bezárása, albumborító megjelenítése"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Közösségi &amp; beszélgetések"</string>
     <string name="set_connect_an_account_first" formatted="false">"Először csatlakoztasson egy fiókot"</string>
     <string name="set_account" formatted="false">"Csatlakoztassa az Spotify fiókot"</string>
     <string name="mod_connect_sub" formatted="false">"Csatlakozzon személyes vagy egyéni Addon-kiszolgáló URL-címéhez"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Teljes erősségű impulzusok a basszuscseppekhez."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Teljes képernyős dalszöveg"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Szerezzen jobb ajánlásokat"</string>
-    <string name="set_community_support_sub" formatted="false">"Szerezzen valós idejű segítséget, jelentse a hibákat, fedezze fel az új kiadásokat, és lépjen kapcsolatba közvetlenül a fejlesztői közösséggel."</string>
     <string name="set_haptic_mode" formatted="false">"Haptikus mód"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics felfüggesztve, amíg a Bit-Perfect USB DAC bypass aktív"</string>
     <string name="set_hardware" formatted="false">"Hardver"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Az Last.fm csak aláírt munkameneten való scrollozást tesz lehetővé, és az egyetlen módja annak, hogy böngésző nélkül szerezzen be egyet, a jelszó megadása. Egyszer küldi el, közvetlenül az Last.fm címre HTTPS-en keresztül, és soha nem tárolja."</string>
     <string name="set_sync_retry" formatted="false">"Az utolsó továbbítás sikertelen – automatikusan újra próbálkozik"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Vezető vokális fogalmazás · 300–3200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • valószínű egyezés"</string>
     <string name="player_linked" formatted="false">"Összekapcsolva"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20 kHz nyitott"</string>
     <string name="player_lyrics_options" formatted="false">"Dalszöveg opciók"</string>
     <string name="common_lyrics_style" formatted="false">"Dalszöveg stílusa"</string>
-    <string name="profile_material_you_apps" formatted="false">"Anyag You Apps"</string>
-    <string name="profile_material_you_channel" formatted="false">"Anyag You Channel"</string>
     <string name="player_minimize_to_player" formatted="false">"Csökkentse kicsinyíteni a Most játszott állapotba"</string>
     <string name="set_more_from_us" formatted="false">"Többet tőlünk"</string>
     <string name="common_music_haptics" formatted="false">"Zenei Haptics"</string>
     <string name="haptics_native_filters" formatted="false">"Natív az egész dalhoz; DSP szűrőkhöz"</string>
-    <string name="profile_browser_hint" formatted="false">"Nincs elérhető böngésző a link megnyitásához"</string>
-    <string name="profile_no_browser" formatted="false">"Nem érhető el böngésző vagy Telegram alkalmazás"</string>
     <string name="video_no_match_hint" formatted="false">"Nem található valószínű egyezés. Illessze be a fenti YouTube linket."</string>
     <string name="pl_create_hint" formatted="false">"Még nincsenek lejátszási listák. Hozd létre az első lejátszási listádat alább."</string>
     <string name="profile_ok_thanks" formatted="false">"OK, köszönöm"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Érintse meg az új verzió letöltéséhez"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Érintse meg a munkamenet kezeléséhez"</string>
     <string name="player_tap_to_retry" formatted="false">"Koppintson az újrapróbálkozáshoz"</string>
-    <string name="profile_telegram_support" formatted="false">"Telegram támogatás"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Tempo &amp; pitch linked"</string>
     <string name="player_text_size" formatted="false">"Szöveg mérete"</string>
     <string name="pl_merge_confirm">"Ez egyesíti az %1$s lejátszási listákat a helyi JSON-fájlból, és újracsatlakoztatja az automatikus szinkronizálást."</string>

@@ -276,14 +276,11 @@
     <string name="settings_restore">復元</string>
     <string name="settings_restore_sub">バックアップまたはプレイリスト JSON を読み込む</string>
     <string name="settings_section_about">このアプリについて</string>
-    <string name="settings_updates_support">アップデートとサポート</string>
-    <string name="settings_more_from_us">開発者の他のアプリ</string>
     <string name="settings_diagnostics">診断情報をエクスポート</string>
     <string name="settings_diagnostics_sub">トラブルシューティング用にログを共有</string>
     <string name="settings_check_updates">アップデートを確認</string>
     <string name="settings_source_code">ソースコード</string>
-    <string name="settings_desktop_app">デスクトップアプリをダウンロード</string>
-    <string name="about_made_by">Made by AELOKIA Team</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">キャンセル</string>
     <string name="common_done">完了</string>
@@ -1097,11 +1094,6 @@
     <string name="set_discord_paused_title">一時停止時に表示</string>
     <string name="set_discord_paused_on">• 一時停止されたカードは 10 分まで残ります</string>
     <string name="set_discord_paused_off">• 一時停止後すぐにカードがクリアされます</string>
-    <string name="set_tg_sub">Telegram で @clashprojects に参加してください</string>
-    <string name="set_discord_support">Discordのサポート</string>
-    <string name="set_discord_support_sub">Discord コミュニティに参加してください</string>
-    <string name="set_more_apps_sub">Telegram で @MaterialYouApp に参加してください</string>
-    <string name="toast_no_browser_tg">互換性のあるブラウザまたは Telegram アプリが利用できません</string>
     <string name="toast_no_browser">対応するブラウザがありません</string>
     <string name="toast_no_browser_plain">使用できるブラウザがありません</string>
     <string name="toast_no_browser_lfm">Last.fm に接続できるブラウザがありません</string>

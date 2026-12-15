@@ -276,14 +276,11 @@
     <string name="settings_restore">Restaurar</string>
     <string name="settings_restore_sub">Carga una copia o un JSON de lista</string>
     <string name="settings_section_about">Acerca de</string>
-    <string name="settings_updates_support">Actualizaciones y soporte</string>
-    <string name="settings_more_from_us">Más de nosotros</string>
     <string name="settings_diagnostics">Exportar diagnóstico</string>
     <string name="settings_diagnostics_sub">Comparte registros para solucionar problemas</string>
     <string name="settings_check_updates">Buscar actualizaciones</string>
     <string name="settings_source_code">Código fuente</string>
-    <string name="settings_desktop_app">Descargar la app de escritorio</string>
-    <string name="about_made_by">Creado por el equipo de AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancelar</string>
     <string name="common_done">Listo</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Mostrar en pausa</string>
     <string name="set_discord_paused_on">El • una tarjeta pausada permanece hasta 10 minutos</string>
     <string name="set_discord_paused_off">Apagado • la tarjeta se limpia tan pronto como se pausa</string>
-    <string name="set_tg_sub">Únase a @clashprojects en Telegram</string>
-    <string name="set_discord_support">Soporte de discordia</string>
-    <string name="set_discord_support_sub">Únete a nuestra comunidad de Discord</string>
-    <string name="set_more_apps_sub">Únase a @MaterialYouApp en Telegram</string>
-    <string name="toast_no_browser_tg">No hay ningún navegador compatible ni aplicación de Telegram disponible</string>
     <string name="toast_no_browser">No hay ningún navegador compatible disponible</string>
     <string name="toast_no_browser_plain">No hay ningún navegador disponible</string>
     <string name="toast_no_browser_lfm">No hay navegador disponible para conectar Last.fm</string>

@@ -276,14 +276,11 @@
     <string name="settings_restore">Відновити</string>
     <string name="settings_restore_sub">Завантажити резервну копію або список відтворення JSON</string>
     <string name="settings_section_about">Про програму</string>
-    <string name="settings_updates_support">Updates &amp; Support</string>
-    <string name="settings_more_from_us">Детальніше від нас</string>
     <string name="settings_diagnostics">Експортувати діагностику</string>
     <string name="settings_diagnostics_sub">Поділитися журналами для усунення несправностей</string>
     <string name="settings_check_updates">Перевірити наявність оновлень</string>
     <string name="settings_source_code">Початковий код</string>
-    <string name="settings_desktop_app">Завантажити застосунок для робочого столу</string>
-    <string name="about_made_by">Зроблено командою AELOKIA</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Скасувати</string>
     <string name="common_done">Виконано</string>
@@ -1100,11 +1097,6 @@
     <string name="set_discord_paused_title">Показати коли призупинено</string>
     <string name="set_discord_paused_on">По завершенню цієї картки залишилося до 10 хвилин</string>
     <string name="set_discord_paused_off">Вимкнено • Картка знімається, як тільки ви призупините</string>
-    <string name="set_tg_sub">Приєднатися до @clashprojects в Telegram</string>
-    <string name="set_discord_support">Підтримка Discord</string>
-    <string name="set_discord_support_sub">Приєднайтеся до нашої спільноти Discord</string>
-    <string name="set_more_apps_sub">Приєднатися до @MaterialYouApp в Telegram</string>
-    <string name="toast_no_browser_tg">Немає сумісного браузера або додатку Telegram</string>
     <string name="toast_no_browser">Немає сумісного браузера</string>
     <string name="toast_no_browser_plain">Немає доступних браузерів</string>
     <string name="toast_no_browser_lfm">Немає доступного браузера для підключення до Last.fm</string>

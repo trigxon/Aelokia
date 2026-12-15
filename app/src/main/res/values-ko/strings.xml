@@ -276,14 +276,11 @@
     <string name="settings_restore">복원</string>
     <string name="settings_restore_sub">백업 또는 플레이리스트 JSON 불러오기</string>
     <string name="settings_section_about">정보</string>
-    <string name="settings_updates_support">업데이트 및 지원</string>
-    <string name="settings_more_from_us">개발자의 다른 앱</string>
     <string name="settings_diagnostics">진단 내보내기</string>
     <string name="settings_diagnostics_sub">문제 해결을 위해 로그 공유</string>
     <string name="settings_check_updates">업데이트 확인</string>
     <string name="settings_source_code">소스 코드</string>
-    <string name="settings_desktop_app">데스크톱 앱 다운로드</string>
-    <string name="about_made_by">AELOKIA 팀 제작</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">취소</string>
     <string name="common_done">완료</string>
@@ -1097,11 +1094,6 @@
     <string name="set_discord_paused_title">일시정지 시 표시</string>
     <string name="set_discord_paused_on">켜짐 • 일시정지 카드가 최대 10분간 유지됩니다</string>
     <string name="set_discord_paused_off">꺼짐 • 일시정지하는 즉시 카드가 사라집니다</string>
-    <string name="set_tg_sub">텔레그램에서 @clashprojects에 가입하세요</string>
-    <string name="set_discord_support">불일치 지원</string>
-    <string name="set_discord_support_sub">Discord 커뮤니티에 참여하세요</string>
-    <string name="set_more_apps_sub">텔레그램에서 @MaterialYouApp에 가입하세요</string>
-    <string name="toast_no_browser_tg">호환되는 브라우저나 Telegram 앱을 사용할 수 없습니다.</string>
     <string name="toast_no_browser">호환되는 브라우저가 없습니다.</string>
     <string name="toast_no_browser_plain">사용할 수 있는 브라우저가 없습니다.</string>
     <string name="toast_no_browser_lfm">Last.fm에 연결할 수 있는 브라우저가 없습니다.</string>

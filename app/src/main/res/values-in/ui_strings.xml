@@ -127,11 +127,8 @@
     <string name="pl_choose" formatted="false">"Pilih satu atau lebih daftar putar"</string>
     <string name="set_quality_hint" formatted="false">"Pilih kualitas yang diinginkan untuk koneksi ini"</string>
     <string name="player_choose_video" formatted="false">"Pilih video"</string>
-    <string name="profile_clashprojects_on_telegram" formatted="false">"\@clashprojects di Telegram"</string>
-    <string name="profile_clashprojects_support" formatted="false">"Dukungan Proyek Clash"</string>
     <string name="player_close_video" formatted="false">"Tutup videonya"</string>
     <string name="player_close_video_show_album_art" formatted="false">"Tutup video, tampilkan sampul album"</string>
-    <string name="profile_community_and_discussions" formatted="false">"Diskusi komunitas &amp;"</string>
     <string name="set_connect_an_account_first" formatted="false">"Hubungkan akun terlebih dahulu"</string>
     <string name="set_account" formatted="false">"Hubungkan Akun Spotify"</string>
     <string name="mod_connect_sub" formatted="false">"Hubungkan ke URL server Addon pribadi atau khusus Anda"</string>
@@ -170,7 +167,6 @@
     <string name="haptics_strong_pulses" formatted="false">"Pulsa berkekuatan penuh untuk penurunan bass."</string>
     <string name="player_fullscreen_lyrics" formatted="false">"Lirik layar penuh"</string>
     <string name="profile_get_better_recommendations" formatted="false">"Dapatkan rekomendasi yang lebih baik"</string>
-    <string name="set_community_support_sub" formatted="false">"Dapatkan bantuan real-time, laporkan bug, temukan rilis baru, dan terhubung langsung dengan komunitas pengembang."</string>
     <string name="set_haptic_mode" formatted="false">"Mode Haptik"</string>
     <string name="haptics_usb_paused" formatted="false">"Haptics ditangguhkan saat bypass Bit-Perfect USB DAC aktif"</string>
     <string name="set_hardware" formatted="false">"Perangkat keras"</string>
@@ -197,7 +193,6 @@
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm hanya memungkinkan scrobbling melalui sesi yang ditandatangani, dan satu-satunya cara untuk mendapatkannya tanpa browser adalah dengan kata sandi Anda. Itu dikirim sekali, langsung ke Last.fm melalui HTTPS, dan tidak pernah disimpan."</string>
     <string name="set_sync_retry" formatted="false">"Pass terakhir gagal — akan mencoba lagi secara otomatis"</string>
-    <string name="profile_aelokia_discord" formatted="false">"AELOKIA Discord"</string>
     <string name="haptics_vocals_sub" formatted="false">"Frase vokal utama · 300–3.200 Hz"</string>
     <string name="player_likely_match" formatted="false">" • kemungkinan besar cocok"</string>
     <string name="player_linked" formatted="false">"Tertaut"</string>
@@ -209,14 +204,10 @@
     <string name="player_lpf_20khz_open" formatted="false">"LPF: 20kHz Terbuka"</string>
     <string name="player_lyrics_options" formatted="false">"Pilihan lirik"</string>
     <string name="common_lyrics_style" formatted="false">"Gaya lirik"</string>
-    <string name="profile_material_you_apps" formatted="false">"Materi Aplikasi Anda"</string>
-    <string name="profile_material_you_channel" formatted="false">"Materi yang Anda Saluran"</string>
     <string name="player_minimize_to_player" formatted="false">"Minimalkan ke Sedang Diputar"</string>
     <string name="set_more_from_us" formatted="false">"Lebih banyak dari kami"</string>
     <string name="common_music_haptics" formatted="false">"Haptik Musik"</string>
     <string name="haptics_native_filters" formatted="false">"Asli untuk keseluruhan lagu; DSP untuk filter"</string>
-    <string name="profile_browser_hint" formatted="false">"Tidak ada browser yang tersedia untuk membuka tautan"</string>
-    <string name="profile_no_browser" formatted="false">"Tidak ada browser atau aplikasi Telegram yang tersedia"</string>
     <string name="video_no_match_hint" formatted="false">"Kemungkinan besar tidak ditemukan kecocokan. Rekatkan tautan YouTube persis di atas."</string>
     <string name="pl_create_hint" formatted="false">"Belum ada playlist. Buat daftar putar pertama Anda di bawah."</string>
     <string name="profile_ok_thanks" formatted="false">"Oke terima kasih"</string>
@@ -290,7 +281,6 @@
     <string name="set_tap_to_download_new_version" formatted="false">"Ketuk untuk mengunduh versi baru"</string>
     <string name="set_tap_to_manage_session" formatted="false">"Ketuk untuk mengelola sesi"</string>
     <string name="player_tap_to_retry" formatted="false">"Ketuk untuk mencoba lagi"</string>
-    <string name="profile_telegram_support" formatted="false">"Dukungan Telegram"</string>
     <string name="player_tempo_and_pitch_linked" formatted="false">"Nada Tempo &amp; tertaut"</string>
     <string name="player_text_size" formatted="false">"Ukuran teks"</string>
     <string name="pl_merge_confirm">"Ini akan menggabungkan daftar putar %1$s dari file JSON lokal dan menghubungkan kembali sinkronisasi otomatis."</string>

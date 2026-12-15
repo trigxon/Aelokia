@@ -276,14 +276,11 @@
     <string name="settings_restore">استعادة</string>
     <string name="settings_restore_sub">تحميل نسخة أو JSON لقائمة</string>
     <string name="settings_section_about">حول</string>
-    <string name="settings_updates_support">التحديثات والدعم</string>
-    <string name="settings_more_from_us">المزيد منا</string>
     <string name="settings_diagnostics">تصدير التشخيص</string>
     <string name="settings_diagnostics_sub">مشاركة السجلات لاستكشاف الأخطاء</string>
     <string name="settings_check_updates">التحقق من التحديثات</string>
     <string name="settings_source_code">الشيفرة المصدرية</string>
-    <string name="settings_desktop_app">تنزيل تطبيق سطح المكتب</string>
-    <string name="about_made_by">من إعداد فريق لاست ويڤ</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">إلغاء</string>
     <string name="common_done">تم</string>
@@ -1102,11 +1099,6 @@
     <string name="set_discord_paused_title">العرض عند الإيقاف المؤقت</string>
     <string name="set_discord_paused_on">مفعّل • تبقى بطاقة الإيقاف المؤقت ظاهرة لمدة تصل إلى 10 دقائق</string>
     <string name="set_discord_paused_off">متوقف • تختفي البطاقة بمجرد الإيقاف المؤقت</string>
-    <string name="set_tg_sub">انضم إلى @clashprojects على Telegram</string>
-    <string name="set_discord_support">دعم الخلاف</string>
-    <string name="set_discord_support_sub">انضم إلى مجتمع Discord الخاص بنا</string>
-    <string name="set_more_apps_sub">انضم إلى @MaterialYouApp على Telegram</string>
-    <string name="toast_no_browser_tg">لا يتوفر متصفح متوافق أو تطبيق Telegram</string>
     <string name="toast_no_browser">لا يوجد متصفح متوافق متاح</string>
     <string name="toast_no_browser_plain">لا يوجد متصفح متاح</string>
     <string name="toast_no_browser_lfm">لا يوجد متصفح متاح للاتصال Last.fm</string>

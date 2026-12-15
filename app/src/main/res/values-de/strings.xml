@@ -276,14 +276,11 @@
     <string name="settings_restore">Wiederherstellen</string>
     <string name="settings_restore_sub">Backup oder Playlist-JSON laden</string>
     <string name="settings_section_about">Über</string>
-    <string name="settings_updates_support">Aktualisiert &amp; Support</string>
-    <string name="settings_more_from_us">Mehr von uns</string>
     <string name="settings_diagnostics">Diagnose exportieren</string>
     <string name="settings_diagnostics_sub">Logs zur Fehlerbehebung teilen</string>
     <string name="settings_check_updates">Nach Updates suchen</string>
     <string name="settings_source_code">Quellcode</string>
-    <string name="settings_desktop_app">Desktop-App herunterladen</string>
-    <string name="about_made_by">Vom AELOKIA Team gemacht</string>
+    <string name="about_made_by">Made by Developer Pathan</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Abbrechen</string>
     <string name="common_done">Fertig</string>
@@ -1098,11 +1095,6 @@
     <string name="set_discord_paused_title">Bei Pause anzeigen</string>
     <string name="set_discord_paused_on">Auf • Eine pausierte Karte bleibt bis zu 10 Minuten lang</string>
     <string name="set_discord_paused_off">Aus • Die Karte wird gereinigt, sobald Sie pausieren</string>
-    <string name="set_tg_sub">Treten Sie @clashprojects per Telegram bei</string>
-    <string name="set_discord_support">Discord-Unterstützung</string>
-    <string name="set_discord_support_sub">Treten Sie unserer Discord-Community bei</string>
-    <string name="set_more_apps_sub">Treten Sie @MaterialYouApp per Telegram bei</string>
-    <string name="toast_no_browser_tg">Es ist kein kompatibler Browser oder keine Telegram-App verfügbar</string>
     <string name="toast_no_browser">Es ist kein kompatibler Browser verfügbar</string>
     <string name="toast_no_browser_plain">Es ist kein Browser verfügbar</string>
     <string name="toast_no_browser_lfm">Kein Browser zum Verbinden mit Last.fm verfügbar</string>

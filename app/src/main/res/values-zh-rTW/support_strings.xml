@@ -12,13 +12,9 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">看看</string>
-    <string name="support_donate_title">讓海浪繼續湧來</string>
     <string name="support_donate_body">選擇一種支援 AELOKIA 的方式。每一點點都意義重大。</string>
     <string name="support_back">返回支援選項</string>
     <string name="support_coffee">請我喝杯咖啡</string>
     <string name="support_crypto">加密貨幣</string>
-    <string name="support_crypto_network_hint">僅限泰達幣。發送前選擇相符的網路。</string>
-    <string name="support_usdt_network">泰達幣·%1$s</string>
-    <string name="support_copy_address">複製%1$s位址</string>
     <string name="support_copied">已複製</string>
 </resources>
