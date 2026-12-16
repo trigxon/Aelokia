@@ -720,9 +720,6 @@ class MusicPlayer @Inject constructor(
     internal var usbReleasedWhilePaused = false
     internal var usbPauseReleaseJob: Job? = null
     val isUsbExclusiveActive: Boolean get() = usbExclusiveSinkActive || exclusiveUsbOutput.isActive()
-    internal val isPlaybackFocusSuppressed: Boolean
-        get() = playerDelegate.isInitialized() &&
-            player.playbackSuppressionReason != Player.PLAYBACK_SUPPRESSION_REASON_NONE
 
     fun updateMusicHapticsConfig(newConfig: com.aelokia.music.playback.haptics.MusicHapticsConfig) {
         musicHapticsController.updateConfig(newConfig)
@@ -3742,7 +3739,7 @@ class MusicPlayer @Inject constructor(
         animator?.cancel()
     }
 
-    internal fun onTransportAction() {
+    internal fun onTransportAction() = onMain {
         releaseWrappedFocus?.invoke()
         transportActionGeneration++
         focusPauseAwaitingRecovery = false
