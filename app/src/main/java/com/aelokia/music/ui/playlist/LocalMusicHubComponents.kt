@@ -81,6 +81,7 @@ import com.aelokia.music.R
 import com.aelokia.music.data.generate.GeneratedTrack
 import com.aelokia.music.data.localmusic.LocalMusicLibrary
 import com.aelokia.music.data.localmusic.LocalOfflineRepository
+import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.EdgeToEdgeDialogWindow
 import com.aelokia.music.ui.common.ExpressiveGroupTrackRow
@@ -314,6 +315,7 @@ internal fun LocalTrackListRow(
         onClick = onClick,
         onLongClick = onLongClick,
         modifier = modifier,
+        queueTrack = if (selectionActive) null else ({ track.toPlayableTrack() }),
         leading = {
             Box(modifier = Modifier.size(52.dp)) {
                 ArtworkImage(

@@ -32,6 +32,7 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
+import com.aelokia.music.ui.common.swipeToQueue
 import com.aelokia.music.R
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -180,7 +181,9 @@ internal fun TrackRow(
         shape = if (isNowPlaying) NowPlayingCardShape else TrackRowShape,
         color = Color.Transparent,
         tonalElevation = if (isNowPlaying) 2.dp else 0.dp,
-        modifier = cardModifier,
+        modifier = Modifier.swipeToQueue {
+            com.aelokia.music.playback.PlayableTrack(track.name, track.artist, artworkUrl = track.artworkUrl, videoId = track.videoId)
+        }.then(cardModifier),
     ) {
         Row(
             modifier = Modifier

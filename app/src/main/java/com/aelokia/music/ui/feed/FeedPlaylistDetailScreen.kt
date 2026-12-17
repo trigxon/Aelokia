@@ -64,6 +64,7 @@ import com.aelokia.music.ui.common.groupPositionFor
 import com.aelokia.music.ui.common.safeDrawingBottomPadding
 import com.aelokia.music.ui.common.adaptiveContentWidth
 import com.aelokia.music.playback.PlayableTrack
+import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.ui.common.TrackContextMenuSheet
 import com.aelokia.music.ui.common.TrackMenuCapabilities
 import com.aelokia.music.ui.common.TrackMenuTarget
@@ -407,6 +408,7 @@ private fun PlaylistContent(
                 onClick = { onPlay(displayedTracks, index) },
                 onLongClick = { miniTrayIndex = index },
                 modifier = Modifier.padding(horizontal = 16.dp),
+                queueTrack = { track.toPlayableTrack() },
                 leading = {
                     ArtworkImage(
                         name = track.title,

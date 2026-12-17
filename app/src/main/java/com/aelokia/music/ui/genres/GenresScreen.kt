@@ -55,6 +55,7 @@ import com.aelokia.music.R
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.aelokia.music.data.generate.GeneratedTrack
+import com.aelokia.music.ui.common.swipeToQueue
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveHeader
 import com.aelokia.music.ui.common.GlassHeaderLayout
@@ -369,6 +370,9 @@ private fun GenreTrackRow(
     val musicPlayer = com.aelokia.music.ui.player.LocalMusicPlayer.current
     Row(
         modifier = modifier
+            .swipeToQueue {
+                com.aelokia.music.playback.PlayableTrack(track.name, track.artist, album = track.album, artworkUrl = track.artworkUrl)
+            }
             .fillMaxWidth()
             .clickable {
                 val queue = allTracks.map {

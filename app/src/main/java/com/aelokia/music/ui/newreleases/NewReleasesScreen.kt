@@ -62,6 +62,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.aelokia.music.data.music.YouTubeMusicTrack
 import com.aelokia.music.playback.PlayableTrack
+import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveGroupTrackRow
 import com.aelokia.music.ui.common.ExpressiveHeader
@@ -274,6 +275,7 @@ fun NewReleasesScreen(
                                         onClick = { viewModel.playTrack(index) },
                                         onLongClick = { menuTrack = track },
                                         modifier = Modifier.padding(horizontal = 16.dp),
+                                        queueTrack = { track.toPlayableTrack() },
                                         leading = {
                                             Box(
                                                 modifier = Modifier
