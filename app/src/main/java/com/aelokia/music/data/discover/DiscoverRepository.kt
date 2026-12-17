@@ -13,6 +13,7 @@ import com.aelokia.music.data.local.db.SongPlayStatsDao
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.YouTubeMusicTrack
 import com.aelokia.music.data.playlist.PlaylistRepository
+import com.aelokia.music.data.recommend.RecommendationRepository
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
 import com.aelokia.music.util.normalizedDiscoveryKey
 import com.aelokia.music.util.ArtistHelper
@@ -60,6 +61,7 @@ class DiscoverRepository @Inject constructor(
     private val tasteProfileProvider: TasteProfileProvider,
     private val innerTube: InnerTubeMusicApi,
     private val ytAuth: YtMusicAuthManager,
+    private val recommendationRepository: RecommendationRepository,
     private val listeningHistoryDao: ListeningHistoryDao,
     private val songPlayStatsDao: SongPlayStatsDao,
     private val downloadedTrackDao: DownloadedTrackDao,
@@ -209,7 +211,8 @@ class DiscoverRepository @Inject constructor(
             .groupBy { it.track.key }
             .map { (_, seeds) -> seeds.maxBy { it.weight } }
             .sortedByDescending(TasteSeed::weight)
-            .take(MAX_TRACK_SEEDS)
+            // Every Spotify pick costs a YouTube search.
+            .take(if (recommendationRepository.isSpotifyActive()) 3 else MAX_TRACK_SEEDS)
 
         for (seed in trackSeeds) {
             jobs += async(Dispatchers.IO) {

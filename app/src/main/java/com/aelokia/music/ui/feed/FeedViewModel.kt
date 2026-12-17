@@ -28,7 +28,7 @@ import com.aelokia.music.playback.MusicPlayer
 import com.aelokia.music.playback.PlayableTrack
 import com.aelokia.music.playback.toPlayableTrack
 import com.aelokia.music.data.music.toPlayableTrack
-import com.aelokia.music.data.repository.RelatedGraphRepository
+import com.aelokia.music.data.recommend.RecommendationRepository
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CancellationException
@@ -103,7 +103,7 @@ class FeedViewModel @Inject constructor(
     private val settingsPreferences: SettingsPreferences,
     private val musicPlayer: MusicPlayer,
     private val innerTube: InnerTubeMusicApi,
-    private val relatedGraph: RelatedGraphRepository,
+    private val recommendationRepository: RecommendationRepository,
     private val ytAuth: YtMusicAuthManager,
     private val discoverRepository: com.aelokia.music.data.discover.DiscoverRepository,
     private val genresRepository: com.aelokia.music.data.generate.GenresRepository,
@@ -815,7 +815,13 @@ class FeedViewModel @Inject constructor(
             } ?: seeds.firstOrNull()
             val related = seed?.let {
                 try {
-                    relatedGraph.relatedFor(it.videoId, limit = 25)
+                    recommendationRepository.relatedFor(
+                        seedVideoId = it.videoId,
+                        title = it.title,
+                        artist = it.artist,
+                        limit = 25,
+                        durationSeconds = it.durationSeconds,
+                    )
                 } catch (cancellation: CancellationException) {
                     throw cancellation
                 } catch (_: Exception) {

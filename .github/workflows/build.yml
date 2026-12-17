@@ -86,6 +86,7 @@ jobs:
           --tests 'com.aelokia.music.playback.QueueDisplayNumbersTest'
           --tests 'com.aelokia.music.playback.PlayNextOrderTest'
           --tests 'com.aelokia.music.data.playlist.TrackLikeControllerTest'
+          --tests 'com.aelokia.music.data.recommend.*'
           --tests 'com.aelokia.music.data.download.ClearAllDownloadsTest'
           --tests 'com.aelokia.music.data.download.AudioRestoreScanTest'
           --tests 'com.aelokia.music.data.download.Mp4FlacRemuxerTest'
