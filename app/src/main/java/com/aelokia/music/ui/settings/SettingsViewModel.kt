@@ -1385,6 +1385,10 @@ class SettingsViewModel @Inject constructor(
         }.getOrNull() ?: "unknown"
         sb.appendLine("app=${context.packageName} version=$versionName ($versionCode)")
         sb.appendLine("device=${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL} sdk=${android.os.Build.VERSION.SDK_INT}")
+        sb.appendLine(
+            "backgroundRestricted=${com.aelokia.music.util.BatteryOptimizationHelper.isBackgroundRestricted(context)} " +
+                "batteryExempt=${com.aelokia.music.util.BatteryOptimizationHelper.isIgnoringBatteryOptimizations(context)}",
+        )
         val snapshot = runCatching { com.aelokia.music.widget.NowPlayingWidgetSnapshot.read(context) }.getOrNull()
         if (snapshot == null) {
             sb.appendLine("widgetSnapshot=<unreadable>")
