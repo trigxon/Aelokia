@@ -349,7 +349,6 @@ class PlayerViewModel @Inject constructor(
     private val settingsPreferences: com.aelokia.music.data.local.SettingsPreferences,
     val navigator: com.aelokia.music.ui.navigation.ArtistAlbumNavigator,
     val genreExplorer: com.aelokia.music.ui.genres.GenreExplorer,
-    val mixLauncher: com.aelokia.music.ui.generate.MixLauncher,
     private val ytMusicLibraryManager: com.aelokia.music.data.ytmusic.YtMusicLibraryManager,
     private val trackLikeController: com.aelokia.music.data.playlist.TrackLikeController,
     private val downloadManager: com.aelokia.music.data.download.TrackDownloadManager,

@@ -3,7 +3,6 @@ package com.aelokia.music.ui.playlist
 import android.app.Application
 import androidx.lifecycle.viewModelScope
 import com.aelokia.music.data.generate.GeneratedTrack
-import com.aelokia.music.data.generate.GenerationStatus
 import com.aelokia.music.data.playlist.LIKED_SONGS_MODE
 import com.aelokia.music.data.playlist.LikedSongsManager
 import com.aelokia.music.data.playlist.PlaylistExportEvents
@@ -68,11 +67,9 @@ class PlaylistMoveTracksTest {
 
     private fun viewModel() = PlaylistViewModel(
         playlistRepository = playlistRepository,
-        generateRepository = mockk(relaxed = true),
         artworkRepository = mockk(relaxed = true),
         authRepository = mockk(relaxed = true),
         fileExportHelper = mockk(relaxed = true),
-        generationStatus = GenerationStatus(),
         exportEvents = PlaylistExportEvents(),
         ytMusicPreferences = mockk(relaxed = true),
         ytMusicSyncManager = mockk(relaxed = true),
