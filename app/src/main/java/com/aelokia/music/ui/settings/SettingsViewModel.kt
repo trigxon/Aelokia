@@ -209,7 +209,6 @@ class SettingsViewModel @Inject constructor(
     fun disconnectSpotify() {
         viewModelScope.launch {
             spotifyPreferences.clearConnection()
-            settingsPreferences.setRecommendationSource(com.aelokia.music.data.local.RecommendationSource.YOUTUBE_MUSIC)
             settingsPreferences.setSpotifyPlaylistsSyncEnabled(false)
             _uiState.update { it.copy(toastMessage = appContext.getString(com.aelokia.music.R.string.toast_spotify_disconnected)) }
         }
@@ -222,18 +221,6 @@ class SettingsViewModel @Inject constructor(
                 return@launch
             }
             settingsPreferences.setSpotifyPlaylistsSyncEnabled(enabled)
-        }
-    }
-
-    fun setRecommendationSource(source: com.aelokia.music.data.local.RecommendationSource) {
-        viewModelScope.launch {
-            val usable = source != com.aelokia.music.data.local.RecommendationSource.SPOTIFY || spotifyConnected.value
-            settingsPreferences.setRecommendationSource(
-                if (usable) source else com.aelokia.music.data.local.RecommendationSource.YOUTUBE_MUSIC,
-            )
-            if (!usable) {
-                _uiState.update { it.copy(toastMessage = appContext.getString(com.aelokia.music.R.string.toast_spotify_connect_first)) }
-            }
         }
     }
 

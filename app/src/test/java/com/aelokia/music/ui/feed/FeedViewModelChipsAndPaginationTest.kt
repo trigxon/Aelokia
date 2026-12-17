@@ -20,7 +20,7 @@ import com.aelokia.music.data.music.HomeShelf
 import com.aelokia.music.data.music.HomeShelfItem
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.YouTubeMusicTrack
-import com.aelokia.music.data.recommend.RecommendationRepository
+import com.aelokia.music.data.repository.RelatedGraphRepository
 import com.aelokia.music.data.ytmusic.YtConnection
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
 import com.aelokia.music.playback.MusicPlayer
@@ -56,7 +56,7 @@ class FeedViewModelChipsAndPaginationTest {
     private val settingsPreferences: SettingsPreferences = mockk(relaxed = true)
     private val musicPlayer: MusicPlayer = mockk(relaxed = true)
     private val innerTube: InnerTubeMusicApi = mockk(relaxed = true)
-    private val recommendationRepository: RecommendationRepository = mockk(relaxed = true)
+    private val relatedGraph: RelatedGraphRepository = mockk(relaxed = true)
     private val ytAuth: YtMusicAuthManager = mockk(relaxed = true)
     private val discoverRepository: DiscoverRepository = mockk(relaxed = true)
     private val genresRepository: GenresRepository = mockk(relaxed = true)
@@ -122,7 +122,7 @@ class FeedViewModelChipsAndPaginationTest {
             settingsPreferences,
             musicPlayer,
             innerTube,
-            recommendationRepository,
+            relatedGraph,
             ytAuth,
             discoverRepository,
             genresRepository,

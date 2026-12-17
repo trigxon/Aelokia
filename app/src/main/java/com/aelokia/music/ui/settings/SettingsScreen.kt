@@ -135,7 +135,6 @@ import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.material.icons.rounded.Waves
 import com.aelokia.music.data.local.LyricsProvider
-import com.aelokia.music.data.local.RecommendationSource
 import com.aelokia.music.ui.player.LyricsOffsetDialog
 import com.aelokia.music.ui.player.LyricsSizeDialog
 import androidx.compose.material.icons.rounded.FormatSize
@@ -592,7 +591,6 @@ fun SettingsScreen(
     var showYtChannelSheet by remember { mutableStateOf(false) }
     var showYtDisconnectConfirm by remember { mutableStateOf(false) }
     var showSpotifyDisconnectConfirm by remember { mutableStateOf(false) }
-    var showRecommendationSourceDialog by remember { mutableStateOf(false) }
     var showStatsProviderDialog by remember { mutableStateOf(false) }
     var showCookieLoginDialog by remember { mutableStateOf(false) }
     var showLanguageDialog by remember { mutableStateOf(false) }
@@ -1301,7 +1299,13 @@ fun SettingsScreen(
                                     iconContainer = MaterialTheme.colorScheme.errorContainer,
                                     iconTint = MaterialTheme.colorScheme.onErrorContainer,
                                     title = stringResource(R.string.settings_battery_title),
-                                    subtitle = stringResource(R.string.set_battery_restricted),
+                                    subtitle = stringResource(
+                                        if (BatteryOptimizationHelper.isBackgroundRestricted(context)) {
+                                            R.string.battery_restricted_warning
+                                        } else {
+                                            R.string.set_battery_restricted
+                                        },
+                                    ),
                                     onClick = { BatteryOptimizationHelper.requestIgnoreBatteryOptimizations(context) },
                                     position = position,
                                     isHighlighted = (highlightedSettingId == "audio.battery_optimization"),
@@ -2357,28 +2361,6 @@ fun SettingsScreen(
 
                         item {
                             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                SectionLabel(stringResource(R.string.settings_section_recommendations))
-                                SettingsGroup(rowCount = 1) { _, position ->
-                                    SettingsActionCard(
-                                        icon = Icons.Rounded.AutoAwesome,
-                                        iconContainer = MaterialTheme.colorScheme.tertiaryContainer,
-                                        iconTint = MaterialTheme.colorScheme.onTertiaryContainer,
-                                        title = stringResource(R.string.settings_recommendations_title),
-                                        subtitle = if (spotifyConnected) {
-                                            textContext.getString(R.string.set_clarity_row, (stringResource(misc.recommendationSource.titleRes)).toString(), (stringResource(misc.recommendationSource.subtitleRes)).toString())
-                                        } else {
-                                            stringResource(R.string.settings_recommendations_sub_disconnected)
-                                        },
-                                        onClick = { showRecommendationSourceDialog = true },
-                                        position = position,
-                                        isHighlighted = (highlightedSettingId == "spotify.recommendations"),
-                                    )
-                                }
-                            }
-                        }
-
-                        item {
-                            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 SectionLabel(textContext.getString(R.string.set_session_token))
                                 SettingsGroup(rowCount = 1) { _, position ->
                                     SettingsActionCard(
@@ -2943,18 +2925,6 @@ fun SettingsScreen(
             dismissButton = {
                 TextButton(onClick = { showYtDisconnectConfirm = false }) { Text(stringResource(R.string.common_cancel)) }
             },
-        )
-    }
-
-    if (showRecommendationSourceDialog) {
-        RecommendationSourceDialog(
-            current = if (spotifyConnected) misc.recommendationSource else RecommendationSource.YOUTUBE_MUSIC,
-            spotifyConnected = spotifyConnected,
-            onSelect = {
-                viewModel.setRecommendationSource(it)
-                showRecommendationSourceDialog = false
-            },
-            onDismiss = { showRecommendationSourceDialog = false },
         )
     }
 

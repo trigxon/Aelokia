@@ -91,7 +91,6 @@ import com.aelokia.music.data.playlist.PlaylistRepository
 import com.aelokia.music.data.plugin.ModuleDrmFactory
 import com.aelokia.music.data.plugin.SegmentedDashBridge
 import com.aelokia.music.data.plugin.stableCacheKey
-import com.aelokia.music.data.recommend.RecommendationRepository
 import com.aelokia.music.data.ytmusic.YtMusicAuthManager
 import com.aelokia.music.playback.resolve.MetadataLog
 import com.aelokia.music.playback.resolve.PlaybackStartupLog
