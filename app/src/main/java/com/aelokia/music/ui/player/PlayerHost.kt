@@ -7,7 +7,6 @@ import com.aelokia.music.ui.support.SupportPromptHost
 import com.aelokia.music.ui.player.automix.rememberAutoMixWaveforms
 import androidx.compose.material.icons.rounded.AddCircleOutline
 import androidx.compose.material.icons.rounded.CheckCircle
-import com.aelokia.music.data.playlist.isLikedIn
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
 import androidx.compose.ui.graphics.luminance
@@ -280,7 +279,6 @@ import com.aelokia.music.playback.PlaybackProgressState
 import androidx.hilt.navigation.compose.hiltViewModel
 import com.aelokia.music.data.artwork.ArtworkNormalizer
 import com.aelokia.music.playback.PlayableTrack
-import com.aelokia.music.playback.toGeneratedTrack
 import com.aelokia.music.playback.resolve.MetadataLog
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ArtworkViewModel
@@ -825,9 +823,7 @@ internal fun ExpandedPlayer(
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val likedTrackKeys by viewModel.likedTrackKeys.collectAsStateWithLifecycle()
     val currentTrack = state.current
-    // Same test Liked Songs storage uses: normalized title|artist OR YouTube id.
-    val isLiked = currentTrack != null &&
-        currentTrack.toGeneratedTrack().isLikedIn(likedTrackKeys)
+    val isLiked = currentTrack != null && viewModel.isLiked(currentTrack, likedTrackKeys)
     val youTubeLiked by viewModel.youTubeLiked.collectAsStateWithLifecycle()
     val lyricsOffsetMs by viewModel.liveLyricsOffsetMs.collectAsStateWithLifecycle()
     FullPlayer(
