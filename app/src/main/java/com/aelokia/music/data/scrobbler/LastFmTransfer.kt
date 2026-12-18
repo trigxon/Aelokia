@@ -1,8 +1,6 @@
 package com.aelokia.music.data.scrobbler
 
 import android.content.Context
-import android.content.Intent
-import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import com.aelokia.music.BuildConfig
 import com.aelokia.music.data.local.SessionPreferences
@@ -236,7 +234,6 @@ class LastFmTransfer @Inject constructor(
                 exportFile.delete()
             }
         }
-        runCatching { ContextCompat.startForegroundService(context, Intent(context, LastFmTransferService::class.java)) }
     }
 
     fun cancel() { job?.cancel() }
