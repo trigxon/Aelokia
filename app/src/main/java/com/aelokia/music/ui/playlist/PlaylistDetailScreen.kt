@@ -5,12 +5,9 @@ import android.content.Intent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
-import androidx.compose.animation.core.tween
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -129,6 +126,7 @@ import com.aelokia.music.data.generate.youtubeVideoIdOrNull
 import com.aelokia.music.data.playlist.SavedPlaylist
 import com.aelokia.music.data.playlist.isYouTubeOnly
 import com.aelokia.music.playback.toPlayableTrack
+import com.aelokia.music.ui.common.AnimatedTopBarSurface
 import com.aelokia.music.ui.common.ArtworkImage
 import com.aelokia.music.ui.common.ExpressiveLoadingIndicator
 import com.aelokia.music.ui.common.GroupGap
@@ -950,21 +948,10 @@ fun PlaylistDetailScreen(
         }
 
         // 2. Floating Top Bar with Frosted Glass styling & Smooth Scrolled Header
-        val topBarBg by animateColorAsState(
-            targetValue = if (showScrolledHeader) MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.98f) else Color.Transparent,
-            animationSpec = tween(260),
-            label = "topBarBg",
-        )
-        val topBarElevation by animateDpAsState(
-            targetValue = if (showScrolledHeader) 6.dp else 0.dp,
-            animationSpec = tween(260),
-            label = "topBarElevation",
-        )
-
-        Surface(
-            color = topBarBg,
-            tonalElevation = topBarElevation,
-            shadowElevation = topBarElevation,
+        AnimatedTopBarSurface(
+            color = if (showScrolledHeader) MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.98f) else Color.Transparent,
+            elevation = if (showScrolledHeader) 6.dp else 0.dp,
+            durationMillis = 260,
             modifier = Modifier
                 .fillMaxWidth()
                 .align(Alignment.TopCenter),
