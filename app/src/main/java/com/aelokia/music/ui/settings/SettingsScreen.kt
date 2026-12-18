@@ -1251,6 +1251,7 @@ fun SettingsScreen(
                                     com.aelokia.music.data.newreleases.NewReleaseNotifications.setUserEnabled(textContext, on)
                                 },
                                 position = position,
+                                isHighlighted = (highlightedSettingId == "audio.release_notifications"),
                             )
                         }
                         add { position ->
