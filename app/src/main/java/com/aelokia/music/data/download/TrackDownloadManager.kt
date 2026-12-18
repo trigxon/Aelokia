@@ -23,6 +23,7 @@ import com.aelokia.music.data.local.db.DownloadedTrackDao
 import com.aelokia.music.data.local.db.DownloadedTrackEntity
 import com.aelokia.music.data.lyrics.LyricsRepository
 import com.aelokia.music.data.lyrics.LyricsResult
+import com.aelokia.music.data.lyrics.toLrc
 import com.aelokia.music.data.music.InnerTubeMusicApi
 import com.aelokia.music.data.music.TextMatch
 import com.aelokia.music.data.music.YouTubeMusicTrack
@@ -1877,18 +1878,7 @@ class TrackDownloadManager internal constructor(
             }
 
             if (lyricsRecord is LyricsResult.Success) {
-                syncedLyrics = lyricsRecord.lines.takeIf { lyricsRecord.isSynced && it.isNotEmpty() }
-                    ?.joinToString("\n") { line ->
-                        val timeMs = line.timeMs.coerceAtLeast(0L)
-                        String.format(
-                            java.util.Locale.ROOT,
-                            "[%02d:%02d.%02d]%s",
-                            timeMs / 60_000,
-                            timeMs / 1_000 % 60,
-                            timeMs / 10 % 100,
-                            line.text,
-                        )
-                    }
+                syncedLyrics = lyricsRecord.lines.takeIf { lyricsRecord.isSynced && it.isNotEmpty() }?.toLrc()
                 plainLyrics = lyricsRecord.plainLyrics?.takeIf(String::isNotBlank)
                     ?: lyricsRecord.lines.takeIf { it.isNotEmpty() }?.joinToString("\n") { it.text }
                 hasLyrics = !(syncedLyrics.isNullOrBlank() && plainLyrics.isNullOrBlank())
