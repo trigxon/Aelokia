@@ -120,6 +120,7 @@ class SettingsViewModel @Inject constructor(
     private val extraScrobblerPreferences: ExtraScrobblerPreferences,
     private val listenBrainzHistoryImport: com.aelokia.music.data.scrobbler.ListenBrainzHistoryImport,
     private val lastFmTransfer: com.aelokia.music.data.scrobbler.LastFmTransfer,
+    private val tasteProfileProvider: com.aelokia.music.data.generate.TasteProfileProvider,
     private val listenBrainzClient: ListenBrainzClient,
     private val libreFmClient: LibreFmClient,
     private val discordPresencePreferences: com.aelokia.music.presence.DiscordPresencePreferences,
@@ -1193,6 +1194,8 @@ class SettingsViewModel @Inject constructor(
             scrobblerActionJobs.values.toList().forEach { it.join() }
             lastFmTransfer.cancelAndJoin()
             listenBrainzHistoryImport.clear()
+            // After the history wipe, so a profile built from the old history is never cached again.
+            tasteProfileProvider.invalidate()
             ExtraService.entries.forEach { extraScrobblerPreferences.clear(it) }
             // Session last: clearing it navigates to login and can cancel this
             // scope, which used to interrupt the reset halfway through.
