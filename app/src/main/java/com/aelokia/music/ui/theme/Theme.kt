@@ -30,12 +30,15 @@ import com.aelokia.music.data.repository.ThemeUiState
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.staticCompositionLocalOf
+import com.aelokia.music.data.local.AppFont
 import com.aelokia.music.data.local.ThemeMode
 
 /** Shared composition local indicating whether the active theme is dark mode. */
 val LocalIsDarkTheme = staticCompositionLocalOf { true }
 /** Shared composition local indicating whether bottom navigation tabs are hidden. */
 val LocalHideNavTabs = staticCompositionLocalOf { false }
+/** Selected custom app typeface (Settings > Appearance > App Font). */
+val LocalAppFont = staticCompositionLocalOf { AppFont.GOOGLE_SANS_FLEX }
 /** Settings "Use Bold Font": every text, lyrics included, drawn heavier. */
 val LocalUseBoldFont = staticCompositionLocalOf { false }
 
@@ -93,11 +96,7 @@ fun AelokiaTheme(
     MaterialExpressiveTheme(
         colorScheme = activeColorScheme,
         motionScheme = MotionScheme.expressive(),
-        typography = when {
-            !themeState.useCustomFont -> if (themeState.useBoldFont) SystemBoldTypography else SystemTypography
-            themeState.useBoldFont -> AelokiaBoldTypography
-            else -> AelokiaTypography
-        },
+        typography = appTypography(themeState.appFont, themeState.useBoldFont),
         shapes = AelokiaShapes,
     ) {
         Surface(
@@ -137,6 +136,7 @@ fun AelokiaTheme(
                 LocalLiquidGlass provides themeState.liquidGlass,
                 LocalMd3NavBar provides themeState.md3NavBar,
                 LocalHideNavTabs provides themeState.hideNavTabs,
+                LocalAppFont provides themeState.appFont,
                 LocalUseBoldFont provides themeState.useBoldFont,
                 LocalIsDarkTheme provides isDark,
             ) {
