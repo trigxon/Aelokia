@@ -96,6 +96,7 @@ jobs:
           --tests 'com.aelokia.music.data.music.PlaybackCandidateRaceTest'
           --tests 'com.aelokia.music.playback.automix.*'
           --tests 'com.aelokia.music.playback.PlaybackPauseFadeTest'
+          --tests 'com.aelokia.music.playback.PlaybackDiagnosticsTest'
           --tests 'com.aelokia.music.playback.DirectOpenRetryTest'
           --tests 'com.aelokia.music.playback.NativeProcessingAudioSinkFallbackTest'
           --tests 'com.aelokia.music.playback.ZeroVolumePlaybackObserverTest'
