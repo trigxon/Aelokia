@@ -3,8 +3,10 @@ package com.aelokia.music.data.repository
 import com.aelokia.music.data.local.SessionPreferences
 import com.aelokia.music.data.local.awaitLoadedSession
 import com.aelokia.music.data.network.LastFmApiService
+import com.aelokia.music.data.network.LastFmException
 import com.aelokia.music.data.network.LastFmRateGuard
 import com.aelokia.music.data.network.LastFmSigner
+import com.aelokia.music.data.network.lastFmBodyOrThrow
 import com.aelokia.music.data.scrobbler.ExtraScrobblers
 import com.aelokia.music.data.scrobbler.Listen
 import android.os.SystemClock
@@ -22,9 +24,6 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.intOrNull
-import kotlinx.serialization.json.jsonObject
 
 /**
  * Sends playback to every connected scrobbler. Last.fm's signed calls require
@@ -51,7 +50,6 @@ class ScrobbleRepository @Inject constructor(
     private val extras: ExtraScrobblers,
     private val history: com.aelokia.music.data.local.db.ListeningHistoryDao,
 ) {
-    private val json = Json { ignoreUnknownKeys = true }
     private val callMutex = Mutex()
     private var lastWriteAtElapsed = 0L
     @Volatile private var lastNowPlayingKey: String? = null
@@ -230,19 +228,17 @@ class ScrobbleRepository @Inject constructor(
                     return@withLock Result.Failed("Last.fm rate limited (429)", retryable = true)
                 }
 
-                val text = response.body()?.string() ?: return@withLock Result.Failed("Empty response from Last.fm")
-                val parsed = json.parseToJsonElement(text).jsonObject
-                val errorCode = (parsed["error"] as? kotlinx.serialization.json.JsonPrimitive)?.intOrNull
-                if (errorCode != null) {
-                    if (errorCode == 29) {
+                try {
+                    response.lastFmBodyOrThrow()
+                } catch (e: LastFmException) {
+                    if (e.code == 29) {
                         rateGuard.onRequestLimited()
                         return@withLock Result.Failed("Last.fm rate limited (error 29)", retryable = true)
                     }
-                    Result.Failed("Last.fm error $errorCode")
-                } else {
-                    rateGuard.onRequestSucceeded()
-                    Result.Success
+                    return@withLock Result.Failed(e.message ?: "Last.fm error ${e.code ?: "unknown"}")
                 }
+                rateGuard.onRequestSucceeded()
+                Result.Success
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (e: IOException) {
