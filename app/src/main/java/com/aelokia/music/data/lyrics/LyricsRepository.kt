@@ -556,14 +556,20 @@ class LyricsRepository @Inject constructor(
         }
 
         if (wordByWord) {
-            // Preferred provider goes first with a bounded head start. Only
-            // word-sync (or instrumental) short-circuits; its line-sync
-            // result is stashed as the top fallback so a word-synced hit
-            // from anywhere else still wins.
-            if (preferred.isWordProvider && !excludedProviders.contains(preferred)) {
+            // Preferred provider goes first with a bounded head start. In AUTO
+            // mode, Aelokia Originals takes first priority. Only word-sync
+            // (or instrumental) short-circuits; a line-sync result is stashed
+            // as the top fallback so a word-synced hit from anywhere else still
+            // wins.
+            val headStartProvider = if (preferred == com.aelokia.music.data.local.LyricsProvider.AUTO) {
+                com.aelokia.music.data.local.LyricsProvider.AELOKIA
+            } else {
+                preferred
+            }
+            if (headStartProvider.isWordProvider && !excludedProviders.contains(headStartProvider)) {
                 val single = withTimeoutOrNull(PREFERRED_HEAD_START_MS) {
                     fetchPreferredWord(
-                        preferred = preferred,
+                        preferred = headStartProvider,
                         title = title,
                         artist = artist,
                         album = album,
