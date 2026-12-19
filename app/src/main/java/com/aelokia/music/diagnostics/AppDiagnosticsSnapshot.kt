@@ -19,6 +19,7 @@ import android.system.OsConstants
 import com.aelokia.music.data.local.MiscSettings
 import com.aelokia.music.playback.MusicPlayerState
 import com.aelokia.music.playback.PlaybackDiagnostics
+import com.aelokia.music.playback.isLocalTrack
 import java.util.Locale
 import java.util.TimeZone
 
