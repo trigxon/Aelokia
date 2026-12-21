@@ -21,6 +21,7 @@ import com.aelokia.music.data.ytmusic.YtConnection
 import com.aelokia.music.data.ytmusic.YtSyncState
 import io.mockk.coEvery
 import io.mockk.coVerify
+import io.mockk.coVerifyOrder
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.unmockkAll
@@ -72,6 +73,8 @@ class SettingsClearAllDataTest {
     private val scrobblerPreferences = mockk<com.aelokia.music.data.local.ScrobblerPreferences>(relaxed = true)
     private val extraScrobblerPreferences = mockk<com.aelokia.music.data.scrobbler.ExtraScrobblerPreferences>(relaxed = true)
     private val listenBrainzHistoryImport = mockk<com.aelokia.music.data.scrobbler.ListenBrainzHistoryImport>(relaxed = true)
+    private val lastFmTransfer = mockk<com.aelokia.music.data.scrobbler.LastFmTransfer>(relaxed = true)
+    private val tasteProfileProvider = mockk<com.aelokia.music.data.generate.TasteProfileProvider>(relaxed = true)
     private val listenBrainzClient = mockk<com.aelokia.music.data.scrobbler.ListenBrainzClient>(relaxed = true)
     private val libreFmClient = mockk<com.aelokia.music.data.scrobbler.LibreFmClient>(relaxed = true)
     private val discordPresencePreferences = mockk<com.aelokia.music.presence.DiscordPresencePreferences>(relaxed = true)
@@ -148,6 +151,8 @@ class SettingsClearAllDataTest {
             scrobblerPreferences = scrobblerPreferences,
             extraScrobblerPreferences = extraScrobblerPreferences,
             listenBrainzHistoryImport = listenBrainzHistoryImport,
+            lastFmTransfer = lastFmTransfer,
+            tasteProfileProvider = tasteProfileProvider,
             listenBrainzClient = listenBrainzClient,
             libreFmClient = libreFmClient,
             discordPresencePreferences = discordPresencePreferences,
@@ -175,6 +180,17 @@ class SettingsClearAllDataTest {
         if (::viewModel.isInitialized) viewModel.viewModelScope.cancel()
         Dispatchers.resetMain()
         unmockkAll()
+    }
+
+    @Test
+    fun clearAllData_stopsTheLastFmTransferAndDropsTheCachedTasteProfile() {
+        viewModel.confirmClearAllData { }
+
+        coVerifyOrder {
+            lastFmTransfer.cancelAndJoin()
+            listenBrainzHistoryImport.clear()
+            tasteProfileProvider.invalidate()
+        }
     }
 
     @Test
