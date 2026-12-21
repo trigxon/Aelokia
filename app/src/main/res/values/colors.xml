@@ -5,15 +5,18 @@
          never flashes a mismatched color. -->
     <color name="splash_background">#FF100F0F</color>
 
-    <!-- Aelokia app icon (Aug 2026 restore): the lime circle behind the
-         four bars in the official logo. Used as the adaptive icon's
-         background layer, paired with ic_launcher_foreground for the bars. -->
+    <!-- Aelokia app icon: the near-black violet circle behind the chosen
+         Aelokia emblem (triangle, dolphin swoosh and audio bars). Used as
+         the adaptive icon's background layer, paired with
+         ic_launcher_foreground for the emblem. The splash drawables
+         (ic_splash_logo*) bake the same circle + emblem so the very first
+         launch frame shows the Aelokia mark only. -->
     <color name="ic_launcher_background">#FF0A060F</color>
-    <color name="splash_logo_foreground">#FF012226</color>
+    <color name="splash_logo_foreground">#FFC9A0F0</color>
     <color name="ic_launcher_background_desktop">#FF0A060F</color>
     <color name="ic_launcher_background_white">#FFFFFFFF</color>
     <color name="ic_launcher_background_black">#FF000000</color>
-    <color name="splash_logo_foreground_desktop">#FF023C42</color>
-    <color name="splash_logo_foreground_white">#FF000000</color>
-    <color name="splash_logo_foreground_black">#FFFFFFFF</color>
+    <color name="splash_logo_foreground_desktop">#FFC9A0F0</color>
+    <color name="splash_logo_foreground_white">#FF8B5CF6</color>
+    <color name="splash_logo_foreground_black">#FFC9A0F0</color>
 </resources>

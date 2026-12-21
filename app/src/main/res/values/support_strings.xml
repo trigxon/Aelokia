@@ -22,5 +22,6 @@
     <string name="support_crypto_network_hint">USDT only. Verify the address and network in your wallet before sending.</string>
     <string name="support_usdt_title">USDT</string>
     <string name="support_copy_address">Copy USDT address</string>
-    <string name="support_copied">Copied</string>
+    <string name="support_copied">Address copied!</string>
+    <string name="support_copy_failed">Couldn\'t copy the address. Long-press it to copy it manually.</string>
 </resources>

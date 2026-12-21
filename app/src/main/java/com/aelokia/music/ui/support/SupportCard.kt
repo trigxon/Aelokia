@@ -23,6 +23,8 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutHorizontally
@@ -52,6 +54,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Coffee
 import androidx.compose.material.icons.rounded.ContentCopy
@@ -100,7 +103,9 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.AnnotatedString
@@ -356,22 +361,81 @@ private fun DonationRow(icon: androidx.compose.ui.graphics.vector.ImageVector, t
     }
 }
 
+/** How long the copied confirmation (checkmark + label) stays visible. */
+private const val COPY_CONFIRMATION_MS = 2_500L
+
 @Composable
 private fun CryptoAddress() {
     val context = LocalContext.current
     val clipboard = LocalClipboardManager.current
+    val address = SupportLinks.USDT_ADDRESS
+    var copied by remember { mutableStateOf(false) }
+    val copyLabel = stringResource(R.string.support_copy_address)
+    val copiedLabel = stringResource(R.string.support_copied)
+    val failedLabel = stringResource(R.string.support_copy_failed)
+
+    // Reset the confirmation state shortly after it appears.
+    LaunchedEffect(copied) {
+        if (copied) {
+            delay(COPY_CONFIRMATION_MS)
+            copied = false
+        }
+    }
+
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(stringResource(R.string.support_usdt_title), style = MaterialTheme.typography.titleSmall)
             SelectionContainer {
-                Text(SupportLinks.USDT_ADDRESS, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(address, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            // "Address copied!" confirmation right under the address.
+            AnimatedVisibility(
+                copied,
+                enter = fadeIn(ExpressiveMotion.effectsDefault()),
+                exit = fadeOut(ExpressiveMotion.effectsDefault()),
+            ) {
+                Text(
+                    copiedLabel,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                )
             }
         }
-        IconButton(onClick = {
-            clipboard.setText(AnnotatedString(SupportLinks.USDT_ADDRESS))
-            Toast.makeText(context, R.string.support_copied, Toast.LENGTH_SHORT).show()
-        }, modifier = Modifier.size(48.dp)) {
-            Icon(Icons.Rounded.ContentCopy, stringResource(R.string.support_copy_address), Modifier.size(20.dp))
+        IconButton(
+            onClick = {
+                val written = runCatching {
+                    clipboard.setText(AnnotatedString(address))
+                    // Read back: the clipboard must hold the exact, untruncated address.
+                    clipboard.getText()?.text == address
+                }.getOrDefault(false)
+                if (written) {
+                    copied = true
+                    Toast.makeText(context, copiedLabel, Toast.LENGTH_SHORT).show()
+                } else {
+                    copied = false
+                    Toast.makeText(context, failedLabel, Toast.LENGTH_SHORT).show()
+                }
+            },
+            modifier = Modifier.size(48.dp).semantics {
+                stateDescription = if (copied) copiedLabel else copyLabel
+            },
+        ) {
+            AnimatedContent(
+                copied,
+                transitionSpec = {
+                    (fadeIn(ExpressiveMotion.effectsDefault()) + scaleIn(ExpressiveMotion.effectsDefault())) togetherWith
+                        (fadeOut(ExpressiveMotion.effectsDefault()) + scaleOut(ExpressiveMotion.effectsDefault()))
+                },
+                label = "copyAddressIcon",
+            ) { done ->
+                Icon(
+                    if (done) Icons.Rounded.Check else Icons.Rounded.ContentCopy,
+                    if (done) copiedLabel else copyLabel,
+                    Modifier.size(20.dp),
+                    tint = if (done) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
     }
 }
