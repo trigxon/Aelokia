@@ -17,10 +17,12 @@ import org.junit.Test
 
 class NavigationAppearancePreferencesTest {
     @Test
-    fun material3IsOptInAndUsesThePersistedNavigationKey() = runTest {
+    fun material3IsTheShippedDefaultAndUsesThePersistedNavigationKey() = runTest {
         val store = MemoryPreferences()
         val preferences = ThemePreferences(store)
-        assertFalse(preferences.prefs.first().md3NavBar)
+        // Aelokia ships with the Material 3 navigation bar on (chosen default,
+        // unlike upstream's opt-in), so first read is true.
+        assertTrue(preferences.prefs.first().md3NavBar)
 
         preferences.setMd3NavBar(true)
 

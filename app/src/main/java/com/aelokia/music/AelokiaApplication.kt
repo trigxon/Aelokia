@@ -114,6 +114,7 @@ class AelokiaApplication : Application(), ImageLoaderFactory {
                         file.lastModified() < orphanCutoff
                 }?.forEach { file -> runCatching { file.delete() } }
             }
+            runCatching { likedSongsManager.get().hydrate() }
             runCatching { likedSongsManager.get().start() }
                 .onFailure { com.aelokia.music.diagnostics.AppLog.e("AelokiaStartup", "Liked Songs startup disabled", it) }
         }
