@@ -7,7 +7,6 @@ import com.aelokia.music.data.model.ArtistPageData
 import com.aelokia.music.data.repository.ArtistRepository
 import com.aelokia.music.playback.MusicPlayer
 import com.aelokia.music.playback.PlayableTrack
-import com.aelokia.music.ui.generate.MixLauncher
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -49,7 +48,6 @@ class ArtistViewModel @Inject constructor(
     @dagger.hilt.android.qualifiers.ApplicationContext private val appContext: android.content.Context,
     private val repository: ArtistRepository,
     private val musicPlayer: MusicPlayer,
-    private val mixLauncher: MixLauncher,
     private val settingsPreferences: SettingsPreferences,
     private val canvasRepository: CanvasRepository,
     private val songPlayStatsDao: SongPlayStatsDao,
