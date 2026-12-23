@@ -1,5 +1,16 @@
 # Changelog
 
+## [5.6.0] - 2026-12-24
+
+### ✨ What's New
+
+* **More Apps from Us, curated:** The section now lists exactly our two projects — **Aelokia Web** (aelokia.vercel.app) and **JEE ADV OSINT** (jee-adv-osint.vercel.app) — each opening in the browser with one tap. The Aelokia Web row uses the real launcher mark and follows your selected app-icon variant.
+* **Premium launch wordmark:** On cold start, the Aelokia emblem is now followed by the AELOKIA wordmark and a refined tagline — *Your music, elevated.* — in the launch brand's violet, fading gracefully with the header morph.
+
+### 🛠️ Technical
+
+* versionCode 44 · versionName 5.6.0
+
 ## [5.4.1] - 2026-12-15
 
 ### ✨ What's New

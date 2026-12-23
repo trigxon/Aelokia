@@ -7,8 +7,12 @@ import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -34,6 +38,7 @@ import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.layer.drawLayer
@@ -111,6 +116,9 @@ internal fun AelokiaBrand() {
         )
     }
 }
+
+// Launch tagline shown under the AELOKIA wordmark (brand copy, not user-facing translatable text).
+private const val LAUNCH_TAGLINE = "Your music, elevated."
 
 private const val MorphDuration = 300
 private const val FlightDuration = 650
@@ -280,6 +288,47 @@ internal fun LaunchBrandHost(
                                     drawLayer(glyphLayer)
                                 }
                             },
+                        )
+                    }
+
+                    // Premium wordmark + tagline below the launch emblem. Static
+                    // (the emblem is what flies to the header) and it fades out
+                    // with the morph so it never lingers into the app UI.
+                    Column(
+                        modifier = Modifier
+                            .align(Alignment.Center)
+                            .offset(y = 96.dp)
+                            .graphicsLayer { alpha = 1f - morphFraction(progress.value) },
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Text(
+                            text = stringResource(R.string.app_name),
+                            style = MaterialTheme.typography.titleLarge.copy(
+                                fontSize = 22.sp,
+                                lineHeight = 28.sp,
+                                letterSpacing = 4.sp,
+                            ),
+                            fontWeight = FontWeight.SemiBold,
+                            // Matches the emblem tint so the wordmark follows the
+                            // chosen app-icon variant (default/white/black/desktop).
+                            color = iconForeground,
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            text = LAUNCH_TAGLINE,
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontSize = 13.sp,
+                                lineHeight = 18.sp,
+                                letterSpacing = 1.2.sp,
+                            ),
+                            fontWeight = FontWeight.Medium,
+                            color = Color.White.copy(alpha = 0.62f),
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     }
                 }
