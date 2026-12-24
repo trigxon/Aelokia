@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Índia"</string>
     <string name="player_intensity" formatted="false">"Intensitat"</string>
     <string name="profile_join_support" formatted="false">"Uneix-te al suport"</string>
-    <string name="set_sync_library_sub" formatted="false">"Manteniu la vostra biblioteca YT Music sincronitzada amb AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Manteniu la vostra biblioteca YT Music sincronitzada amb Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm només permet navegar per una sessió signada i l'única manera d'aconseguir-ne una sense navegador és amb la vostra contrasenya. S'envia una vegada, directament a Last.fm per HTTPS i mai s'emmagatzema."</string>
     <string name="set_sync_retry" formatted="false">"L'última passada ha fallat: es tornarà a intentar automàticament"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Activa i connectada</string>
     <string name="addon_active_connected_info">Activa i connectada • %1$s</string>
     <string name="lyrics_contribute">Aportar lletres</string>
-    <string name="lyrics_contribute_on">Comparteix lletres sincronitzades i codis de cançons que l\'aplicació troba amb AELOKIA Lyrics</string>
+    <string name="lyrics_contribute_on">Comparteix lletres sincronitzades i codis de cançons que l\'aplicació troba amb Aelokia Lyrics</string>
     <string name="lyrics_contribute_off">No es comparteix res</string>
     <string name="jiosaavn_enabled_sub">Activat • alternativa nativa de JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Desactivat • No s\'utilitzarà JioSaavn</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Dades locals</string>
     <string name="stats_import_hint">Importa les teves escoltes ListenBrainz directament a les estadístiques locals.</string>
     <string name="stats_empty">La propera escolta comença la història</string>
-    <string name="stats_empty_local">Reprodueix música a AELOKIA o desa l\'historial de ListenBrainz des de Configuració -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Reprodueix música a Aelokia o desa l\'historial de ListenBrainz des de Configuració -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">No hi ha cap escolta datada en aquest rang. Prova sempre o tria una altra font.</string>
     <string name="stats_timeline">Cronologia d\'escolta</string>
     <string name="stats_bar_hint">Toqueu una barra per veure\'n el valor</string>

@@ -25,7 +25,7 @@ import kotlinx.coroutines.launch
 import kotlin.math.abs
 
 /**
- * Service-level synchronization bridge for AELOKIA Jam sessions.
+ * Service-level synchronization bridge for Aelokia Jam sessions.
  *
  * Runs as an application-scoped singleton to guarantee that playback synchronization
  * continues uninterrupted across the entire app lifecycle, surviving backgrounding,
@@ -355,7 +355,7 @@ class JamPlaybackSync @Inject constructor(
 
             musicPlayer.play(
                 track = playable,
-                sourceLabel = "AELOKIA Jam",
+                sourceLabel = "Aelokia Jam",
                 startRadio = false,
                 startPositionMs = positionMs,
                 playWhenReady = isPlaying,

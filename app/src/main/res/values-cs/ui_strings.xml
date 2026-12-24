@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Jižní Afrika"</string>
     <string name="player_intensity" formatted="false">"Intenzita"</string>
     <string name="profile_join_support" formatted="false">"Připojit se k podpoře"</string>
-    <string name="set_sync_library_sub" formatted="false">"Udržujte svou YT Music v synchronizaci s AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Udržujte svou YT Music v synchronizaci s Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm umožňuje pouze scrobbling přes podepsanou relaci a jediným způsobem, jak se dostat bez prohlížeče, je vaše heslo. Je odesláno jednou, přímo na Last.fm přes HTTPS a nikdy neuloženo."</string>
     <string name="set_sync_retry" formatted="false">"Poslední chyba - zkusí se znovu automaticky"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Aktivní a připojené</string>
     <string name="addon_active_connected_info">Aktivní a připojený • %1$s</string>
     <string name="lyrics_contribute">Přispějte k textům</string>
-    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty AELOKIA</string>
+    <string name="lyrics_contribute_on">Sdílejte synchronizované texty a kódy skladby, které aplikace našla s texty Aelokia</string>
     <string name="lyrics_contribute_off">Nic není sdíleno</string>
     <string name="jiosaavn_enabled_sub">Povoleno • nativní JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Zakázáno • JioSaavn nebude použito</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Místní data</string>
     <string name="stats_import_hint">Importujte vaše ListenBrainz naslouchá přímo do místních statistik.</string>
     <string name="stats_empty">Tvůj další poslech začíná příběh</string>
-    <string name="stats_empty_local">Přehrajte hudbu v AELOKIA, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
+    <string name="stats_empty_local">Přehrajte hudbu v Aelokia, nebo uložte historii posluchače v Nastavení -&gt; Scrobblers -&gt; Poslouchat Brainz.</string>
     <string name="stats_empty_remote">V tomto rozsahu nejsou žádné datované posluchače. Zkuste celý čas nebo vyberte jiný zdroj.</string>
     <string name="stats_timeline">Časová osa poslechu</string>
     <string name="stats_bar_hint">Klepnutím na lištu zobrazíte její hodnotu</string>

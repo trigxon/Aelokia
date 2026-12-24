@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Índia"</string>
     <string name="player_intensity" formatted="false">"Intensidade"</string>
     <string name="profile_join_support" formatted="false">"Junte-se a Suporte"</string>
-    <string name="set_sync_library_sub" formatted="false">"Mantenha sua biblioteca de Música YT em sincronia com a AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Mantenha sua biblioteca de Música YT em sincronia com a Aelokia"</string>
     <string name="player_kick_cue_value_ms">"EXPULSAR%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm só permite scrobbling através de uma sessão assinada, e a única maneira de obter um sem um navegador é com sua senha. É enviado uma vez, diretamente para Last.fm sobre HTTPS, e nunca armazenado."</string>
     <string name="set_sync_retry" formatted="false">"Última falha — tentará automaticamente"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Ativo e conectado</string>
     <string name="addon_active_connected_info">Ativo e conectado • %1$s</string>
     <string name="lyrics_contribute">Contribuir com letras</string>
-    <string name="lyrics_contribute_on">Compartilhe letras sincronizadas e códigos de música que o aplicativo encontrar com a AELOKIA Lyrics</string>
+    <string name="lyrics_contribute_on">Compartilhe letras sincronizadas e códigos de música que o aplicativo encontrar com a Aelokia Lyrics</string>
     <string name="lyrics_contribute_off">Nada é compartilhado</string>
     <string name="jiosaavn_enabled_sub">Habilitado • fallback nativo de JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Desativado • JioSaavn não será usado</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Dados locais</string>
     <string name="stats_import_hint">Importe seu ListenBrainz escuta diretamente as estatísticas locais.</string>
     <string name="stats_empty">Sua próxima escuta começa a história</string>
-    <string name="stats_empty_local">Reproduzir música na AELOKIA, ou salvar seu histórico de Ouvintes Brainz em Configurações -&gt; Scrobblers -&gt; Ouvir Brainz.</string>
+    <string name="stats_empty_local">Reproduzir música na Aelokia, ou salvar seu histórico de Ouvintes Brainz em Configurações -&gt; Scrobblers -&gt; Ouvir Brainz.</string>
     <string name="stats_empty_remote">Não há notícias datadas neste intervalo. Experimente todo o tempo ou escolha outra fonte.</string>
     <string name="stats_timeline">Timeline de escuta</string>
     <string name="stats_bar_hint">Toque em uma barra para ver o valor</string>

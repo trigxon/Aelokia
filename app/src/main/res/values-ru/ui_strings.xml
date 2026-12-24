@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Индия"</string>
     <string name="player_intensity" formatted="false">"Интенсивность"</string>
     <string name="profile_join_support" formatted="false">"Поддержка"</string>
-    <string name="set_sync_library_sub" formatted="false">"Синхронизируйте свою библиотеку YT Music с AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Синхронизируйте свою библиотеку YT Music с Aelokia"</string>
     <string name="player_kick_cue_value_ms">"ВЫБРАТЬ КУПИТЬ +%1$sмс"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm позволяет скробблинг только через подписанный сеанс, и единственный способ получить его без браузера - ваш пароль. Отправляется один раз, непосредственно на Last.fm по HTTPS, и никогда не хранится."</string>
     <string name="set_sync_retry" formatted="false">"Последняя передача не удалась — повторить попытку автоматически"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Активно и подключен</string>
     <string name="addon_active_connected_info">Активно и подключен • %1$s</string>
     <string name="lyrics_contribute">Внести вклад в тексты песен</string>
-    <string name="lyrics_contribute_on">Поделиться синхронизированными текстами песен и кодами песен приложение находит вместе с AELOKIA</string>
+    <string name="lyrics_contribute_on">Поделиться синхронизированными текстами песен и кодами песен приложение находит вместе с Aelokia</string>
     <string name="lyrics_contribute_off">Нет ничего общего</string>
     <string name="jiosaavn_enabled_sub">Включено • родной резерв JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Отключено • JioSaavn не будет использоваться</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Локальные данные</string>
     <string name="stats_import_hint">Импорт ListenBrainz напрямую прослушивает локальную статистику.</string>
     <string name="stats_empty">Ваш следующий прослушивание начинает историю</string>
-    <string name="stats_empty_local">Воспроизведение музыки в AELOKIA, или сохранение истории ListenBrainz в настройках -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Воспроизведение музыки в Aelokia, или сохранение истории ListenBrainz в настройках -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">В этом диапазоне нет дат прослушивания. Попробуйте все время или выберите другой источник.</string>
     <string name="stats_timeline">График прослушивания</string>
     <string name="stats_bar_hint">Нажмите на панель, чтобы увидеть его значение</string>

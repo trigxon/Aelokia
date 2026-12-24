@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Ondersteun AELOKIA</string>
-    <string name="support_eyebrow">Geniet jy AELOKIA?</string>
-    <string name="support_headline">Ondersteun AELOKIA se ontwikkeling!</string>
-    <string name="support_body">AELOKIA bly vir ewig gratis. ’n Ster of enige skenking help om die musiek aan die gang te hou. Dankie dat jy hier is.</string>
+    <string name="support_title">Ondersteun Aelokia</string>
+    <string name="support_eyebrow">Geniet jy Aelokia?</string>
+    <string name="support_headline">Ondersteun Aelokia se ontwikkeling!</string>
+    <string name="support_body">Aelokia bly vir ewig gratis. ’n Ster of enige skenking help om die musiek aan die gang te hou. Dankie dat jy hier is.</string>
     <string name="support_donate">Skenk</string>
     <string name="support_star">Ster die repo</string>
     <string name="support_opt_out">Moenie weer wys nie</string>
@@ -13,7 +13,7 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Kyk gerus</string>
-    <string name="support_donate_body">Kies \'n manier om AELOKIA te ondersteun. Elke bietjie beteken baie.</string>
+    <string name="support_donate_body">Kies \'n manier om Aelokia te ondersteun. Elke bietjie beteken baie.</string>
     <string name="support_back">Terug na ondersteuningsopsies</string>
     <string name="support_coffee">Koop vir my \'n koffie</string>
     <string name="support_crypto">Kripto</string>

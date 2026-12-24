@@ -104,7 +104,7 @@ class YouLyPlusLyricsApi @Inject constructor(private val okHttpClient: OkHttpCli
         videoId?.takeIf { it.isNotBlank() }?.let { url.addQueryParameter("id", it) }
         isrc?.takeIf { it.isNotBlank() }?.let { url.addQueryParameter("isrc", it) }
         val request = Request.Builder().url(url.build())
-            .header("User-Agent", "AELOKIA-Android/1.0")
+            .header("User-Agent", "Aelokia-Android/1.0")
             .header("Accept", "application/json")
             .get()
             .build()

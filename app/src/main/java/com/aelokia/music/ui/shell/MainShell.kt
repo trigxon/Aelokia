@@ -2,6 +2,7 @@ package com.aelokia.music.ui.shell
 
 import androidx.compose.ui.res.stringResource
 import android.os.Build
+import android.os.SystemClock
 import android.content.Intent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -38,6 +39,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
@@ -58,6 +60,8 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowForwardIos
 import androidx.compose.material.icons.automirrored.rounded.QueueMusic
 import androidx.compose.material.icons.automirrored.rounded.Send
 import com.aelokia.music.R
+import com.aelokia.music.data.support.SupportPromptLimits
+import com.aelokia.music.ui.support.SupportCard
 import androidx.compose.material.icons.rounded.Cast
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -68,6 +72,7 @@ import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.Group
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Leaderboard
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -260,6 +265,7 @@ fun MainShell(
     val musicPlayer = com.aelokia.music.ui.player.LocalMusicPlayer.current
     var showAccountMenu by remember { mutableStateOf(false) }
     var showJamSheet by remember { mutableStateOf(false) }
+    var showSupportSheet by remember { mutableStateOf(false) }
     val ytConnection by mainShellViewModel.ytConnection.collectAsStateWithLifecycle()
     val settings by mainShellViewModel.settings.collectAsStateWithLifecycle(initialValue = null)
     var promptDismissedThisSession by rememberSaveable { mutableStateOf(false) }
@@ -840,7 +846,43 @@ fun MainShell(
                     }
                 }
 
-                // 4. Cast
+                // 4. Support us
+                Surface(
+                    onClick = {
+                        showAccountMenu = false
+                        showSupportSheet = true
+                    },
+                    shape = com.aelokia.music.ui.common.groupShape(com.aelokia.music.ui.common.GroupPosition.MIDDLE),
+                    color = MaterialTheme.colorScheme.surfaceContainerHighest,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(40.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.primaryContainer),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Icon(
+                                Icons.Rounded.Favorite,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                                modifier = Modifier.size(20.dp),
+                            )
+                        }
+                        Spacer(Modifier.width(14.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(textContext.getString(R.string.support_menu_title), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+                            Text(textContext.getString(R.string.support_menu_sub), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                }
+
+                // 5. Cast
                 var castAvailable by remember(musicPlayer) { mutableStateOf(musicPlayer.isCastInitialized) }
                 LaunchedEffect(musicPlayer) {
                     if (!castAvailable) castAvailable = musicPlayer.initializeCastAsync()
@@ -903,5 +945,29 @@ fun MainShell(
         com.aelokia.music.ui.jam.AelokiaJamSheet(
             onDismiss = { showJamSheet = false },
         )
+    }
+
+    if (showSupportSheet) {
+        ModalBottomSheet(
+            onDismissRequest = { showSupportSheet = false },
+            containerColor = Color.Transparent,
+            dragHandle = null,
+        ) {
+            // Backdate the timestamp so the card's close affordance is
+            // immediately available — the countdown only gates the
+            // automatic playback prompt, not a user-opened sheet.
+            SupportCard(
+                shownAtElapsedMs = SystemClock.elapsedRealtime() - SupportPromptLimits.CLOSE_DELAY_MS,
+                onDismiss = { showSupportSheet = false },
+                onOptOut = {},
+                onAction = {},
+                showOptOut = false,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp)
+                    .padding(bottom = 24.dp)
+                    .heightIn(min = 440.dp, max = 560.dp),
+            )
+        }
     }
 }

@@ -79,7 +79,7 @@ class DiscordPresenceTest {
         assertEquals(2, activity["type"]?.jsonPrimitive?.int) // 2 = Listening
         // The compact member-list line renders "Listening to " + name, so the
         // name carries the track to read "Listening to Aelokia · <song>".
-        assertEquals("AELOKIA \u00B7 Sunglasses at Night", str(activity, "name"))
+        assertEquals("Aelokia \u00B7 Sunglasses at Night", str(activity, "name"))
         assertEquals("Sunglasses at Night", str(activity, "details"))
         assertEquals("Moondrop \u00B7 Hi-Res Lossless \u00B7 24-bit \u00B7 96 kHz", str(activity, "state"))
         // No status_display_type: the compact member-list line falls back to
@@ -155,7 +155,7 @@ class DiscordPresenceTest {
         // tooltip carries the measured audio-format line.
         assertEquals(DiscordPresence.DISCORD_LOGO_URL, playing["small_image"]?.jsonPrimitive?.content)
         assertEquals(
-            "AELOKIA \u00B7 Hi-Res Lossless \u00B7 24-bit \u00B7 96 kHz",
+            "Aelokia \u00B7 Hi-Res Lossless \u00B7 24-bit \u00B7 96 kHz",
             playing["small_text"]?.jsonPrimitive?.content,
         )
 
@@ -164,7 +164,7 @@ class DiscordPresenceTest {
             state(isLossless = false, bitDepth = null, samplingRateKHz = null, audioCodec = null, bitrateKbps = 128),
             NOW_MS,
         )["assets"]!!.jsonObject
-        assertEquals("AELOKIA", lossy["small_text"]?.jsonPrimitive?.content)
+        assertEquals("Aelokia", lossy["small_text"]?.jsonPrimitive?.content)
 
         // No album: the title stands in, exactly as on desktop.
         val noAlbum = DiscordPresence.buildActivity(state(track = track(album = null)), NOW_MS)["assets"]!!.jsonObject
@@ -323,7 +323,7 @@ class DiscordPresenceTest {
                 NOW_MS,
             )["state"]?.jsonPrimitive?.content,
         )
-        assertEquals("AELOKIA", DiscordPresence.stateLine("", null, ""))
+        assertEquals("Aelokia", DiscordPresence.stateLine("", null, ""))
     }
 
     // ---- A buffer stall is not a pause ------------------------------------
@@ -369,7 +369,7 @@ class DiscordPresenceTest {
             str(activity, "state"),
         )
         assertEquals(
-            "AELOKIA \u00B7 Paused \u00B7 Hi-Res Lossless \u00B7 24-bit \u00B7 96 kHz",
+            "Aelokia \u00B7 Paused \u00B7 Hi-Res Lossless \u00B7 24-bit \u00B7 96 kHz",
             str(activity["assets"], "small_text"),
         )
         assertFalse(

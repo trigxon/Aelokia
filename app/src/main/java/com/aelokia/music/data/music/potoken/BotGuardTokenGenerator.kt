@@ -503,7 +503,7 @@ object BotGuardTokenGenerator {
                 val appCtx = context.applicationContext
                 if (!webViewProviderPreloaded) {
                     // Load WebView APK/classes/native library on IO before entering Main
-                    // so first-time WebView construction does not stall the UI thread (AELOKIA-ANDROID-D).
+                    // so first-time WebView construction does not stall the UI thread (Aelokia-ANDROID-D).
                     withContext(Dispatchers.IO) {
                         runCatching { WebSettings.getDefaultUserAgent(appCtx) }
                     }

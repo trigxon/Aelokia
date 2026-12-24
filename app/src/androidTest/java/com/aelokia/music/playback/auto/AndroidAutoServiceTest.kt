@@ -205,7 +205,7 @@ class AndroidAutoServiceTest {
                 fixtureIds += db.downloadedTrackDao().insert(DownloadedTrackEntity(
                     trackKey = "auto-ci-${file.name}",
                     title = "Auto offline fixture $index",
-                    artist = "AELOKIA emulator test",
+                    artist = "Aelokia emulator test",
                     album = "Android Auto checks",
                     filePath = file.absolutePath,
                     durationMs = 120_000,

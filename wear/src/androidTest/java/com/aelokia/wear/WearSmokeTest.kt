@@ -134,7 +134,7 @@ class WearSmokeTest {
         compose.runOnUiThread {
             val phone = FakePhoneSender(app)
             phone.send(WearableProtocol.PATH_PLAYBACK_STATE, Json.encodeToString(WearPlaybackState(
-                songId = "smoke-song", title = "Smoke song", artist = "AELOKIA test",
+                songId = "smoke-song", title = "Smoke song", artist = "Aelokia test",
                 positionMs = 1000, durationMs = 30000, updatedAtEpochMs = timestamp)))
             phone.send(WearableProtocol.PATH_SYNCED_PLAYLISTS, Json.encodeToString(WearPlaylistsPayload(
                 playlists = listOf(WearPlaylistItem("smoke-list", "Smoke playlist", trackCount = 1)))))

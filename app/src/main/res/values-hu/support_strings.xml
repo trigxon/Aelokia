@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Az AELOKIA támogatása</string>
-    <string name="support_eyebrow">Tetszik az AELOKIA?</string>
-    <string name="support_headline">Támogassa az AELOKIA fejlesztését!</string>
-    <string name="support_body">Az AELOKIA örökre ingyenes marad. Egy csillag vagy bármilyen adomány segít fenntartani a zene áramlását. Köszönöm, hogy itt vagy.</string>
+    <string name="support_title">Az Aelokia támogatása</string>
+    <string name="support_eyebrow">Tetszik az Aelokia?</string>
+    <string name="support_headline">Támogassa az Aelokia fejlesztését!</string>
+    <string name="support_body">Az Aelokia örökre ingyenes marad. Egy csillag vagy bármilyen adomány segít fenntartani a zene áramlását. Köszönöm, hogy itt vagy.</string>
     <string name="support_donate">Adományozni</string>
     <string name="support_star">Csillagozza meg a repót</string>
     <string name="support_opt_out">Ne mutasd újra</string>
@@ -13,7 +13,7 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Vessen egy pillantást</string>
-    <string name="support_donate_body">Válassza ki az AELOKIA támogatásának módját. Minden apróság sokat jelent.</string>
+    <string name="support_donate_body">Válassza ki az Aelokia támogatásának módját. Minden apróság sokat jelent.</string>
     <string name="support_back">Vissza a támogatási lehetőségekhez</string>
     <string name="support_coffee">Vegyél nekem egy kávét</string>
     <string name="support_crypto">Crypto</string>

@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"인도"</string>
     <string name="player_intensity" formatted="false">"강도"</string>
     <string name="profile_join_support" formatted="false">"지원에 참여하세요"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music 라이브러리를 AELOKIA와 동기화 상태로 유지하세요"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music 라이브러리를 Aelokia와 동기화 상태로 유지하세요"</string>
     <string name="player_kick_cue_value_ms">"킥 큐 +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm는 서명된 세션을 통한 스크롤만 허용하며, 브라우저 없이 이를 얻을 수 있는 유일한 방법은 비밀번호를 사용하는 것입니다. HTTPS를 통해 Last.fm로 직접 한 번 전송되며 저장되지 않습니다."</string>
     <string name="set_sync_retry" formatted="false">"마지막 패스 실패 — 자동으로 다시 시도합니다."</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">활성 및 연결됨</string>
     <string name="addon_active_connected_info">활성 및 연결됨 • %1$s</string>
     <string name="lyrics_contribute">가사 제공</string>
-    <string name="lyrics_contribute_on">앱이 찾은 동기화된 가사와 노래 코드를 AELOKIA 가사와 공유하세요</string>
+    <string name="lyrics_contribute_on">앱이 찾은 동기화된 가사와 노래 코드를 Aelokia 가사와 공유하세요</string>
     <string name="lyrics_contribute_off">공유된 내용이 없습니다.</string>
     <string name="jiosaavn_enabled_sub">사용 설정됨 • 기본 JioSaavn 대체</string>
     <string name="jiosaavn_disabled_sub">비활성화됨 • JioSaavn이 사용되지 않습니다.</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; 로컬 데이터</string>
     <string name="stats_import_hint">ListenBrainz 청취를 로컬 통계로 직접 가져오세요.</string>
     <string name="stats_empty">다음번에 들으면 이야기가 시작됩니다</string>
-    <string name="stats_empty_local">AELOKIA에서 음악을 재생하거나 설정 -&gt; Scrobblers -&gt; ListenBrainz에서 ListenBrainz 기록을 저장하세요.</string>
+    <string name="stats_empty_local">Aelokia에서 음악을 재생하거나 설정 -&gt; Scrobblers -&gt; ListenBrainz에서 ListenBrainz 기록을 저장하세요.</string>
     <string name="stats_empty_remote">이 범위에는 날짜가 지정된 청취가 없습니다. All Time을 시도하거나 다른 소스를 선택하세요.</string>
     <string name="stats_timeline">청취 타임라인</string>
     <string name="stats_bar_hint">막대를 탭하여 값을 확인하세요.</string>

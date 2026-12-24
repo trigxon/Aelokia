@@ -617,7 +617,7 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "appearance.aelokia_theme",
-                    title = "AELOKIA Signature Theme",
+                    title = "Aelokia Signature Theme",
                     subtitle = "Bespoke logo palette with Electric Lime and Obsidian Teal",
                     keywords = listOf(
                         "aelokia theme", "brand theme", "special theme", "logo theme", "lime",

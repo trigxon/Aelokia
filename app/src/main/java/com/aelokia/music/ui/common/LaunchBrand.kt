@@ -5,6 +5,7 @@ import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -14,6 +15,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -117,8 +119,12 @@ internal fun AelokiaBrand() {
     }
 }
 
-// Launch tagline shown under the AELOKIA wordmark (brand copy, not user-facing translatable text).
-private const val LAUNCH_TAGLINE = "Your music, elevated."
+// Engineering credit shown under the launch emblem (brand copy, not user-facing
+// translatable text). Wording and the gold alias follow the owner's reference.
+private const val LAUNCH_CREDIT_EYEBROW = "ENGINEERED BY"
+private const val LAUNCH_CREDIT_NAME = "ARK DURRANI"
+private const val LAUNCH_CREDIT_ROLE = "DEVELOPER PATHAN"
+private val LaunchCreditGold = Color(0xFFD9A441)
 
 private const val MorphDuration = 300
 private const val FlightDuration = 650
@@ -291,41 +297,63 @@ internal fun LaunchBrandHost(
                         )
                     }
 
-                    // Premium wordmark + tagline below the launch emblem. Static
+                    // Premium engineering credit below the launch emblem. Static
                     // (the emblem is what flies to the header) and it fades out
                     // with the morph so it never lingers into the app UI.
                     Column(
                         modifier = Modifier
                             .align(Alignment.Center)
-                            .offset(y = 96.dp)
+                            .offset(y = 92.dp)
                             .graphicsLayer { alpha = 1f - morphFraction(progress.value) },
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
                         Text(
-                            text = stringResource(R.string.app_name),
-                            style = MaterialTheme.typography.titleLarge.copy(
-                                fontSize = 22.sp,
-                                lineHeight = 28.sp,
-                                letterSpacing = 4.sp,
+                            text = LAUNCH_CREDIT_EYEBROW,
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontSize = 10.sp,
+                                lineHeight = 14.sp,
+                                letterSpacing = 3.5.sp,
                             ),
-                            fontWeight = FontWeight.SemiBold,
-                            // Matches the emblem tint so the wordmark follows the
+                            fontWeight = FontWeight.Medium,
+                            color = Color.White.copy(alpha = 0.55f),
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Spacer(Modifier.height(5.dp))
+                        Text(
+                            text = LAUNCH_CREDIT_NAME,
+                            style = MaterialTheme.typography.titleLarge.copy(
+                                fontSize = 21.sp,
+                                lineHeight = 26.sp,
+                                letterSpacing = 2.5.sp,
+                            ),
+                            fontWeight = FontWeight.Bold,
+                            // Matches the emblem tint so the name follows the
                             // chosen app-icon variant (default/white/black/desktop).
                             color = iconForeground,
                             maxLines = 1,
                             softWrap = false,
                             overflow = TextOverflow.Ellipsis,
                         )
-                        Spacer(Modifier.height(6.dp))
+                        Spacer(Modifier.height(9.dp))
+                        // Hairline gold accent separating the name from the role.
+                        Box(
+                            Modifier
+                                .width(26.dp)
+                                .height(1.dp)
+                                .background(LaunchCreditGold.copy(alpha = 0.55f)),
+                        )
+                        Spacer(Modifier.height(9.dp))
                         Text(
-                            text = LAUNCH_TAGLINE,
+                            text = LAUNCH_CREDIT_ROLE,
                             style = MaterialTheme.typography.labelMedium.copy(
-                                fontSize = 13.sp,
-                                lineHeight = 18.sp,
-                                letterSpacing = 1.2.sp,
+                                fontSize = 11.sp,
+                                lineHeight = 15.sp,
+                                letterSpacing = 3.sp,
                             ),
-                            fontWeight = FontWeight.Medium,
-                            color = Color.White.copy(alpha = 0.62f),
+                            fontWeight = FontWeight.SemiBold,
+                            color = LaunchCreditGold,
                             maxLines = 1,
                             softWrap = false,
                             overflow = TextOverflow.Ellipsis,

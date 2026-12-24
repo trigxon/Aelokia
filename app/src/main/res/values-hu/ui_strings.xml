@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intenzitás"</string>
     <string name="profile_join_support" formatted="false">"Csatlakozzon a támogatáshoz"</string>
-    <string name="set_sync_library_sub" formatted="false">"Tartsa szinkronban YT Music könyvtárát az AELOKIA-szel"</string>
+    <string name="set_sync_library_sub" formatted="false">"Tartsa szinkronban YT Music könyvtárát az Aelokia-szel"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Az Last.fm csak aláírt munkameneten való scrollozást tesz lehetővé, és az egyetlen módja annak, hogy böngésző nélkül szerezzen be egyet, a jelszó megadása. Egyszer küldi el, közvetlenül az Last.fm címre HTTPS-en keresztül, és soha nem tárolja."</string>
     <string name="set_sync_retry" formatted="false">"Az utolsó továbbítás sikertelen – automatikusan újra próbálkozik"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Aktív és csatlakoztatott</string>
     <string name="addon_active_connected_info">Aktív és csatlakoztatva • %1$s</string>
     <string name="lyrics_contribute">Közreműködj szöveggel</string>
-    <string name="lyrics_contribute_on">Ossza meg szinkronizált dalszövegeket és dalkódokat, amelyeket az alkalmazás megtalál az AELOKIA Lyrics segítségével</string>
+    <string name="lyrics_contribute_on">Ossza meg szinkronizált dalszövegeket és dalkódokat, amelyeket az alkalmazás megtalál az Aelokia Lyrics segítségével</string>
     <string name="lyrics_contribute_off">Semmi sincs megosztva</string>
     <string name="jiosaavn_enabled_sub">Engedélyezve • natív JioSaavn tartalék</string>
     <string name="jiosaavn_disabled_sub">Letiltva • A JioSaavn nem használható</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Helyi adatok</string>
     <string name="stats_import_hint">Importálja ListenBrainz hallgatásait közvetlenül a Helyi statisztikákba.</string>
     <string name="stats_empty">Your next listen starts the story</string>
-    <string name="stats_empty_local">Játsszon zenét az AELOKIA alkalmazásban, vagy mentse el ListenBrainz előzményeit a Beállítások -&gt; Scrobblers -&gt; ListenBrainz menüpontban.</string>
+    <string name="stats_empty_local">Játsszon zenét az Aelokia alkalmazásban, vagy mentse el ListenBrainz előzményeit a Beállítások -&gt; Scrobblers -&gt; ListenBrainz menüpontban.</string>
     <string name="stats_empty_remote">There are no dated listens in this range. Try All Time or choose another source.</string>
     <string name="stats_timeline">Hallgatás idővonala</string>
     <string name="stats_bar_hint">Tap a bar to see its value</string>

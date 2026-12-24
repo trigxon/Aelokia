@@ -57,7 +57,7 @@ data class CacheClearHistory(
  *  proper nouns — no localization needed. */
 enum class LyricsProvider(val id: String, val title: String, val subtitle: String) {
     AUTO("auto", "Auto", "Fastest word-sync wins, LRCLIB fallback"),
-    AELOKIA("aelokia", "AELOKIA Originals", "Word & line-synced lyrics from the official Aelokia API"),
+    Aelokia("aelokia", "Aelokia Originals", "Word & line-synced lyrics from the official Aelokia API"),
     LRC_RED("lrc_red", "lrc.red", "ISRC-indexed syllable TTML & LRC first"),
     APPLE_MUSIC("apple_music", "Apple Music", "Syllable-synced Apple Music lyrics first"),
     BETTER_LYRICS("better_lyrics", "BetterLyrics", "Word-synced lyrics first"),
@@ -76,7 +76,7 @@ enum class LyricsProvider(val id: String, val title: String, val subtitle: Strin
     NETEASE("netease", "NetEase", "Word-synced lyrics with line-synced fallback");
 
     val isWordProvider: Boolean get() =
-        this == AELOKIA || this == LRC_RED || this == APPLE_MUSIC || this == BETTER_LYRICS || this == KUGOU ||
+        this == Aelokia || this == LRC_RED || this == APPLE_MUSIC || this == BETTER_LYRICS || this == KUGOU ||
             this == BINI_LYRICS || this == SPOTIFY ||
             this == BETTER_LYRICS_PORTATO || this == LYRICS_PLUS || this == UNISON ||
             this == YOUTUBE_CAPTIONS || this == YOUTUBE_MUSIC || this == MEGALOBIZ || this == GENIUS ||
@@ -334,7 +334,7 @@ data class MiscSettings(
     /** In-app language override tag: "system" (default), "en", "tr", "zh-Hans". */
     val appLanguageTag: String = AppLanguage.SYSTEM.tag,
     /** Subfolder name under public Music/ where downloads are saved.
-     *  Default "AELOKIA" -> Music/Aelokia. Scoped storage (API 29+)
+     *  Default "Aelokia" -> Music/Aelokia. Scoped storage (API 29+)
      *  forbids arbitrary paths, so only the leaf folder name is configurable. */
     val downloadFolder: String = DEFAULT_DOWNLOAD_FOLDER,
     /** User-chosen SAF tree Uri (ACTION_OPEN_DOCUMENT_TREE) for downloads,
@@ -388,7 +388,7 @@ data class MiscSettings(
     val pauseOnZeroVolume: Boolean = true,
     val persistentShuffle: Boolean = false,
     val suppressYouTubeLoginPrompt: Boolean = false,
-    /** Display name used in AELOKIA Jam sessions. */
+    /** Display name used in Aelokia Jam sessions. */
     val jamDisplayName: String = "",
     /** Custom Jam WebSocket server URL. */
     val jamServerUrl: String = "wss://jam.clashgram.org/ws",

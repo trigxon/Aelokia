@@ -234,7 +234,7 @@ class ITunesSearchClient @Inject constructor(
     }
 
     companion object {
-        private const val USER_AGENT = "AELOKIA"
+        private const val USER_AGENT = "Aelokia"
         private const val MAX_DURATION_DIFF_MS = 12_000L
     }
 }

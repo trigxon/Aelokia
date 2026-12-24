@@ -60,7 +60,7 @@ fun HomeScreen(
     sentryEnabled: Boolean = com.aelokia.wear.WearApp.instance.isSentryEnabled,
     onToggleSentry: (Boolean) -> Unit = { com.aelokia.wear.WearApp.instance.setSentryEnabled(it) },
 ) {
-    WatchList("AELOKIA") { spec ->
+    WatchList("Aelokia") { spec ->
         if (!connected && !outputOnWatch) {
             item { WatchAction("Phone not connected", "Retry connection", spec, onRetry) }
         }

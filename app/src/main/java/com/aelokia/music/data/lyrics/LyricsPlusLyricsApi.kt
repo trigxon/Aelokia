@@ -18,7 +18,7 @@ import java.util.concurrent.atomic.AtomicReference
 import javax.inject.Inject
 import javax.inject.Singleton
 
-private const val LYRICS_PLUS_UA = "AELOKIA-Android/1.0 (https://github.com/trigxon/Aelokia)"
+private const val LYRICS_PLUS_UA = "Aelokia-Android/1.0 (https://github.com/trigxon/Aelokia)"
 
 private val BACKEND_HOSTS = listOf(
     "https://lyricsplus.prjktla.my.id",

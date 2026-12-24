@@ -130,6 +130,9 @@ internal fun SupportCard(
     onAction: (SupportPromptAction) -> Unit,
     modifier: Modifier = Modifier,
     accent: Color = MaterialTheme.colorScheme.primary,
+    // User-initiated hosts (e.g. the quick actions entry) have no automatic
+    // prompt to opt out of, so they hide the "Don't show again" affordance.
+    showOptOut: Boolean = true,
 ) {
     val context = LocalContext.current
     val motion = rememberSupportMotionEnabled()
@@ -211,7 +214,7 @@ internal fun SupportCard(
                         }
                     }
                 }
-                TextButton(onClick = onOptOut, modifier = Modifier.align(Alignment.End).padding(end = 8.dp), contentPadding = PaddingValues(horizontal = 12.dp)) {
+                if (showOptOut) TextButton(onClick = onOptOut, modifier = Modifier.align(Alignment.End).padding(end = 8.dp), contentPadding = PaddingValues(horizontal = 12.dp)) {
                     Text(stringResource(R.string.support_opt_out), style = MaterialTheme.typography.labelSmall, color = scheme.onSurfaceVariant.copy(alpha = 0.7f))
                 }
             }

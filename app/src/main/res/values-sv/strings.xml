@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">AELOKIA spelare</string>
+    <string name="widget_name">Aelokia spelare</string>
     <string name="widget_description">Konst, spårdetaljer och uppspelningskontroller för varje mediaapp</string>
-    <string name="widget_obsidian_name">AELOKIA Obsidian glas</string>
+    <string name="widget_obsidian_name">Aelokia Obsidian glas</string>
     <string name="widget_obsidian_description">Frostad obsidian glasspelare med genomskinligt djup och kristall kant</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">AELOKIA Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">Aelokia Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Fulltäckande spelare med lik, föregående, spela, nästa och blandning; ändra storlek mellan 3×1 och 4×1</string>
-    <string name="wave_widget_glass_name">AELOKIA glas · 2×2</string>
+    <string name="wave_widget_glass_name">Aelokia glas · 2×2</string>
     <string name="wave_widget_glass_description">En fast fyrkantig glasspelare med täckfärger, förlopps- och uppspelningskontroller</string>
-    <string name="wave_widget_circular_name">AELOKIA Wave cirkulär · 2×2</string>
+    <string name="wave_widget_circular_name">Aelokia Wave cirkulär · 2×2</string>
     <string name="wave_widget_circular_description">Ett fast cirkelomslag med vågring och föregående, lek och nästa kontroll</string>
-    <string name="wave_widget_library_name">AELOKIA bibliotek rutnät</string>
+    <string name="wave_widget_library_name">Aelokia bibliotek rutnät</string>
     <string name="wave_widget_library_description">Nu spelar, fyra senaste spår och snabb åtkomst; ändra storlek mellan 3×2 och 4×2</string>
     <string name="wave_widget_recently_played">Nyligen spelade</string>
     <string name="wave_widget_coming_next">Kommande nästa</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Senaste</string>
     <string name="wave_widget_playlist_most_played">Mest spelade</string>
     <string name="wave_widget_preview_title">Midnatt ström</string>
-    <string name="wave_widget_preview_artist">AELOKIA Radio</string>
+    <string name="wave_widget_preview_artist">Aelokia Radio</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Lågvatten &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signalblomning &#183; Båge</string>
@@ -49,7 +49,7 @@
     <string name="update_available">Uppdatering tillgänglig</string>
     <string name="update">Uppdatera</string>
     <string name="dismiss_update">Avfärda uppdatering</string>
-    <string name="update_ready_to_install">AELOKIA v%1$s är redo att installera</string>
+    <string name="update_ready_to_install">Aelokia v%1$s är redo att installera</string>
     <!-- Settings -->
     <string name="settings">Inställningar</string>
     <string name="settings_section_language">Språk</string>
@@ -102,12 +102,12 @@
     <string name="app_icon_default">Standard</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Kricka</string>
     <string name="app_icon_desktop">Skrivbord</string>
-    <string name="app_icon_desktop_sub">AELOKIA Desktop Player edition</string>
+    <string name="app_icon_desktop_sub">Aelokia Desktop Player edition</string>
     <string name="app_icon_white">Ren vit</string>
     <string name="app_icon_white_sub">Vit logotyp med svarta strecklinjer</string>
     <string name="app_icon_black">Obsidian svart</string>
     <string name="app_icon_black_sub">Svart logotyp med vita remsrader</string>
-    <string name="settings_aelokia_theme">Tema AELOKIA Signatur</string>
+    <string name="settings_aelokia_theme">Tema Aelokia Signatur</string>
     <string name="settings_aelokia_theme_sub">Anpassad logotyppalett • Elektrisk Lime &amp; Obsidian Kricka</string>
     <string name="settings_amoled">AMOLED-läge</string>
     <string name="settings_amoled_sub">Ren svart bakgrund (endast mörkt läge)</string>
@@ -219,7 +219,7 @@
     <string name="settings_keep_lyrics_screen_awake">Håll skärmen vaken på låttexter</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Förhindra skärmen från att stänga av medan du tittar på låttexter</string>
     <string name="settings_stop_on_recents">Stoppa uppspelning när du sveper bort</string>
-    <string name="settings_stop_on_recents_on">Ta bort AELOKIA från senaste appar stoppar uppspelning</string>
+    <string name="settings_stop_on_recents_on">Ta bort Aelokia från senaste appar stoppar uppspelning</string>
     <string name="settings_stop_on_recents_off">Uppspelning fortsätter i bakgrunden efter att ha lämnat Senaste</string>
     <string name="settings_pause_on_zero_volume">Pausa uppspelning vid volym 0</string>
     <string name="settings_pause_on_zero_volume_desc">Pausa uppspelning automatiskt när mediavolymen når 0</string>
@@ -254,7 +254,7 @@
     <string name="storage_cache_last_cleared">Senast rensad %1$s • %2$s frigjord</string>
     <string name="storage_cache_limit">Gräns för cachens storlek</string>
     <string name="storage_cache_limit_summary">Vald cachegräns: %1$s • Maximalt tillgänglig: %2$s. Äldsta cachade objekt tas bort efter behov; nedladdningar är uteslutna.</string>
-    <string name="storage_quality_note">Artwork använder mindre miniatyrbilder på mobildata. Om ett högupplöst omslag redan är cachat, återanvänder AELOKIA det utan att ladda ner det igen.</string>
+    <string name="storage_quality_note">Artwork använder mindre miniatyrbilder på mobildata. Om ett högupplöst omslag redan är cachat, återanvänder Aelokia det utan att ladda ner det igen.</string>
     <string name="storage_clear_cache">Rensa cache</string>
     <string name="storage_clear_cache_title">Rensa cachad tryckfil och ljud?</string>
     <string name="storage_clear_cache_message">Detta tar bort cachad grafik och strömmat ljud. Nedladdad musik kommer att stanna på din enhet.</string>
@@ -481,7 +481,7 @@
     <string name="dialog_clear_all_text">Detta tar bort dina användaruppgifter, spellistor, hämtade låtar och cachade data. Detta kan inte ångras.</string>
     <string name="dialog_clear_all_confirm">Rensa allt</string>
     <string name="dialog_disconnect_yt_title">Koppla från YouTube-musik?</string>
-    <string name="dialog_disconnect_yt_text">Spellistor som redan speglas till ditt konto stannar där, men AELOKIA slutar synkronisera och glömmer anslutningen.</string>
+    <string name="dialog_disconnect_yt_text">Spellistor som redan speglas till ditt konto stannar där, men Aelokia slutar synkronisera och glömmer anslutningen.</string>
     <string name="dialog_logout_title">Logga ut från Last.fm?</string>
     <string name="dialog_logout_text">Dina spellistor och cachade data kommer att behållas.</string>
     <!-- Settings Search -->
@@ -717,7 +717,7 @@
     <string name="menu_start_mix_short">Starta en mix</string>
     <string name="menu_audio_details">Ljud detaljer</string>
     <string name="menu_cast_short">Casta</string>
-    <string name="settings_jam_title">AELOKIA sylt</string>
+    <string name="settings_jam_title">Aelokia sylt</string>
     <string name="settings_jam_sub">Lyssna tillsammans i realtid \u2022 Värd eller gå med kod</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Nyaste först</string>
@@ -988,7 +988,7 @@
     <string name="set_lfm_disc_title">Koppla från Last.fm?</string>
     <string name="set_lfm_disc_text">Global scrobbles pausar. Din statistik växlar till lokal lyssningshistorik — ingenting tas bort.</string>
     <string name="set_lfm_disc_btn">Koppla från</string>
-    <string name="set_about_title">AELOKIA</string>
+    <string name="set_about_title">Aelokia</string>
     <string name="set_color_title">Anpassad färg</string>
     <string name="set_hue">Nyans</string>
     <string name="set_sat">Mättnad</string>
@@ -997,7 +997,7 @@
     <string name="set_eq_enable">Aktivera Equalizer</string>
     <string name="set_eq_custom">Anpassad</string>
     <string name="set_yt_channel">YouTube kanal</string>
-    <string name="set_yt_channel_sub">Välj vilken kanal bibliotek, gillar &amp; historia AELOKIA använder</string>
+    <string name="set_yt_channel_sub">Välj vilken kanal bibliotek, gillar &amp; historia Aelokia använder</string>
     <string name="set_yt_loading">Laddar kanaler…</string>
     <string name="set_yt_empty_title">Inga kanaler hittades</string>
     <string name="set_yt_empty_sub">Kontrollera din anslutning och försök igen.</string>
@@ -1035,11 +1035,11 @@
     <string name="set_usb_old">Kräver Android 10 eller nyare</string>
     <string name="set_usb_on">Direkt usbdevfs till DAC • Bit-Perfect aktiverar detta automatiskt</string>
     <string name="set_usb_off">Av • Behöver en USB DAC och Bit-Perfect (eller denna växla)</string>
-    <string name="set_yt_hist_on">På • låtar du lyssnar på i AELOKIA, inklusive förlustfri &amp; nedladdningar, visas i din YouTube Musikhistorik</string>
-    <string name="set_yt_hist_off">• lyssna i AELOKIA stannar utanför din YouTube Musikhistorik</string>
+    <string name="set_yt_hist_on">På • låtar du lyssnar på i Aelokia, inklusive förlustfri &amp; nedladdningar, visas i din YouTube Musikhistorik</string>
+    <string name="set_yt_hist_off">• lyssna i Aelokia stannar utanför din YouTube Musikhistorik</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">På din bana, kvalitet och omslagsbild på din Discord-profil</string>
-    <string name="set_discord_off">Av • AELOKIA stannar av din Discord-profil</string>
+    <string name="set_discord_off">Av • Aelokia stannar av din Discord-profil</string>
     <string name="set_discord_paused_title">Visa när pausad</string>
     <string name="set_discord_paused_on">På • ett Pausat kort stannar upp till 10 minuter</string>
     <string name="set_discord_paused_off">Av • kortet rensas så fort du pausar</string>
@@ -1063,9 +1063,9 @@
     <string name="toast_sync_fail">Synkronisering av spellista misslyckades: %1$s</string>
     <string name="toast_synced">Synkroniserad %1$d spellistor från lokal JSON</string>
     <string name="toast_restored">Återställde %1$d spellistor%2$s</string>
-    <string name="toast_newer_backup">Denna säkerhetskopia gjordes med en nyare version av AELOKIA</string>
-    <string name="toast_not_backup">Den filen ser inte ut som en säkerhetskopia av AELOKIA</string>
-    <string name="toast_not_json">Det är inte en AELOKIA-säkerhetskopiering eller spellista JSON</string>
+    <string name="toast_newer_backup">Denna säkerhetskopia gjordes med en nyare version av Aelokia</string>
+    <string name="toast_not_backup">Den filen ser inte ut som en säkerhetskopia av Aelokia</string>
+    <string name="toast_not_json">Det är inte en Aelokia-säkerhetskopiering eller spellista JSON</string>
     <string name="toast_empty_file">Vald fil är tom eller oläsbar</string>
     <string name="toast_restore_fail">Återställning misslyckades: %1$s</string>
     <string name="toast_restore_read">Återställ lästfel: %1$s</string>
@@ -1294,7 +1294,7 @@
     <string name="lyshare_mode_lyrics">Låttext</string>
     <string name="lyshare_action_share">Dela</string>
     <string name="lyshare_action_save">Spara</string>
-    <string name="lyshare_saved_to_gallery">Sparad på bilder/AELOKIA</string>
+    <string name="lyshare_saved_to_gallery">Sparad på bilder/Aelokia</string>
     <string name="lyshare_save_failed">Kunde inte spara bild</string>
     <string name="lyshare_share_failed">Kunde inte dela bild</string>
     <string name="lyshare_button_cd">Dela låttext</string>
@@ -1309,7 +1309,7 @@
     <string name="lyshare_color_white">Vit</string>
     <string name="lyshare_color_black">Svart</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">AELOKIA Lime</string>
+    <string name="lyshare_color_brand">Aelokia Lime</string>
     <string name="lyshare_accessibility_line_selected">Vald, rad %1$d %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Rad %1$d av %2$d</string>
     <!-- Remaining screen strings -->
@@ -1430,8 +1430,8 @@
     <string name="autoeq_gain_label">Förstärkning (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Korrigering tillämpas av AELOKIA (ändrar prover, Android mixer fortfarande förbigående)</string>
-    <string name="signal_verdict_direct_eq">Android mixer kringgått. AELOKIA tillämpar din AutoEQ korrigering, sedan prover gå direkt till HAL.</string>
+    <string name="signal_detail_autoeq">Korrigering tillämpas av Aelokia (ändrar prover, Android mixer fortfarande förbigående)</string>
+    <string name="signal_verdict_direct_eq">Android mixer kringgått. Aelokia tillämpar din AutoEQ korrigering, sedan prover gå direkt till HAL.</string>
     <string name="signal_direct_eq">DIREKT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Rekommendationer</string>
@@ -1456,7 +1456,7 @@
     <string name="recognize_identifying">Identifierar…</string>
     <string name="recognize_cancel">Avbryt</string>
     <string name="recognize_close">Stäng</string>
-    <string name="recognize_search">Sök i AELOKIA</string>
+    <string name="recognize_search">Sök i Aelokia</string>
     <string name="recognize_error_playback">Den här låten kunde inte öppnas. Kontrollera din anslutning och försök igen.</string>
     <string name="recognize_retry">Försök igen</string>
     <string name="recognize_open_settings">Öppna inställningar</string>

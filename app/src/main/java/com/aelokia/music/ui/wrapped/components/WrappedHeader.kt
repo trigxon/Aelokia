@@ -129,7 +129,7 @@ fun WrappedHeader(
             if (showChapter) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "AELOKIA",
+                    contentDescription = "Aelokia",
                     modifier = Modifier.size(26.dp),
                 )
                 Text(

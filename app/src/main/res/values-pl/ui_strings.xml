@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Indie"</string>
     <string name="player_intensity" formatted="false">"Intensywność"</string>
     <string name="profile_join_support" formatted="false">"Dołącz do wsparcia"</string>
-    <string name="set_sync_library_sub" formatted="false">"Utrzymuj swoją bibliotekę YT music z AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Utrzymuj swoją bibliotekę YT music z Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm zezwala na scrobbling wyłącznie przez zarejestrowaną sesję, a jedynym sposobem na jej uzyskanie bez przeglądarki jest podanie hasła. Jest ono wysyłane jednorazowo, bezpośrednio do Last.fm przez HTTPS, i nigdy nie jest zapisywane."</string>
     <string name="set_sync_retry" formatted="false">"Próba nie powiodła się — ponownie spróbujemy automatycznie"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Aktywne i połączone</string>
     <string name="addon_active_connected_info">Aktywne i połączone • %1$s</string>
     <string name="lyrics_contribute">Wspomóż tekst</string>
-    <string name="lyrics_contribute_on">Udostępnij zsynchronizowane teksty i kody piosenek znalezione przez aplikację wraz z tekstami piosenek AELOKIA</string>
+    <string name="lyrics_contribute_on">Udostępnij zsynchronizowane teksty i kody piosenek znalezione przez aplikację wraz z tekstami piosenek Aelokia</string>
     <string name="lyrics_contribute_off">Nic nie jest współdzielone</string>
     <string name="jiosaavn_enabled_sub">Włączone • natywne zapasy JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Wyłączone • JioSaavn nie będzie używany</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">Nasłuchaj Brainz -&gt; Dane lokalne</string>
     <string name="stats_import_hint">Importuj nasłuchiwanie ListenBrainz bezpośrednio do statystyk lokalnych.</string>
     <string name="stats_empty">Twoje następne słuchanie rozpoczyna historię</string>
-    <string name="stats_empty_local">Odtwarzaj muzykę w AELOKIA lub zapisz historię ListenBrainz w Ustawieniach -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Odtwarzaj muzykę w Aelokia lub zapisz historię ListenBrainz w Ustawieniach -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Brak aktualnych słuchań w tym zakresie. Wypróbuj cały czas lub wybierz inne źródło.</string>
     <string name="stats_timeline">Oś czasu słuchania</string>
     <string name="stats_bar_hint">Dotknij paska, aby zobaczyć jego wartość</string>

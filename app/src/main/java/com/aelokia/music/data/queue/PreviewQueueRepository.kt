@@ -62,7 +62,7 @@ class PreviewQueueRepository @Inject constructor(
                 val tracks = update.tracks.take(1500).map { it.persistable() }
                 val existing = _previewQueues.value.firstOrNull { samePreviewTracks(it.tracks, tracks) }
                 val first = tracks.first()
-                val title = update.sourceLabel.takeIf { it.isNotBlank() && it != "AELOKIA" && it != "Home" }
+                val title = update.sourceLabel.takeIf { it.isNotBlank() && it != "Aelokia" && it != "Home" }
                     ?: "${first.title} & more"
                 val entry = PreviewQueue(
                     id = existing?.id ?: UUID.randomUUID().toString(),

@@ -53,7 +53,7 @@ data class ThemePrefs(
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures across the app. */
     val uiHaptics: Boolean = true,
-    /** Dedicated AELOKIA Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
+    /** Dedicated Aelokia Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val aelokiaTheme: Boolean = false,
     val useLegacyColors: Boolean = true,
     val appIcon: AppIcon = AppIcon.DEFAULT,

@@ -120,7 +120,7 @@ internal fun importListen(columns: Map<String, String>, nowSec: Long): String? {
             put("track_name", track)
             if (album.isNotEmpty()) put("release_name", album)
             put("additional_info", buildJsonObject {
-                put("submission_client", "AELOKIA")
+                put("submission_client", "Aelokia")
                 put("submission_client_version", BuildConfig.VERSION_NAME)
                 put("original_submission_client", "Last.fm")
                 mbid("artist_mbid")?.let { put("artist_mbids", buildJsonArray { add(JsonPrimitive(it)) }) }
@@ -337,7 +337,7 @@ class LastFmTransfer @Inject constructor(
         val request = Request.Builder().url("https://mainstream.ghan.nl/proxy.php".toHttpUrl().newBuilder()
             .addQueryParameter("mode", "json").addQueryParameter("url", lastFm.toString()).build())
             .header("X-Requested-With", "XMLHttpRequest")
-            .header("User-Agent", "AELOKIA/${BuildConfig.VERSION_NAME}").build()
+            .header("User-Agent", "Aelokia/${BuildConfig.VERSION_NAME}").build()
         var failure: IOException? = null
         repeat(5) { attempt ->
             if (attempt > 0) delay(2_000L shl attempt)

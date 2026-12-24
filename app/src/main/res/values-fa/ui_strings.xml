@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"هندوستان"</string>
     <string name="player_intensity" formatted="false">"شدت"</string>
     <string name="profile_join_support" formatted="false">"به پشتیبانی بپیوندید"</string>
-    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با AELOKIA همگام نگه دارید"</string>
+    <string name="set_sync_library_sub" formatted="false">"کتابخانه YT Music خود را با Aelokia همگام نگه دارید"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm فقط اجازه می دهد تا از طریق یک جلسه امضا شده اسکروب کنید، و تنها راه برای دریافت آن بدون مرورگر، رمز عبور است. یک بار، مستقیماً از طریق HTTPS به Last.fm ارسال می‌شود و هرگز ذخیره نمی‌شود."</string>
     <string name="set_sync_retry" formatted="false">"آخرین پاس ناموفق - به طور خودکار دوباره امتحان می شود"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">فعال و متصل</string>
     <string name="addon_active_connected_info">فعال و متصل • %1$s</string>
     <string name="lyrics_contribute">مشارکت در اشعار</string>
-    <string name="lyrics_contribute_on">اشعار و کد آهنگ های همگام سازی شده را که برنامه پیدا می کند با متن ترانه AELOKIA به اشتراک بگذارید</string>
+    <string name="lyrics_contribute_on">اشعار و کد آهنگ های همگام سازی شده را که برنامه پیدا می کند با متن ترانه Aelokia به اشتراک بگذارید</string>
     <string name="lyrics_contribute_off">هیچ چیز مشترک نیست</string>
     <string name="jiosaavn_enabled_sub">فعال • بازگشتی اصلی JioSaavn</string>
     <string name="jiosaavn_disabled_sub">غیر فعال • JioSaavn استفاده نخواهد شد</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">داده های محلی ListenBrainz -&gt;</string>
     <string name="stats_import_hint">گوش های ListenBrainz خود را مستقیماً به آمار محلی وارد کنید.</string>
     <string name="stats_empty">گوش دادن بعدی شما داستان را شروع می کند</string>
-    <string name="stats_empty_local">موسیقی را با AELOKIA پخش کنید یا تاریخچه ListenBrainz خود را از تنظیمات -&gt; Scrobblers -&gt; ListenBrainz ذخیره کنید.</string>
+    <string name="stats_empty_local">موسیقی را با Aelokia پخش کنید یا تاریخچه ListenBrainz خود را از تنظیمات -&gt; Scrobblers -&gt; ListenBrainz ذخیره کنید.</string>
     <string name="stats_empty_remote">در این محدوده هیچ گوشه‌ای با تاریخ وجود ندارد. همه زمان ها را امتحان کنید یا منبع دیگری را انتخاب کنید.</string>
     <string name="stats_timeline">جدول زمانی گوش دادن</string>
     <string name="stats_bar_hint">روی یک نوار ضربه بزنید تا ارزش آن را ببینید</string>

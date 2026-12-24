@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Індія"</string>
     <string name="player_intensity" formatted="false">"Яскравість"</string>
     <string name="profile_join_support" formatted="false">"Приєднатися до служби підтримки"</string>
-    <string name="set_sync_library_sub" formatted="false">"Тримайте вашу YT музичну бібліотеку синхронізованою з AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Тримайте вашу YT музичну бібліотеку синхронізованою з Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm дозволяє лише скробляти через підписані сесії, та єдиний спосіб без браузера має ваш пароль. Воно відправляється один раз, безпосередньо в Last.fm по HTTPS, і ніколи не зберігається."</string>
     <string name="set_sync_retry" formatted="false">"Останній абонемент не вдався — автоматично повториться"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Активні та під\'єднані</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Допомогти з текстом</string>
-    <string name="lyrics_contribute_on">Поділитися синхронізованими словами і кодами пісень, які знаходить додаток з AELOKIA текстами пісень</string>
+    <string name="lyrics_contribute_on">Поділитися синхронізованими словами і кодами пісень, які знаходить додаток з Aelokia текстами пісень</string>
     <string name="lyrics_contribute_off">Нічого не поділене</string>
     <string name="jiosaavn_enabled_sub">Увімкнено • рідний JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Вимкнено • JioSaavn не буде використано</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; локальні дані</string>
     <string name="stats_import_hint">Імпортуйте ваш ListenBrainz прямо у локальній статистиці.</string>
     <string name="stats_empty">Ваше наступне прослуховування розпочинає історію</string>
-    <string name="stats_empty_local">Грайте музику в AELOKIA, або збережіть свою історію ListenBrainz за параметрами -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Грайте музику в Aelokia, або збережіть свою історію ListenBrainz за параметрами -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">На цьому етапі немає застарілих лих. Спробуйте весь час або виберіть інше джерело.</string>
     <string name="stats_timeline">Часова шкала</string>
     <string name="stats_bar_hint">Торкніться панелі щоб побачити його значення</string>

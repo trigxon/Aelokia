@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"הודו"</string>
     <string name="player_intensity" formatted="false">"אינטנסיביות"</string>
     <string name="profile_join_support" formatted="false">"הצטרף לתמיכה"</string>
-    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"שמור את ספריית YT Music שלך מסונכרנת עם Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm מאפשר רק סרבול דרך סשן חתום, והדרך היחידה להשיג אחד ללא דפדפן היא באמצעות הסיסמה שלך. הוא נשלח פעם אחת, ישירות אל Last.fm באמצעות HTTPS, ולעולם לא מאוחסן."</string>
     <string name="set_sync_retry" formatted="false">"המעבר האחרון נכשל - ינסה שוב אוטומטית"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">פעיל ומחובר</string>
     <string name="addon_active_connected_info">פעיל ומחובר • %1$s</string>
     <string name="lyrics_contribute">תרום מילים</string>
-    <string name="lyrics_contribute_on">שתף מילים מסונכרנות וקודי שירים שהאפליקציה מוצאת עם מילות AELOKIA</string>
+    <string name="lyrics_contribute_on">שתף מילים מסונכרנות וקודי שירים שהאפליקציה מוצאת עם מילות Aelokia</string>
     <string name="lyrics_contribute_off">שום דבר לא משותף</string>
     <string name="jiosaavn_enabled_sub">מופעל • Native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">מושבת • JioSaavn לא יהיה בשימוש</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; נתונים מקומיים</string>
     <string name="stats_import_hint">ייבא את האזנות ListenBrainz שלך ישירות לסטטיסטיקה מקומית.</string>
     <string name="stats_empty">ההאזנה הבאה שלך מתחילה את הסיפור</string>
-    <string name="stats_empty_local">הפעל מוזיקה ב-AELOKIA, או שמור את היסטוריית ListenBrainz שלך מהגדרות -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">הפעל מוזיקה ב-Aelokia, או שמור את היסטוריית ListenBrainz שלך מהגדרות -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">אין האזנות מתארכות בטווח הזה. נסה את כל הזמנים או בחר מקור אחר.</string>
     <string name="stats_timeline">ציר זמן האזנה</string>
     <string name="stats_bar_hint">הקש על פס כדי לראות את ערכו</string>

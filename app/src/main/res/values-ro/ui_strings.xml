@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensitate"</string>
     <string name="profile_join_support" formatted="false">"Alătură-te suportului"</string>
-    <string name="set_sync_library_sub" formatted="false">"Păstrează-ți biblioteca de muzică YT sincronizată cu AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Păstrează-ți biblioteca de muzică YT sincronizată cu Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm permite doar scrobbling printr-o sesiune semnată, iar singura modalitate de a obține unul fără browser este parola ta. Este trimis o singură dată, direct la Last.fm peste HTTPS, și nu a fost niciodată stocat."</string>
     <string name="set_sync_retry" formatted="false">"Ultima trecere a eșuat — se va reîncerca automat"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Activ și conectat</string>
     <string name="addon_active_connected_info">Activ și conectat • %1$s</string>
     <string name="lyrics_contribute">Contribuie versuri</string>
-    <string name="lyrics_contribute_on">Partajează versuri sincronizate și codurile cântecului găsite de aplicație cu Versuri AELOKIA</string>
+    <string name="lyrics_contribute_on">Partajează versuri sincronizate și codurile cântecului găsite de aplicație cu Versuri Aelokia</string>
     <string name="lyrics_contribute_off">Nimic nu este partajat</string>
     <string name="jiosaavn_enabled_sub">Activat • cădere autohtonă JioSaavn</string>
     <string name="jiosaavn_disabled_sub">Dezactivat • JioSaavn nu va fi utilizat</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">Ascultare Brainz -&gt; Date locale</string>
     <string name="stats_import_hint">Importă ascultarea ta de către AscenBrainz direct în statisticile locale.</string>
     <string name="stats_empty">Următoarea ascultare începe povestirea</string>
-    <string name="stats_empty_local">Redă muzica în AELOKIA, sau salvează-ți istoria ListenBrainz din Setări -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Redă muzica în Aelokia, sau salvează-ți istoria ListenBrainz din Setări -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Nu există ascultări datate în acest interval. Încercați tot timpul sau alegeți o altă sursă.</string>
     <string name="stats_timeline">Calendar de ascultare</string>
     <string name="stats_bar_hint">Atingeți o bară pentru a-i vedea valoarea</string>

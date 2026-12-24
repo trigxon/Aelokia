@@ -41,7 +41,7 @@ class LastFmTransferTest {
         assertThat(listen.metadata().getValue("artist_name").jsonPrimitive.content).isEqualTo("Oberhofer")
         assertThat(listen.metadata().getValue("track_name").jsonPrimitive.content).isEqualTo("Sea Of Dreams")
         assertThat(listen.metadata().getValue("release_name").jsonPrimitive.content).isEqualTo("Chronovision")
-        assertThat(listen.info().getValue("submission_client").jsonPrimitive.content).isEqualTo("AELOKIA")
+        assertThat(listen.info().getValue("submission_client").jsonPrimitive.content).isEqualTo("Aelokia")
         assertThat(listen.info().getValue("artist_mbids").jsonArray.map { it.jsonPrimitive.content }).containsExactly(mbid)
         assertThat(listen.info().getValue("track_mbid").jsonPrimitive.content).isEqualTo(mbid)
         assertThat(listen.info()).doesNotContainKey("release_mbid")

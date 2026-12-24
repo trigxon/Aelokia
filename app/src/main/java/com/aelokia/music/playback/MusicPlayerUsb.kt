@@ -533,7 +533,7 @@ internal fun MusicPlayer.persistVolumeSession(saved: Int, managed: Boolean) {
     }
 
     /** Queries AudioManager/AudioTrack Binder IPC off the main thread so AudioService locks
-     *  never stall updateSignalPath() (AELOKIA-ANDROID-20). */
+     *  never stall updateSignalPath() (Aelokia-ANDROID-20). */
     private fun MusicPlayer.refreshPlatformAudioCacheAsync() {
         val manager = audioManager ?: return
         if (!audioStateRefreshInFlight.compareAndSet(false, true)) return

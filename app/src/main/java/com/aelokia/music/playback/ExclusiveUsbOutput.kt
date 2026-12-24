@@ -983,7 +983,7 @@ class ExclusiveUsbOutput @Inject constructor(
 
     /** Text for the signal-path "copy USB diagnostic" button. */
     fun diagnosticReport(): String = buildString {
-        append("AELOKIA USB diagnostic\n")
+        append("Aelokia USB diagnostic\n")
         append("active=$active wanted=$wanted rate=$configuredRateHz clockMatched=$clockMatched ")
         append("hardwareVolume=${volumeController.hardwareVolume} forceSoftwareVolume=${volumeController.forceSoftwareVolume}\n")
         if (sessionSummary.isNotEmpty()) append(sessionSummary).append('\n')

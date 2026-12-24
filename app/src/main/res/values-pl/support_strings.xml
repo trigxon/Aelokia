@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Wsparcie AELOKIA</string>
-    <string name="support_eyebrow">Podoba Ci się AELOKIA?</string>
-    <string name="support_headline">Wspomóż rozwój AELOKIA!</string>
-    <string name="support_body">AELOKIA pozostaje darmowy na zawsze. Gwiazda lub jakakolwiek darowizna pomaga utrzymać się muzyki. Dziękujemy za bycie tutaj.</string>
+    <string name="support_title">Wsparcie Aelokia</string>
+    <string name="support_eyebrow">Podoba Ci się Aelokia?</string>
+    <string name="support_headline">Wspomóż rozwój Aelokia!</string>
+    <string name="support_body">Aelokia pozostaje darmowy na zawsze. Gwiazda lub jakakolwiek darowizna pomaga utrzymać się muzyki. Dziękujemy za bycie tutaj.</string>
     <string name="support_donate">Wesprzyj</string>
     <string name="support_star">Gwiazdka repozytorium</string>
     <string name="support_opt_out">Nie pokazuj ponownie</string>
@@ -15,7 +15,7 @@
         <item quantity="other">Zamknij dostępne w %1$d sekund</item>
     </plurals>
     <string name="support_expand_short">Spójrz</string>
-    <string name="support_donate_body">Wybierz sposób obsługi AELOKIA. Każdy mały bit znaczy dużo.</string>
+    <string name="support_donate_body">Wybierz sposób obsługi Aelokia. Każdy mały bit znaczy dużo.</string>
     <string name="support_back">Wróć do opcji wsparcia</string>
     <string name="support_coffee">Kup kawę</string>
     <string name="support_crypto">Crypto</string>

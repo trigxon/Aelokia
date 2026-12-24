@@ -274,7 +274,7 @@ open class MainShellActivity : androidx.fragment.app.FragmentActivity() {
         // Apply the display-mode preference only after the first post-resume frame has been
         // committed to HWUI's RenderThread, so changing window attributes does not race the
         // surface being recreated (seen as a native SIGTRAP in libhwui on resume,
-        // AELOKIA-ANDROID-1).
+        // Aelokia-ANDROID-1).
         runAfterNextFrameCommit {
             if (!isFinishing && !isDestroyed) requestHighestSupportedRefreshRate()
         }

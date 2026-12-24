@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Indië"</string>
     <string name="player_intensity" formatted="false">"Intensiteit"</string>
     <string name="profile_join_support" formatted="false">"Aansluiten bij ondersteuning"</string>
-    <string name="set_sync_library_sub" formatted="false">"Houd je YT Music bibliotheek gesynchroniseerd met AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Houd je YT Music bibliotheek gesynchroniseerd met Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm kan alleen scrobben door een ondertekende sessie, en de enige manier om er een te krijgen zonder een browser is met uw wachtwoord. Het wordt eenmaal verzonden, rechtstreeks naar Last.fm boven HTTPS, en nooit opgeslagen."</string>
     <string name="set_sync_retry" formatted="false">"Laatste pas mislukt - zal automatisch opnieuw proberen"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Actief en verbonden</string>
     <string name="addon_active_connected_info">Actief en verbonden • %1$s</string>
     <string name="lyrics_contribute">Songtekst bijdragen</string>
-    <string name="lyrics_contribute_on">Deel gesynchroniseerde songteksten en nummer codes die de app vondst met AELOKIA Lyrics</string>
+    <string name="lyrics_contribute_on">Deel gesynchroniseerde songteksten en nummer codes die de app vondst met Aelokia Lyrics</string>
     <string name="lyrics_contribute_off">Er wordt niets gedeeld</string>
     <string name="jiosaavn_enabled_sub">Ingeschakeld • native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Uitgeschakeld • JioSaavn zal niet worden gebruikt</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">LuisterBrainz -&gt; Lokale gegevens</string>
     <string name="stats_import_hint">Importeer uw luisterBrainz rechtstreeks naar lokale statistieken.</string>
     <string name="stats_empty">Je volgende luister begint het verhaal</string>
-    <string name="stats_empty_local">Speel muziek af in AELOKIA, of sla je ListenBrainz geschiedenis op vanuit Instellingen -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Speel muziek af in Aelokia, of sla je ListenBrainz geschiedenis op vanuit Instellingen -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Er is geen datum, die luistert in dit bereik. Probeer de hele tijd of kies een andere bron.</string>
     <string name="stats_timeline">Luisterings tijdlijn</string>
     <string name="stats_bar_hint">Tik op een balk om de waarde ervan te zien</string>

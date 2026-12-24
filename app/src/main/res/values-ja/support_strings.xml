@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">AELOKIA をサポート</string>
-    <string name="support_eyebrow">AELOKIAを楽しんでいますか？</string>
-    <string name="support_headline">AELOKIAの開発をサポート！</string>
-    <string name="support_body">AELOKIA は永遠に無料です。スターや寄付によって音楽が流れ続けることができます。ありがとうございます。</string>
+    <string name="support_title">Aelokia をサポート</string>
+    <string name="support_eyebrow">Aelokiaを楽しんでいますか？</string>
+    <string name="support_headline">Aelokiaの開発をサポート！</string>
+    <string name="support_body">Aelokia は永遠に無料です。スターや寄付によって音楽が流れ続けることができます。ありがとうございます。</string>
     <string name="support_donate">寄付</string>
     <string name="support_star">リポジトリにスターを付ける</string>
     <string name="support_opt_out">今後表示しない</string>
@@ -12,7 +12,7 @@
         <item quantity="other">%1$d 秒で利用可能を閉じる</item>
     </plurals>
     <string name="support_expand_short">見てみましょう</string>
-    <string name="support_donate_body">AELOKIAをサポートする方法を選択してください。すべてのビットは多くを意味します。</string>
+    <string name="support_donate_body">Aelokiaをサポートする方法を選択してください。すべてのビットは多くを意味します。</string>
     <string name="support_back">サポートオプションに戻る</string>
     <string name="support_coffee">私にコーヒーを買う</string>
     <string name="support_crypto">Crypto</string>

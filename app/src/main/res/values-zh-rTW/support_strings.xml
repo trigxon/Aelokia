@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">支援AELOKIA</string>
-    <string name="support_eyebrow">喜歡 AELOKIA 嗎？</string>
-    <string name="support_headline">支持AELOKIA的發展！</string>
-    <string name="support_body">AELOKIA 永遠免費。明星或任何捐贈都有助於保持音樂的流動。感謝您來到這裡。</string>
+    <string name="support_title">支援Aelokia</string>
+    <string name="support_eyebrow">喜歡 Aelokia 嗎？</string>
+    <string name="support_headline">支持Aelokia的發展！</string>
+    <string name="support_body">Aelokia 永遠免費。明星或任何捐贈都有助於保持音樂的流動。感謝您來到這裡。</string>
     <string name="support_donate">捐贈</string>
     <string name="support_star">給倉庫加註星標</string>
     <string name="support_opt_out">不再顯示</string>
@@ -12,7 +12,7 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">看看</string>
-    <string name="support_donate_body">選擇一種支援 AELOKIA 的方式。每一點點都意義重大。</string>
+    <string name="support_donate_body">選擇一種支援 Aelokia 的方式。每一點點都意義重大。</string>
     <string name="support_back">返回支援選項</string>
     <string name="support_coffee">請我喝杯咖啡</string>
     <string name="support_crypto">加密貨幣</string>

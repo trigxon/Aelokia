@@ -137,7 +137,7 @@ data class SignalPathReport(
     val directToHal: Boolean = false,
     val internalSession: InternalDirectSession? = null,
     val bypassRequested: Boolean = false,
-    /** AutoEQ is applied by AELOKIA: never bit-perfect, but still "Direct + EQ". */
+    /** AutoEQ is applied by Aelokia: never bit-perfect, but still "Direct + EQ". */
     val parametricEqActive: Boolean = false,
     // Poweramp pipeline fields:
     val outputEngineName: String = "Android AudioTrack",

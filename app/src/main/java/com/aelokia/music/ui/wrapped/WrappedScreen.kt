@@ -326,7 +326,7 @@ fun WrappedPreparationScreen(
             ) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "AELOKIA",
+                    contentDescription = "Aelokia",
                     modifier = Modifier
                         .size(56.dp)
                         .graphicsLayer {
@@ -411,7 +411,7 @@ private fun WrappedEmptyScreen(
             ) {
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
-                    contentDescription = "AELOKIA",
+                    contentDescription = "Aelokia",
                     modifier = Modifier.size(40.dp),
                 )
                 Text(

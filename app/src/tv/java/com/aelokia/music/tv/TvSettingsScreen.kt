@@ -39,7 +39,7 @@ internal fun TvSettingsScreen(onNavigate: (String) -> Unit, viewModel: SettingsV
     val preferences = tvPreferences(misc, viewModel) + listOf(
         TvPreference("Theme", theme.themeMode.name) { viewModel.setThemeMode(nextEnum(theme.themeMode, ThemeMode.entries)) },
         TvPreference("Accent", theme.mode.name) { viewModel.setAccentMode(nextEnum(theme.mode, AccentMode.entries)) },
-        TvPreference("AELOKIA theme", enabled(theme.isAelokiaTheme)) { viewModel.setAelokiaTheme(!theme.isAelokiaTheme) },
+        TvPreference("Aelokia theme", enabled(theme.isAelokiaTheme)) { viewModel.setAelokiaTheme(!theme.isAelokiaTheme) },
         TvPreference("AMOLED", enabled(theme.amoled)) { viewModel.setAmoled(!theme.amoled) },
         TvPreference("YouTube playlist sync", enabled(ytSync)) { viewModel.setYtSyncEnabled(!ytSync) },
         TvPreference("YouTube history sync", enabled(historySync)) { viewModel.setYtHistorySyncEnabled(!historySync) },

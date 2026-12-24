@@ -304,11 +304,11 @@ class AelokiaJamViewModel @Inject constructor(
         val inviteLink = jamRepository.inviteLink(roomCode)
         val shareIntent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
-            putExtra(Intent.EXTRA_SUBJECT, "Join my AELOKIA Jam session")
-            putExtra(Intent.EXTRA_TEXT, "Join my AELOKIA Jam session! Room code: $roomCode\n$inviteLink")
+            putExtra(Intent.EXTRA_SUBJECT, "Join my Aelokia Jam session")
+            putExtra(Intent.EXTRA_TEXT, "Join my Aelokia Jam session! Room code: $roomCode\n$inviteLink")
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
-        val chooser = Intent.createChooser(shareIntent, "Share AELOKIA Jam Invite").apply {
+        val chooser = Intent.createChooser(shareIntent, "Share Aelokia Jam Invite").apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
         context.startActivity(chooser)

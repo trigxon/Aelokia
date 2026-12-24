@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"भारत"</string>
     <string name="player_intensity" formatted="false">"तीव्रता"</string>
     <string name="profile_join_support" formatted="false">"समर्थन से जुड़ें"</string>
-    <string name="set_sync_library_sub" formatted="false">"अपनी YT म्यूजिक लाइब्रेरी को AELOKIA के साथ समन्वयित रखें"</string>
+    <string name="set_sync_library_sub" formatted="false">"अपनी YT म्यूजिक लाइब्रेरी को Aelokia के साथ समन्वयित रखें"</string>
     <string name="player_kick_cue_value_ms">"किक क्यू +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm केवल एक हस्ताक्षरित सत्र के माध्यम से स्क्रॉल करने की अनुमति देता है, और ब्राउज़र के बिना इसे प्राप्त करने का एकमात्र तरीका आपका पासवर्ड है। इसे HTTPS पर सीधे Last.fm पर एक बार भेजा जाता है, और कभी संग्रहीत नहीं किया जाता है।"</string>
     <string name="set_sync_retry" formatted="false">"अंतिम पास विफल - स्वचालित रूप से पुनः प्रयास करेगा"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">सक्रिय और जुड़ा हुआ</string>
     <string name="addon_active_connected_info">सक्रिय और कनेक्टेड • %1$s</string>
     <string name="lyrics_contribute">गीत योगदान करें</string>
-    <string name="lyrics_contribute_on">AELOKIA लिरिक्स के साथ ऐप को मिले सिंक किए गए गीत और गीत कोड साझा करें</string>
+    <string name="lyrics_contribute_on">Aelokia लिरिक्स के साथ ऐप को मिले सिंक किए गए गीत और गीत कोड साझा करें</string>
     <string name="lyrics_contribute_off">कुछ भी साझा नहीं किया गया है</string>
     <string name="jiosaavn_enabled_sub">सक्षम • देशी JioSaavn फ़ॉलबैक</string>
     <string name="jiosaavn_disabled_sub">अक्षम • JioSaavn का उपयोग नहीं किया जाएगा</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; स्थानीय डेटा</string>
     <string name="stats_import_hint">अपने ListenBrainz सुनने को सीधे स्थानीय आँकड़ों में आयात करें।</string>
     <string name="stats_empty">आपके अगले सुनने से कहानी शुरू होती है</string>
-    <string name="stats_empty_local">AELOKIA में संगीत चलाएं, या सेटिंग्स -&gt; स्क्रोब्लर्स -&gt; ListenBrainz से अपना ListenBrainz इतिहास सहेजें।</string>
+    <string name="stats_empty_local">Aelokia में संगीत चलाएं, या सेटिंग्स -&gt; स्क्रोब्लर्स -&gt; ListenBrainz से अपना ListenBrainz इतिहास सहेजें।</string>
     <string name="stats_empty_remote">इस श्रेणी में कोई दिनांकित सुने नहीं गए हैं। हर समय प्रयास करें या कोई अन्य स्रोत चुनें।</string>
     <string name="stats_timeline">सुनने की समयरेखा</string>
     <string name="stats_bar_hint">किसी बार का मान देखने के लिए उसे टैप करें</string>

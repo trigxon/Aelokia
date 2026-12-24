@@ -128,7 +128,7 @@ class AppUpdateManager @Inject constructor(
                 val request = Request.Builder()
                     .url("https://api.github.com/repos/trigxon/Aelokia/releases/latest")
                     .header("Accept", "application/vnd.github.v3+json")
-                    .header("User-Agent", "AELOKIA-Android")
+                    .header("User-Agent", "Aelokia-Android")
                     .build()
 
                 val response = withContext(Dispatchers.IO) {
@@ -271,7 +271,7 @@ class AppUpdateManager @Inject constructor(
         if (fileName == null || url.isNullOrBlank() || digest == null) return openDownload(context)
         // Before Android 8 unknown sources is a global setting the installer prompt checks itself.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !context.packageManager.canRequestPackageInstalls()) {
-            _updateInfo.update { it.copy(installError = "Allow AELOKIA to install apps, then tap Update again") }
+            _updateInfo.update { it.copy(installError = "Allow Aelokia to install apps, then tap Update again") }
             runCatching {
                 context.startActivity(
                     Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${context.packageName}"))
@@ -313,7 +313,7 @@ class AppUpdateManager @Inject constructor(
         dir.listFiles()?.forEach(File::delete)
         val partial = File(dir, "$fileName.part")
         val output = File(dir, fileName)
-        val request = Request.Builder().url(url).header("User-Agent", "AELOKIA-Android").build()
+        val request = Request.Builder().url(url).header("User-Agent", "Aelokia-Android").build()
         val call = okHttpClient.newCall(request).also { activeDownload = it }
         call.execute().use { response ->
             check(response.isSuccessful) { "HTTP ${response.code}" }

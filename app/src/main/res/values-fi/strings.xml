@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">AELOKIA Soitin</string>
+    <string name="widget_name">Aelokia Soitin</string>
     <string name="widget_description">Artwork, kappaleiden yksityiskohdat ja toistoasetukset jokaiselle mediasovellukselle</string>
-    <string name="widget_obsidian_name">AELOKIA Obsidian Lasi</string>
+    <string name="widget_obsidian_name">Aelokia Obsidian Lasi</string>
     <string name="widget_obsidian_description">Frosted obsidian lasinsoitin läpikuultava syvyys ja kristalli vanteen</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">AELOKIA-kaistan · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">Aelokia-kaistan · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Täysikansikokoinen soitin, jolla on samankaltainen kuin edellinen, pelaa, seuraava ja sekoitus; koon koon koon muuttaminen 3×1 ja 4×1 välillä</string>
-    <string name="wave_widget_glass_name">AELOKIA Lasi · 2×2</string>
+    <string name="wave_widget_glass_name">Aelokia Lasi · 2×2</string>
     <string name="wave_widget_glass_description">Kiinteä neliön lasinsoitin, jossa on kansivärit, edistyminen ja toiston säätimet</string>
-    <string name="wave_widget_circular_name">AELOKIA Wave Circular · 2×2</string>
+    <string name="wave_widget_circular_name">Aelokia Wave Circular · 2×2</string>
     <string name="wave_widget_circular_description">Kiinteä pyöreä kansi, jossa on aaltorengas ja edellinen, leikki ja seuraavat ohjaimet</string>
-    <string name="wave_widget_library_name">AELOKIA-Kirjaston Ruudukko</string>
+    <string name="wave_widget_library_name">Aelokia-Kirjaston Ruudukko</string>
     <string name="wave_widget_library_description">Nyt soi, neljä viimeaikaista kappaletta ja nopea pääsy; kokoa 3×2 ja 4×2 välillä</string>
     <string name="wave_widget_recently_played">Äskettäin soitettu</string>
     <string name="wave_widget_coming_next">Tulossa seuraava</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">Viimeisimmät</string>
     <string name="wave_widget_playlist_most_played">Eniten soitetut</string>
     <string name="wave_widget_preview_title">Keskiyön Virta</string>
-    <string name="wave_widget_preview_artist">AELOKIA Radio</string>
+    <string name="wave_widget_preview_artist">Aelokia Radio</string>
     <string name="wave_widget_preview_next_one">Jälkeen &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Matala Vuorovesi &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -49,7 +49,7 @@
     <string name="update_available">Päivitys Saatavilla</string>
     <string name="update">Päivitä</string>
     <string name="dismiss_update">Hylkää päivitys</string>
-    <string name="update_ready_to_install">AELOKIA v%1$s on valmis asennettavaksi</string>
+    <string name="update_ready_to_install">Aelokia v%1$s on valmis asennettavaksi</string>
     <!-- Settings -->
     <string name="settings">Asetukset</string>
     <string name="settings_section_language">Kieli</string>
@@ -102,12 +102,12 @@
     <string name="app_icon_default">Oletus</string>
     <string name="app_icon_default_sub">Alkuperäinen Electric Lime &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Työpöytä</string>
-    <string name="app_icon_desktop_sub">AELOKIAn työpöytäsoittimen painos</string>
+    <string name="app_icon_desktop_sub">Aelokian työpöytäsoittimen painos</string>
     <string name="app_icon_white">Puhdas Valkoinen</string>
     <string name="app_icon_white_sub">Valkoinen logo mustalla kaistalla</string>
     <string name="app_icon_black">Obsidiaani Musta</string>
     <string name="app_icon_black_sub">Musta logo valkoisilla kaistaleilla</string>
-    <string name="settings_aelokia_theme">AELOKIAn Allekirjoitusteema</string>
+    <string name="settings_aelokia_theme">Aelokian Allekirjoitusteema</string>
     <string name="settings_aelokia_theme_sub">Bespoke logo paletti • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">AMOLED-tila</string>
     <string name="settings_amoled_sub">Pelkkä musta tausta (vain arkkitila)</string>
@@ -219,7 +219,7 @@
     <string name="settings_keep_lyrics_screen_awake">Pidä näyttö hereillä sanoituksilla</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Estä näytön sammuminen sanoitusten katselun aikana</string>
     <string name="settings_stop_on_recents">Lopeta Toisto Pyyhkäisemällä Pois</string>
-    <string name="settings_stop_on_recents_on">Poistetaan AELOKIAa viimeisimmistä soittamisista</string>
+    <string name="settings_stop_on_recents_on">Poistetaan Aelokiaa viimeisimmistä soittamisista</string>
     <string name="settings_stop_on_recents_off">Toisto jatkuu taustalla poistumisen jälkeen</string>
     <string name="settings_pause_on_zero_volume">Keskeytä soitto äänenvoimakkuudella 0</string>
     <string name="settings_pause_on_zero_volume_desc">Pysäytä soitto automaattisesti, kun median äänenvoimakkuus saavuttaa 0</string>
@@ -254,7 +254,7 @@
     <string name="storage_cache_last_cleared">Viimeksi tyhjennetty %1$s • %2$s vapaana</string>
     <string name="storage_cache_limit">Kätkön kokoraja</string>
     <string name="storage_cache_limit_summary">Valitun välimuistin raja: %1$s • Suurin saatavissa: %2$s. Vanhimmat välimuistissa olevat kohteet poistetaan tarpeen mukaan, lataukset eivät sisälly hintaan.</string>
-    <string name="storage_quality_note">Artwork käyttää pienempiä pikkukuvia mobiilidatalla. Jos korkean resoluution kansi on jo välimuistissa, AELOKIA käyttää sitä uudelleen lataamatta sitä uudelleen.</string>
+    <string name="storage_quality_note">Artwork käyttää pienempiä pikkukuvia mobiilidatalla. Jos korkean resoluution kansi on jo välimuistissa, Aelokia käyttää sitä uudelleen lataamatta sitä uudelleen.</string>
     <string name="storage_clear_cache">Tyhjennä välimuisti</string>
     <string name="storage_clear_cache_title">Tyhjennetäänkö välimuistissa olevat teokset ja äänet?</string>
     <string name="storage_clear_cache_message">Tämä poistaa välimuistissa olevat taideteokset ja suoratoistetun äänen. Ladattu musiikki pysyy laitteessasi.</string>
@@ -481,7 +481,7 @@
     <string name="dialog_clear_all_text">Tämä poistaa käyttäjätunnukset, soittolistat, ladatut kappaleet ja välimuistissa olevat tiedot. Tätä ei voi perua.</string>
     <string name="dialog_clear_all_confirm">Tyhjennä Kaikki</string>
     <string name="dialog_disconnect_yt_title">Katkaise Yhteys YouTube Musiikkiin?</string>
-    <string name="dialog_disconnect_yt_text">Tilisi peilatut soittolistat pysyvät siellä, mutta AELOKIA pysäyttää synkronoinnin ja unohtaa yhteyden.</string>
+    <string name="dialog_disconnect_yt_text">Tilisi peilatut soittolistat pysyvät siellä, mutta Aelokia pysäyttää synkronoinnin ja unohtaa yhteyden.</string>
     <string name="dialog_logout_title">Kirjaudu ulos Last.fm:stä?</string>
     <string name="dialog_logout_text">Soittolistat ja välimuistissa olevat tiedot säilytetään.</string>
     <!-- Settings Search -->
@@ -717,7 +717,7 @@
     <string name="menu_start_mix_short">Aloita sekoitus</string>
     <string name="menu_audio_details">Äänen tiedot</string>
     <string name="menu_cast_short">Lähetä</string>
-    <string name="settings_jam_title">AELOKIA Jam</string>
+    <string name="settings_jam_title">Aelokia Jam</string>
     <string name="settings_jam_sub">Kuuntele yhdessä reaaliajassa \u2022 Isäntä tai liity koodilla</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Uusin ensin</string>
@@ -988,7 +988,7 @@
     <string name="set_lfm_disc_title">Katkaise Last.Fm-yhteys?</string>
     <string name="set_lfm_disc_text">Globaalit scrobbles-tauko. Tilastosi siirtyvät paikalliseen kuunteluhistoriaan — mitään ei poisteta.</string>
     <string name="set_lfm_disc_btn">Katkaise</string>
-    <string name="set_about_title">AELOKIA</string>
+    <string name="set_about_title">Aelokia</string>
     <string name="set_color_title">Muokattu Väri</string>
     <string name="set_hue">Värisävy</string>
     <string name="set_sat">Kylläisyys</string>
@@ -997,7 +997,7 @@
     <string name="set_eq_enable">Ota Taajuuskorjain Käyttöön</string>
     <string name="set_eq_custom">Mukautettu</string>
     <string name="set_yt_channel">YouTube Kanava</string>
-    <string name="set_yt_channel_sub">Valitse kanavan kirjasto, tykkää &amp; historia AELOKIA käyttää</string>
+    <string name="set_yt_channel_sub">Valitse kanavan kirjasto, tykkää &amp; historia Aelokia käyttää</string>
     <string name="set_yt_loading">Loading channels…</string>
     <string name="set_yt_empty_title">Kanavia ei löytynyt</string>
     <string name="set_yt_empty_sub">Tarkista yhteytesi ja yritä uudelleen.</string>
@@ -1035,11 +1035,11 @@
     <string name="set_usb_old">Vaatii Android 10 tai uudemman</string>
     <string name="set_usb_on">Suora usbdevfs DAC • Bit-Perfect ottaa tämän automaattisesti</string>
     <string name="set_usb_off">Pois päältä • Tarvitsee USB DAC ja Bit-Perfect (tai tämä vaihtaa)</string>
-    <string name="set_yt_hist_on">On • kappaleita kuuntelet AELOKIA, mukaan lukien häviötön &amp; lataukset, näkyvät YouTube Musiikin historiassa</string>
-    <string name="set_yt_hist_off">Pois • kuunteleminen AELOKIAssa pysyy pois YouTube-musiikin historiastasi</string>
+    <string name="set_yt_hist_on">On • kappaleita kuuntelet Aelokia, mukaan lukien häviötön &amp; lataukset, näkyvät YouTube Musiikin historiassa</string>
+    <string name="set_yt_hist_off">Pois • kuunteleminen Aelokiassa pysyy pois YouTube-musiikin historiastasi</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • raidan, laatu ja kansi näyttää teidän Discord-profiili</string>
-    <string name="set_discord_off">Pois päältä • AELOKIA pysyy pois Discord-profiilistasi</string>
+    <string name="set_discord_off">Pois päältä • Aelokia pysyy pois Discord-profiilistasi</string>
     <string name="set_discord_paused_title">Näytä Kun Keskeytetty</string>
     <string name="set_discord_paused_on">On • keskeytetty kortti pysyy jopa 10 minuuttia</string>
     <string name="set_discord_paused_off">Pois päältä • kortti tyhjentää heti kun keskeytät</string>
@@ -1063,9 +1063,9 @@
     <string name="toast_sync_fail">Soittolistan synkronointi epäonnistui: %1$s</string>
     <string name="toast_synced">Synkronoitu %1$d soittolistaa paikalliselta JSON:lta</string>
     <string name="toast_restored">Palautettu %1$d soittolistaa%2$s</string>
-    <string name="toast_newer_backup">Tämä varmuuskopio on tehty uudemmalla versiolla AELOKIAsta</string>
-    <string name="toast_not_backup">Tuo tiedosto ei näytä AELOKIAn varmuuskopiolta</string>
-    <string name="toast_not_json">Tämä ei ole AELOKIA varmuuskopio tai soittolista JSON</string>
+    <string name="toast_newer_backup">Tämä varmuuskopio on tehty uudemmalla versiolla Aelokiasta</string>
+    <string name="toast_not_backup">Tuo tiedosto ei näytä Aelokian varmuuskopiolta</string>
+    <string name="toast_not_json">Tämä ei ole Aelokia varmuuskopio tai soittolista JSON</string>
     <string name="toast_empty_file">Valittu tiedosto on tyhjä tai lukukelvoton</string>
     <string name="toast_restore_fail">Palautus epäonnistui: %1$s</string>
     <string name="toast_restore_read">Palauta lukuvirhe: %1$s</string>
@@ -1294,7 +1294,7 @@
     <string name="lyshare_mode_lyrics">Sanoitukset</string>
     <string name="lyshare_action_share">Jaa</string>
     <string name="lyshare_action_save">Tallenna</string>
-    <string name="lyshare_saved_to_gallery">Tallennettu kuville/AELOKIAlle</string>
+    <string name="lyshare_saved_to_gallery">Tallennettu kuville/Aelokialle</string>
     <string name="lyshare_save_failed">Kuvan tallennus epäonnistui</string>
     <string name="lyshare_share_failed">Kuvaa ei voitu jakaa</string>
     <string name="lyshare_button_cd">Jaa sanoitukset</string>
@@ -1309,7 +1309,7 @@
     <string name="lyshare_color_white">Valkoinen</string>
     <string name="lyshare_color_black">Musta</string>
     <string name="lyshare_color_accent">Korostus</string>
-    <string name="lyshare_color_brand">AELOKIA Lime</string>
+    <string name="lyshare_color_brand">Aelokia Lime</string>
     <string name="lyshare_accessibility_line_selected">Valittu, rivi %1$d %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Line %1$d of %2$d</string>
     <!-- Remaining screen strings -->
@@ -1430,8 +1430,8 @@
     <string name="autoeq_gain_label">Vahvistus (dB)</string>
     <string name="autoeq_q_label">K</string>
     <string name="signal_label_autoeq">AutomaattiEQ</string>
-    <string name="signal_detail_autoeq">AELOKIAn suorittama korjaus (muuttaa näytteitä, Android-mikseri ohjattu)</string>
-    <string name="signal_verdict_direct_eq">Android-mikseri ohitettu. AELOKIA käyttää AutoEQ-korjaustasi, minkä jälkeen näytteet menevät suoraan HAL:iin.</string>
+    <string name="signal_detail_autoeq">Aelokian suorittama korjaus (muuttaa näytteitä, Android-mikseri ohjattu)</string>
+    <string name="signal_verdict_direct_eq">Android-mikseri ohitettu. Aelokia käyttää AutoEQ-korjaustasi, minkä jälkeen näytteet menevät suoraan HAL:iin.</string>
     <string name="signal_direct_eq">SUORA + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Suositukset</string>
@@ -1456,7 +1456,7 @@
     <string name="recognize_identifying">Tunnistetaan…</string>
     <string name="recognize_cancel">Peruuta</string>
     <string name="recognize_close">Sulje</string>
-    <string name="recognize_search">Etsi AELOKIAsta</string>
+    <string name="recognize_search">Etsi Aelokiasta</string>
     <string name="recognize_error_playback">Tätä kappaletta ei voitu avata. Tarkista yhteytesi ja yritä uudelleen.</string>
     <string name="recognize_retry">Yritä uudelleen</string>
     <string name="recognize_open_settings">Avaa asetukset</string>

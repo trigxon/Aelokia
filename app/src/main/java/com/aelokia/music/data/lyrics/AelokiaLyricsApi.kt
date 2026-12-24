@@ -61,7 +61,7 @@ class AelokiaLyricsApi @Inject constructor(private val okHttpClient: OkHttpClien
         videoId?.takeIf { it.isNotBlank() }?.let { url.addQueryParameter("yt_id", it) }
         val request = Request.Builder()
             .url(url.build())
-            .header("User-Agent", "AELOKIA/${BuildConfig.VERSION_NAME} (https://github.com/trigxon/Aelokia)")
+            .header("User-Agent", "Aelokia/${BuildConfig.VERSION_NAME} (https://github.com/trigxon/Aelokia)")
             .header("Accept", "application/json")
             .get()
             .build()
@@ -128,7 +128,7 @@ class AelokiaLyricsApi @Inject constructor(private val okHttpClient: OkHttpClien
             isSynced = true,
             isWordSynced = wordSynced,
             plainLyrics = lines.joinToString("\n") { it.text },
-            source = if (wordSynced) "AELOKIA Originals (Word-Sync)" else "AELOKIA Originals (Line-Sync)",
+            source = if (wordSynced) "Aelokia Originals (Word-Sync)" else "Aelokia Originals (Line-Sync)",
         )
     }
 }

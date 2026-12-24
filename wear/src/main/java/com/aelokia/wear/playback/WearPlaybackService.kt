@@ -51,7 +51,7 @@ class WearPlaybackService : MediaSessionService() {
         val app = WearApp.instance
         val defaultSource = DefaultDataSource.Factory(
             this,
-            DefaultHttpDataSource.Factory().setUserAgent("AELOKIA Wear"),
+            DefaultHttpDataSource.Factory().setUserAgent("Aelokia Wear"),
         )
         val upstream = DataSource.Factory { WatchChunkedRangeDataSource(defaultSource.createDataSource()) }
         val resolving = ResolvingDataSource.Factory(upstream) { spec ->
@@ -177,7 +177,7 @@ class WearPlaybackService : MediaSessionService() {
 
     private fun createNotificationChannel() {
         getSystemService(NotificationManager::class.java)?.createNotificationChannel(
-            NotificationChannel(CHANNEL_ID, "AELOKIA Watch Playback", NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel(CHANNEL_ID, "Aelokia Watch Playback", NotificationManager.IMPORTANCE_LOW)
                 .apply { description = "Controls for music playing on this watch" },
         )
     }

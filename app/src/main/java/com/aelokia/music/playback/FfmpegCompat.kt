@@ -48,7 +48,7 @@ object FfmpegCompat {
      * Plain `audio/eac3`/`audio/ac3` codecs are often video-passthrough blocks that
      * fail music JOC manifests unless FFmpeg handles the E-AC-3 core.
      *
-     * Never blocks the main thread on `MediaCodecList` binder IPC (AELOKIA-ANDROID-3DZ):
+     * Never blocks the main thread on `MediaCodecList` binder IPC (Aelokia-ANDROID-3DZ):
      * if not yet computed when queried on the main thread, warms asynchronously and returns `false`.
      */
     @Volatile

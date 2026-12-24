@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Hindiston"</string>
     <string name="player_intensity" formatted="false">"Intensivlik"</string>
     <string name="profile_join_support" formatted="false">"Qo'llab-quvvatlash xizmatiga qo'shiling"</string>
-    <string name="set_sync_library_sub" formatted="false">"YT Music kutubxonangizni AELOKIA bilan sinxronlashtiring"</string>
+    <string name="set_sync_library_sub" formatted="false">"YT Music kutubxonangizni Aelokia bilan sinxronlashtiring"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm faqat imzolangan seans orqali scrobbing imkonini beradi va brauzersiz olishning yagona yo'li - parolingiz bilan. U HTTPS orqali to‘g‘ridan-to‘g‘ri Last.fmga bir marta yuboriladi va hech qachon saqlanmaydi."</string>
     <string name="set_sync_retry" formatted="false">"Oxirgi o'tish muvaffaqiyatsiz tugadi - avtomatik ravishda qayta urinib ko'radi"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Faol va ulangan</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Qo\'shiq matniga hissa qo\'shing</string>
-    <string name="lyrics_contribute_on">AELOKIA Lyrics bilan sinxronlangan qoʻshiq matni va ilova topadigan qoʻshiq kodlarini baham koʻring</string>
+    <string name="lyrics_contribute_on">Aelokia Lyrics bilan sinxronlangan qoʻshiq matni va ilova topadigan qoʻshiq kodlarini baham koʻring</string>
     <string name="lyrics_contribute_off">Hech narsa ulashilmaydi</string>
     <string name="jiosaavn_enabled_sub">Yoqilgan • mahalliy JioSaavn zaxirasi</string>
     <string name="jiosaavn_disabled_sub">Oʻchirilgan • JioSaavn ishlatilmaydi</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Mahalliy ma\'lumotlar</string>
     <string name="stats_import_hint">ListenBrainz tinglashlarini bevosita mahalliy statistikaga import qiling.</string>
     <string name="stats_empty">Keyingi tinglashingiz hikoyani boshlaydi</string>
-    <string name="stats_empty_local">AELOKIA da musiqa tinglang yoki Sozlamalar -&gt; Scrobblers -&gt; ListenBrainz orqali ListenBrainz tarixini saqlang.</string>
+    <string name="stats_empty_local">Aelokia da musiqa tinglang yoki Sozlamalar -&gt; Scrobblers -&gt; ListenBrainz orqali ListenBrainz tarixini saqlang.</string>
     <string name="stats_empty_remote">Bu diapazonda sanasi koʻrsatilgan tinglovlar yoʻq. Hamma vaqtni sinab ko\'ring yoki boshqa manba tanlang.</string>
     <string name="stats_timeline">Tinglash xronologiyasi</string>
     <string name="stats_bar_hint">Qiymatini ko\'rish uchun chiziq ustiga bosing</string>

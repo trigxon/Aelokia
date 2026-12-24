@@ -22,20 +22,20 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
         val icon = MonochromaticImage.Builder(Icon.createWithResource(this, R.drawable.ic_tile_music)).build()
         return when (type) {
             ComplicationType.SHORT_TEXT -> ShortTextComplicationData.Builder(
-                text = PlainComplicationText.Builder("AELOKIA").build(),
-                contentDescription = PlainComplicationText.Builder("AELOKIA Now Playing").build(),
+                text = PlainComplicationText.Builder("Aelokia").build(),
+                contentDescription = PlainComplicationText.Builder("Aelokia Now Playing").build(),
             ).setMonochromaticImage(icon).build()
 
             ComplicationType.LONG_TEXT -> LongTextComplicationData.Builder(
-                text = PlainComplicationText.Builder("AELOKIA").build(),
-                contentDescription = PlainComplicationText.Builder("AELOKIA Now Playing").build(),
+                text = PlainComplicationText.Builder("Aelokia").build(),
+                contentDescription = PlainComplicationText.Builder("Aelokia Now Playing").build(),
             ).setTitle(PlainComplicationText.Builder("Now Playing").build())
                 .setMonochromaticImage(icon)
                 .build()
 
             ComplicationType.MONOCHROMATIC_IMAGE -> MonochromaticImageComplicationData.Builder(
                 monochromaticImage = icon,
-                contentDescription = PlainComplicationText.Builder("AELOKIA").build(),
+                contentDescription = PlainComplicationText.Builder("Aelokia").build(),
             ).build()
 
             else -> null
@@ -51,13 +51,13 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val icon = MonochromaticImage.Builder(Icon.createWithResource(this, R.drawable.ic_tile_music)).build()
-        val titleText = if (state.title.isNotBlank()) state.title else "AELOKIA"
+        val titleText = if (state.title.isNotBlank()) state.title else "Aelokia"
         val artistText = if (state.artist.isNotBlank()) state.artist else "Tap to open"
 
         return when (request.complicationType) {
             ComplicationType.SHORT_TEXT -> ShortTextComplicationData.Builder(
                 text = PlainComplicationText.Builder(titleText.take(10)).build(),
-                contentDescription = PlainComplicationText.Builder("AELOKIA: $titleText").build(),
+                contentDescription = PlainComplicationText.Builder("Aelokia: $titleText").build(),
             )
                 .setMonochromaticImage(icon)
                 .setTapAction(tapIntent)
@@ -65,7 +65,7 @@ class NowPlayingComplicationService : SuspendingComplicationDataSourceService() 
 
             ComplicationType.LONG_TEXT -> LongTextComplicationData.Builder(
                 text = PlainComplicationText.Builder(titleText).build(),
-                contentDescription = PlainComplicationText.Builder("AELOKIA: $titleText by $artistText").build(),
+                contentDescription = PlainComplicationText.Builder("Aelokia: $titleText by $artistText").build(),
             )
                 .setTitle(PlainComplicationText.Builder(artistText).build())
                 .setMonochromaticImage(icon)

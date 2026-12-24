@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Indien"</string>
     <string name="player_intensity" formatted="false">"Intensität"</string>
     <string name="profile_join_support" formatted="false">"Support beitreten"</string>
-    <string name="set_sync_library_sub" formatted="false">"Behalte deine YT Musikbibliothek synchronisiert mit AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Behalte deine YT Musikbibliothek synchronisiert mit Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm erlaubt nur das Scrobbeln durch eine signierte Sitzung, und der einzige Weg, eine ohne Browser zu bekommen, ist mit Ihrem Passwort. Es wird einmal direkt über HTTPS an Last.fm gesendet und nie gespeichert."</string>
     <string name="set_sync_retry" formatted="false">"Letzter Pass fehlgeschlagen — wird automatisch erneut versuchen"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Aktiv und verbunden</string>
     <string name="addon_active_connected_info">Aktiv und verbunden • %1$s</string>
     <string name="lyrics_contribute">Songtexte beitragen</string>
-    <string name="lyrics_contribute_on">Teile synchronisierte Songtexte und Songcodes der App mit AELOKIA Songtexten</string>
+    <string name="lyrics_contribute_on">Teile synchronisierte Songtexte und Songcodes der App mit Aelokia Songtexten</string>
     <string name="lyrics_contribute_off">Nichts ist geteilt</string>
     <string name="jiosaavn_enabled_sub">Aktiviert • native JioSaavn Fallback</string>
     <string name="jiosaavn_disabled_sub">Deaktiviert • JioSaavn wird nicht verwendet</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Lokale Daten</string>
     <string name="stats_import_hint">Importieren Sie Ihre ListenBrainz Hörer direkt in lokale Statistiken.</string>
     <string name="stats_empty">Dein nächstes Hören beginnt die Geschichte</string>
-    <string name="stats_empty_local">Spiele Musik in AELOKIA, oder speichere deine ListenBrainz Historie in Einstellungen -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Spiele Musik in Aelokia, oder speichere deine ListenBrainz Historie in Einstellungen -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Es gibt keine Datumsangaben in diesem Bereich. Versuchen Sie die ganze Zeit oder wählen Sie eine andere Quelle.</string>
     <string name="stats_timeline">Hörende Zeitleiste</string>
     <string name="stats_bar_hint">Tippen Sie auf eine Leiste um ihren Wert zu sehen</string>

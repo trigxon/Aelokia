@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">AELOKIA\'i Destekle</string>
-    <string name="support_eyebrow">AELOKIA\'i beğendiniz mi?</string>
-    <string name="support_headline">AELOKIA\'in geliştirilmesini destekleyin!</string>
-    <string name="support_body">AELOKIA sonsuza dek ücretsiz kalacaktır. Bir yıldız veya herhangi bir bağış müziğin akmaya devam etmesine yardımcı olur. Burada olduğunuz için teşekkürler.</string>
+    <string name="support_title">Aelokia\'i Destekle</string>
+    <string name="support_eyebrow">Aelokia\'i beğendiniz mi?</string>
+    <string name="support_headline">Aelokia\'in geliştirilmesini destekleyin!</string>
+    <string name="support_body">Aelokia sonsuza dek ücretsiz kalacaktır. Bir yıldız veya herhangi bir bağış müziğin akmaya devam etmesine yardımcı olur. Burada olduğunuz için teşekkürler.</string>
     <string name="support_donate">Bağış yap</string>
     <string name="support_star">Depoya yıldız ver</string>
     <string name="support_opt_out">Bir daha gösterme</string>
@@ -13,7 +13,7 @@
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
     <string name="support_expand_short">Göz at</string>
-    <string name="support_donate_body">AELOKIA\'i desteklemek için bir yöntem seçin. Her küçük katkı bizim için çok değerli.</string>
+    <string name="support_donate_body">Aelokia\'i desteklemek için bir yöntem seçin. Her küçük katkı bizim için çok değerli.</string>
     <string name="support_back">Destek seçeneklerine dön</string>
     <string name="support_coffee">Buy Me a Coffee</string>
     <string name="support_crypto">Kripto</string>

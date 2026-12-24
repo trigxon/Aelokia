@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_name">Pemutar AELOKIA</string>
+    <string name="widget_name">Pemutar Aelokia</string>
     <string name="widget_description">Sampul, detail lagu, dan kontrol pemutaran untuk semua aplikasi media</string>
-    <string name="widget_obsidian_name">AELOKIA Kaca Obsidian</string>
+    <string name="widget_obsidian_name">Aelokia Kaca Obsidian</string>
     <string name="widget_obsidian_description">Pemutar kaca obsidian buram dengan kedalaman tembus pandang dan tepi kristal</string>
     <!-- Wave home-screen widgets -->
-    <string name="wave_widget_strip_name">AELOKIA Strip · 3×1–4×1</string>
+    <string name="wave_widget_strip_name">Aelokia Strip · 3×1–4×1</string>
     <string name="wave_widget_strip_description">Pemutar sampul penuh dengan tombol suka, sebelumnya, putar, berikutnya, dan acak; ubah ukuran antara 3×1 dan 4×1</string>
-    <string name="wave_widget_glass_name">\"AELOKIA widget kaca · 2×2\"</string>
+    <string name="wave_widget_glass_name">\"Aelokia widget kaca · 2×2\"</string>
     <string name="wave_widget_glass_description">Pemutar kaca persegi tetap dengan warna sampul, progres, dan kontrol pemutaran</string>
-    <string name="wave_widget_circular_name">\"AELOKIA berbentuk lingkaran · 2×2\"</string>
+    <string name="wave_widget_circular_name">\"Aelokia berbentuk lingkaran · 2×2\"</string>
     <string name="wave_widget_circular_description">Sampul lingkaran tetap dengan cincin gelombang serta kontrol sebelumnya, putar, dan berikutnya</string>
-    <string name="wave_widget_library_name">\"AELOKIA Daftar Pustaka\"</string>
+    <string name="wave_widget_library_name">\"Aelokia Daftar Pustaka\"</string>
     <string name="wave_widget_library_description">Sedang diputar, empat lagu terbaru, dan akses cepat; ubah ukuran antara 3×2 dan 4×2</string>
     <string name="wave_widget_recently_played">\"Baru saja diputar\"</string>
     <string name="wave_widget_coming_next">\"Yang akan datang\"</string>
@@ -36,7 +36,7 @@
     <string name="wave_widget_playlist_recent">\"Baru saja\"</string>
     <string name="wave_widget_playlist_most_played">\"Yang sering didengarkan\"</string>
     <string name="wave_widget_preview_title">\"Midnight Current\"</string>
-    <string name="wave_widget_preview_artist">\"AELOKIA Radio\"</string>
+    <string name="wave_widget_preview_artist">\"Aelokia Radio\"</string>
     <string name="wave_widget_preview_next_one">Afterglow &#183; Lumen</string>
     <string name="wave_widget_preview_next_two">Low Tide &#183; Nocturne</string>
     <string name="wave_widget_preview_next_three">Signal Bloom &#183; Arc</string>
@@ -49,7 +49,7 @@
     <string name="update_available">Pembaruan tersedia</string>
     <string name="update">Perbarui</string>
     <string name="dismiss_update">Abaikan pembaruan</string>
-    <string name="update_ready_to_install">AELOKIA v%1$s siap dipasang</string>
+    <string name="update_ready_to_install">Aelokia v%1$s siap dipasang</string>
     <!-- Settings -->
     <string name="settings">Pengaturan</string>
     <string name="settings_section_language">Bahasa</string>
@@ -102,12 +102,12 @@
     <string name="app_icon_default">\"Default\"</string>
     <string name="app_icon_default_sub">Electric Lime &amp; Obsidian Teal Asli</string>
     <string name="app_icon_desktop">Desktop</string>
-    <string name="app_icon_desktop_sub">Edisi AELOKIA Desktop Player</string>
+    <string name="app_icon_desktop_sub">Edisi Aelokia Desktop Player</string>
     <string name="app_icon_white">Putih Murni</string>
     <string name="app_icon_white_sub">Logo putih dengan garis strip hitam</string>
     <string name="app_icon_black">\"hitam obsidia\"</string>
     <string name="app_icon_black_sub">Logo hitam dengan garis strip putih</string>
-    <string name="settings_aelokia_theme">Tema Khas AELOKIA</string>
+    <string name="settings_aelokia_theme">Tema Khas Aelokia</string>
     <string name="settings_aelokia_theme_sub">Palet logo khusus • Electric Lime &amp; Obsidian Teal</string>
     <string name="settings_amoled">Mode AMOLED</string>
     <string name="settings_amoled_sub">Latar hitam pekat</string>
@@ -219,7 +219,7 @@
     <string name="settings_keep_lyrics_screen_awake">Jaga Layar Tetap Terjaga pada Lirik</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Cegah layar mati saat melihat lirik</string>
     <string name="settings_stop_on_recents">Hentikan Pemutaran Saat Ditutup dari Terbaru</string>
-    <string name="settings_stop_on_recents_on">Menghapus AELOKIA dari Terbaru akan menghentikan pemutaran</string>
+    <string name="settings_stop_on_recents_on">Menghapus Aelokia dari Terbaru akan menghentikan pemutaran</string>
     <string name="settings_stop_on_recents_off">Pemutaran berlanjut di latar belakang setelah menutup dari Terbaru</string>
     <string name="settings_pause_on_zero_volume">Jeda Pemutaran Saat Volume 0</string>
     <string name="settings_pause_on_zero_volume_desc">\"Jeda pemutaran secara otomatis saat volume media mencapai 0\"</string>
@@ -254,7 +254,7 @@
     <string name="storage_cache_last_cleared">Terakhir dibersihkan %1$s • %2$s dibebaskan</string>
     <string name="storage_cache_limit">Batas ukuran cache</string>
     <string name="storage_cache_limit_summary">Batas cache dipilih: %1$s • Maksimum tersedia: %2$s. Item cache terlama akan dihapus seperlunya; unduhan dikecualikan.</string>
-    <string name="storage_quality_note">Sampul menggunakan thumbnail lebih kecil saat memakai data seluler. Jika sampul resolusi tinggi sudah ada di cache, AELOKIA menggunakannya kembali tanpa mengunduh ulang.</string>
+    <string name="storage_quality_note">Sampul menggunakan thumbnail lebih kecil saat memakai data seluler. Jika sampul resolusi tinggi sudah ada di cache, Aelokia menggunakannya kembali tanpa mengunduh ulang.</string>
     <string name="storage_clear_cache">Bersihkan cache</string>
     <string name="storage_clear_cache_title">Bersihkan cache sampul dan audio?</string>
     <string name="storage_clear_cache_message">Tindakan ini menghapus cache sampul dan audio streaming. Musik yang diunduh tetap tersimpan di perangkat Anda.</string>
@@ -481,7 +481,7 @@
     <string name="dialog_clear_all_text">Ini menghapus kredensial, playlist, dan data cache. Tidak dapat dibatalkan.</string>
     <string name="dialog_clear_all_confirm">Hapus semua</string>
     <string name="dialog_disconnect_yt_title">Putuskan YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Playlist yang sudah dicerminkan ke akun tetap ada, tetapi AELOKIA berhenti menyinkronkan dan melupakan koneksi.</string>
+    <string name="dialog_disconnect_yt_text">Playlist yang sudah dicerminkan ke akun tetap ada, tetapi Aelokia berhenti menyinkronkan dan melupakan koneksi.</string>
     <string name="dialog_logout_title">Keluar dari Last.fm?</string>
     <string name="dialog_logout_text">Playlist dan data cache Anda tetap disimpan.</string>
     <!-- Settings Search -->
@@ -716,7 +716,7 @@
     <string name="menu_start_mix_short">Mulai mix</string>
     <string name="menu_audio_details">Detail audio</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">AELOKIA Jam</string>
+    <string name="settings_jam_title">Aelokia Jam</string>
     <string name="settings_jam_sub">Dengarkan bersama secara real-time \u2022 Buat atau gabung dengan kode</string>
     <!-- Playlists screen -->
     <string name="pl_sort_newest">Yang terbaru dulu</string>
@@ -987,7 +987,7 @@
     <string name="set_lfm_disc_title">Putuskan sambungan Last.fm?</string>
     <string name="set_lfm_disc_text">Permasalahan global terhenti. Statistik Anda beralih ke riwayat mendengarkan lokal — tidak ada yang dihapus.</string>
     <string name="set_lfm_disc_btn">Putuskan sambungan</string>
-    <string name="set_about_title">AELOKIA</string>
+    <string name="set_about_title">Aelokia</string>
     <string name="set_color_title">Warna Khusus</string>
     <string name="set_hue">Warna</string>
     <string name="set_sat">Saturasi</string>
@@ -996,7 +996,7 @@
     <string name="set_eq_enable">Aktifkan Ekualiser</string>
     <string name="set_eq_custom">Adat</string>
     <string name="set_yt_channel">Saluran YouTube</string>
-    <string name="set_yt_channel_sub">Pilih perpustakaan, suka &amp; riwayat saluran mana yang digunakan AELOKIA</string>
+    <string name="set_yt_channel_sub">Pilih perpustakaan, suka &amp; riwayat saluran mana yang digunakan Aelokia</string>
     <string name="set_yt_loading">Memuat saluran…</string>
     <string name="set_yt_empty_title">Tidak ada saluran yang ditemukan</string>
     <string name="set_yt_empty_sub">Periksa koneksi Anda, lalu coba lagi.</string>
@@ -1034,11 +1034,11 @@
     <string name="set_usb_old">Membutuhkan Android 10 atau lebih baru</string>
     <string name="set_usb_on">Arahkan usbdevfs ke DAC • Bit-Perfect mengaktifkan ini secara otomatis</string>
     <string name="set_usb_off">Mati • Membutuhkan USB DAC dan Bit-Perfect (atau tombol ini)</string>
-    <string name="set_yt_hist_on">Pada • lagu yang Anda dengarkan di AELOKIA, termasuk lossless &amp; unduhan, muncul di riwayat YouTube Music Anda</string>
-    <string name="set_yt_hist_off">Nonaktif • mendengarkan di AELOKIA tetap berada di luar riwayat YouTube Music Anda</string>
+    <string name="set_yt_hist_on">Pada • lagu yang Anda dengarkan di Aelokia, termasuk lossless &amp; unduhan, muncul di riwayat YouTube Music Anda</string>
+    <string name="set_yt_hist_off">Nonaktif • mendengarkan di Aelokia tetap berada di luar riwayat YouTube Music Anda</string>
     <string name="set_discord_title">Kehadiran Kaya Perselisihan</string>
     <string name="set_discord_on">Di • trek, kualitas, dan sampul Anda ditampilkan di profil Discord Anda</string>
-    <string name="set_discord_off">Nonaktif • AELOKIA tetap berada di luar profil Discord Anda</string>
+    <string name="set_discord_off">Nonaktif • Aelokia tetap berada di luar profil Discord Anda</string>
     <string name="set_discord_paused_title">Tampilkan Saat Dijeda</string>
     <string name="set_discord_paused_on">Aktif • kartu Dijeda tetap tampil hingga 10 menit</string>
     <string name="set_discord_paused_off">Nonaktif • kartu langsung hilang saat Anda menjeda</string>
@@ -1062,9 +1062,9 @@
     <string name="toast_sync_fail">Sinkronisasi daftar putar gagal: %1$s</string>
     <string name="toast_synced">Daftar putar %1$d yang disinkronkan dari JSON lokal</string>
     <string name="toast_restored">Daftar putar %1$d yang dipulihkan%2$s</string>
-    <string name="toast_newer_backup">Cadangan ini dibuat dengan versi AELOKIA yang lebih baru</string>
-    <string name="toast_not_backup">File itu tidak terlihat seperti cadangan AELOKIA</string>
-    <string name="toast_not_json">Itu bukan JSON cadangan atau playlist AELOKIA</string>
+    <string name="toast_newer_backup">Cadangan ini dibuat dengan versi Aelokia yang lebih baru</string>
+    <string name="toast_not_backup">File itu tidak terlihat seperti cadangan Aelokia</string>
+    <string name="toast_not_json">Itu bukan JSON cadangan atau playlist Aelokia</string>
     <string name="toast_empty_file">File yang dipilih kosong atau tidak dapat dibaca</string>
     <string name="toast_restore_fail">Pemulihan gagal: %1$s</string>
     <string name="toast_restore_read">Pulihkan kesalahan baca: %1$s</string>
@@ -1308,7 +1308,7 @@
     <string name="lyshare_color_white">Putih</string>
     <string name="lyshare_color_black">Hitam</string>
     <string name="lyshare_color_accent">Aksen</string>
-    <string name="lyshare_color_brand">AELOKIA Lime</string>
+    <string name="lyshare_color_brand">Aelokia Lime</string>
     <string name="lyshare_accessibility_line_selected">Dipilih, baris %1$d dari %2$d</string>
     <string name="lyshare_accessibility_line_unselected">Baris %1$d dari %2$d</string>
     <!-- Remaining screen strings -->
@@ -1429,8 +1429,8 @@
     <string name="autoeq_gain_label">Gain (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Koreksi diterapkan oleh AELOKIA (mengubah sampel, mixer Android tetap dilewati)</string>
-    <string name="signal_verdict_direct_eq">Mixer Android dilewati. AELOKIA menerapkan koreksi AutoEQ Anda, lalu sampel langsung dikirim ke HAL.</string>
+    <string name="signal_detail_autoeq">Koreksi diterapkan oleh Aelokia (mengubah sampel, mixer Android tetap dilewati)</string>
+    <string name="signal_verdict_direct_eq">Mixer Android dilewati. Aelokia menerapkan koreksi AutoEQ Anda, lalu sampel langsung dikirim ke HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
     <!-- Recommendations -->
     <string name="settings_section_recommendations">Rekomendasi</string>
@@ -1455,7 +1455,7 @@
     <string name="recognize_identifying">Mengidentifikasi…</string>
     <string name="recognize_cancel">Batal</string>
     <string name="recognize_close">Tutup</string>
-    <string name="recognize_search">Cari di AELOKIA</string>
+    <string name="recognize_search">Cari di Aelokia</string>
     <string name="recognize_error_playback">Lagu ini tidak dapat dibuka. Periksa koneksi Anda dan coba lagi.</string>
     <string name="recognize_retry">Coba lagi</string>
     <string name="recognize_open_settings">Buka pengaturan</string>

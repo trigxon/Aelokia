@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensitet"</string>
     <string name="profile_join_support" formatted="false">"Bli med brukerstøtte"</string>
-    <string name="set_sync_library_sub" formatted="false">"Hold YT musikkbiblioteket ditt synkronisert med AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Hold YT musikkbiblioteket ditt synkronisert med Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KIKK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm tillater bare scrobbling gjennom en signert økt, og den eneste måten å få tak i en nettleser uten passordet. Den sendes en gang, direkte til Last.fm over HTTPS, og er aldri stor."</string>
     <string name="set_sync_retry" formatted="false">"Siste passasje feilet - vil forsøke på nytt automatisk"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Aktiv og tilkoblet</string>
     <string name="addon_active_connected_info">Aktiv og tilkoblet • %1$s</string>
     <string name="lyrics_contribute">Bidra med sangtekster</string>
-    <string name="lyrics_contribute_on">Del synkroniserte tekster og sangkoder appen funn med AELOKIA Lyrics</string>
+    <string name="lyrics_contribute_on">Del synkroniserte tekster og sangkoder appen funn med Aelokia Lyrics</string>
     <string name="lyrics_contribute_off">Ingenting deles</string>
     <string name="jiosaavn_enabled_sub">Aktivert • nativ JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Deaktivert • JioSaavn vil ikke bli brukt</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Lokale data</string>
     <string name="stats_import_hint">Importer dine ListenBrainz direkte til lokale stater.</string>
     <string name="stats_empty">Din neste høre starter historien</string>
-    <string name="stats_empty_local">Spill musikk i AELOKIA, eller lagre ListenBrainz historie fra Innstillinger -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Spill musikk i Aelokia, eller lagre ListenBrainz historie fra Innstillinger -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Det er ingen daterte lytter i dette området. Prøv hele tiden eller velg en annen kilde.</string>
     <string name="stats_timeline">Lytter tidslinjen</string>
     <string name="stats_bar_hint">Trykk på en søyle for å se verdien</string>

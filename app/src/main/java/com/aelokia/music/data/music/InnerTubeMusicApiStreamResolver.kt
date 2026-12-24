@@ -1214,7 +1214,7 @@ internal fun InnerTubeMusicApi.pruneStreamCache() {
 
 internal suspend fun InnerTubeMusicApi.preWarmPlaybackImpl() {
         // Only warm visitorData/web config on IO; initializing WebView on cold start
-        // triggered Chromium init ANRs (AELOKIA-ANDROID-109 / AELOKIA-ANDROID-1ME).
+        // triggered Chromium init ANRs (Aelokia-ANDROID-109 / Aelokia-ANDROID-1ME).
         // BotGuardTokenGenerator.mintToken() creates the WebView lazily when needed.
         runCatching { getWebConfig() }
     }

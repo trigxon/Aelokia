@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"India"</string>
     <string name="player_intensity" formatted="false">"Intensity"</string>
     <string name="profile_join_support" formatted="false">"Join Support"</string>
-    <string name="set_sync_library_sub" formatted="false">"Keep your YT Music library in sync with AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Keep your YT Music library in sync with Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm only allows scrobbling through a signed session, and the only way to get one without a browser is with your password. It\'s sent once, directly to Last.fm over HTTPS, and never stored."</string>
     <string name="set_sync_retry" formatted="false">"Last pass failed — will retry automatically"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Active and connected</string>
     <string name="addon_active_connected_info">Active and connected • %1$s</string>
     <string name="lyrics_contribute">Contribute lyrics</string>
-    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with AELOKIA Lyrics</string>
+    <string name="lyrics_contribute_on">Share synced lyrics and song codes the app finds with Aelokia Lyrics</string>
     <string name="lyrics_contribute_off">Nothing is shared</string>
     <string name="jiosaavn_enabled_sub">Enabled • native JioSaavn fallback</string>
     <string name="jiosaavn_disabled_sub">Disabled • JioSaavn will not be used</string>
@@ -341,7 +341,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Local data</string>
     <string name="stats_import_hint">Import your ListenBrainz listens directly into Local stats.</string>
     <string name="stats_empty">Your next listen starts the story</string>
-    <string name="stats_empty_local">Play music in AELOKIA, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Play music in Aelokia, or save your ListenBrainz history from Settings -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">There are no dated listens in this range. Try All Time or choose another source.</string>
     <string name="stats_timeline">Listening timeline</string>
     <string name="stats_bar_hint">Tap a bar to see its value</string>

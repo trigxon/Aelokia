@@ -1,11 +1,25 @@
 # Changelog
 
+## [5.7.0] - 2026-12-24
+
+### ✨ What's New
+
+* **Engineering credit at launch:** Cold start now signs the splash with a premium credit block under the emblem — **ENGINEERED BY · ARK DURRANI · DEVELOPER PATHAN** — with the alias in gold, refined letterspacing, and a hairline gold accent, fading out with the splash-to-header morph so it never lingers.
+* **Support Us in Quick Actions:** The account / quick actions menu now has a dedicated **Support Us** entry that opens the full support card — Buy Me a Coffee, GitHub star and the verified USDT copy — with the close button available immediately (no countdown).
+* **Wrapped, on brand:** Aelokia Wrapped now shows the real Aelokia emblem (same art as the launcher and splash) everywhere the old wave glyph appeared — story header, intro badge, loading and empty states.
+* **Aelokia, properly cased:** The app name is now **Aelokia** everywhere — launcher, widgets, notifications, Discord presence, lyrics share cards, Wrapped, diagnostics and every localized string — replacing the all-caps AELOKIA styling.
+
+### 🛠️ Technical
+
+* versionCode 45 · versionName 5.7.0
+* Brand rename protected the release-signing crypto material and the `AELOKIA_THEME` datastore key identifier, which stay byte-for-byte identical for compatibility with existing installs.
+
 ## [5.6.0] - 2026-12-24
 
 ### ✨ What's New
 
 * **More Apps from Us, curated:** The section now lists exactly our two projects — **Aelokia Web** (aelokia.vercel.app) and **JEE ADV OSINT** (jee-adv-osint.vercel.app) — each opening in the browser with one tap. The Aelokia Web row uses the real launcher mark and follows your selected app-icon variant.
-* **Premium launch wordmark:** On cold start, the Aelokia emblem is now followed by the AELOKIA wordmark and a refined tagline — *Your music, elevated.* — in the launch brand's violet, fading gracefully with the header morph.
+* **Premium launch wordmark:** On cold start, the Aelokia emblem is now followed by the Aelokia wordmark and a refined tagline — *Your music, elevated.* — in the launch brand's violet, fading gracefully with the header morph.
 
 ### 🛠️ Technical
 
@@ -94,7 +108,7 @@
 ## [5.0.0] - 2026-10-30
 
 ### Added & Improved
-- **AELOKIA Jam (Listen Together & Live Chat):** Host or join real-time synchronized listening rooms with friends, featuring low-latency playback sync, shared queue control, and built-in live room chat.
+- **Aelokia Jam (Listen Together & Live Chat):** Host or join real-time synchronized listening rooms with friends, featuring low-latency playback sync, shared queue control, and built-in live room chat.
 - **Synced Music & Podcast Videos (With Lossless Audio):** Watch full Official Music Videos and video podcasts directly inside the player via a native high-frame-rate video surface, seamlessly synchronized to your active Hi-Res Lossless FLAC or Opus audio stream without sacrificing audio fidelity.
 - **Native Spotify Integration & Canvas:** Connect your Spotify account for native one-tap playlist and liked-track transfers alongside looping high-resolution Spotify Canvas visuals inside Now Playing.
 - **Full Podcast Support:** Browse, stream, and follow podcast shows and episodes with dedicated episode queues, chapter navigation, and persistent playback progress.
@@ -124,7 +138,7 @@
 ## [4.3.0] - 2026-10-17
 
 ### Added & Improved
-- **Share Lyrics Card:** Select up to 5 lines from synced or plain lyrics to generate styled lyric cards. Choose between Song Mode (album art header + track metadata + lyrics) and Lyrics Mode (clean typography), customize with dynamic palette extraction (cover tones, dominant, muted, dark, accent, or AELOKIA Lime), and export via the system share sheet or save directly to Pictures/Aelokia with full multilingual font rendering (Latin, Devanagari, Arabic, CJK).
+- **Share Lyrics Card:** Select up to 5 lines from synced or plain lyrics to generate styled lyric cards. Choose between Song Mode (album art header + track metadata + lyrics) and Lyrics Mode (clean typography), customize with dynamic palette extraction (cover tones, dominant, muted, dark, accent, or Aelokia Lime), and export via the system share sheet or save directly to Pictures/Aelokia with full multilingual font rendering (Latin, Devanagari, Arabic, CJK).
 - **Lyrics Romanization & Translation:** Added inline romanization and real-time translation support for non-Latin scripts directly within the lyrics view.
 - **Expanded Lyrics Providers:** Integrated additional lyrics sources for broader catalog coverage, higher match rates, and more reliable synced timestamps.
 - **Faster Playback & Multi-Provider Addons:** Optimized stream initialization for faster playback startup and introduced simultaneous multi-provider addon support for an expanded, unified library.

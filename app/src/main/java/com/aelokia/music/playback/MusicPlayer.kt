@@ -235,7 +235,7 @@ class MusicPlayer @Inject constructor(
     private val streamResolutionWakeLock by lazy {
         (appContext.getSystemService(Context.POWER_SERVICE) as? PowerManager)?.newWakeLock(
             PowerManager.PARTIAL_WAKE_LOCK,
-            "AELOKIA:StreamResolutionWakeLock",
+            "Aelokia:StreamResolutionWakeLock",
         )?.apply { setReferenceCounted(false) }
     }
     internal val extractorsFactory: ExtractorsFactory by lazy {
@@ -2412,7 +2412,7 @@ class MusicPlayer @Inject constructor(
         autoMixCoord.deckSink = { deck -> playerToSink[deck]?.autoMixTaps }
         setupSpatializerListener()
         // Offload SharedPreferences disk read and session JSON decode off the main thread
-        // to avoid MainThreadStallException (AELOKIA-ANDROID-CA) on large queues.
+        // to avoid MainThreadStallException (Aelokia-ANDROID-CA) on large queues.
         runCatching { restorePlaybackSessionAsync() }.onFailure { error ->
             android.util.Log.e("MusicPlayer", "Async playback restore launch failed", error)
         }
@@ -2993,7 +2993,7 @@ class MusicPlayer @Inject constructor(
 
     fun play(
         track: PlayableTrack,
-        sourceLabel: String = "AELOKIA",
+        sourceLabel: String = "Aelokia",
         startRadio: Boolean = true,
         startPositionMs: Long = 0L,
         playWhenReady: Boolean = true,
@@ -3031,7 +3031,7 @@ class MusicPlayer @Inject constructor(
     fun playQueue(
         tracks: List<PlayableTrack>,
         startIndex: Int = 0,
-        sourceLabel: String = "AELOKIA",
+        sourceLabel: String = "Aelokia",
         startShuffled: Boolean = false,
         enableRadioContinuation: Boolean = false,
     ) {
@@ -3098,7 +3098,7 @@ class MusicPlayer @Inject constructor(
         tracks: List<PlayableTrack>,
         startIndex: Int,
         endlessDiscover: Boolean,
-        sourceLabel: String = if (endlessDiscover) "Discover" else "AELOKIA",
+        sourceLabel: String = if (endlessDiscover) "Discover" else "Aelokia",
         startShuffled: Boolean = false,
         enableRadioContinuation: Boolean = false,
         preserveQueueOrder: Boolean = false,

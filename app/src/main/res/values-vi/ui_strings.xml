@@ -189,7 +189,7 @@
     <string name="set_india" formatted="false">"Ấn Độ"</string>
     <string name="player_intensity" formatted="false">"Cường độ"</string>
     <string name="profile_join_support" formatted="false">"Tham gia hỗ trợ"</string>
-    <string name="set_sync_library_sub" formatted="false">"Giữ thư viện YT Music của bạn được đồng bộ hóa với AELOKIA"</string>
+    <string name="set_sync_library_sub" formatted="false">"Giữ thư viện YT Music của bạn được đồng bộ hóa với Aelokia"</string>
     <string name="player_kick_cue_value_ms">"KICK CUE +%1$sms"</string>
     <string name="auth_lastfm_password_privacy_sub" formatted="false">"Last.fm chỉ cho phép tìm kiếm thông qua phiên đã ký và cách duy nhất để có được một phiên mà không cần trình duyệt là sử dụng mật khẩu của bạn. Nó được gửi một lần, trực tiếp tới Last.fm qua HTTPS và không bao giờ được lưu trữ."</string>
     <string name="set_sync_retry" formatted="false">"Lần vượt qua cuối cùng không thành công - sẽ tự động thử lại"</string>
@@ -325,7 +325,7 @@
     <string name="addon_active_connected">Đang hoạt động và được kết nối</string>
     <string name="addon_active_connected_info">Đang hoạt động và được kết nối • %1$s</string>
     <string name="lyrics_contribute">Đóng góp lời bài hát</string>
-    <string name="lyrics_contribute_on">Chia sẻ lời bài hát và mã bài hát đã được đồng bộ hóa mà ứng dụng tìm thấy với Lời bài hát AELOKIA</string>
+    <string name="lyrics_contribute_on">Chia sẻ lời bài hát và mã bài hát đã được đồng bộ hóa mà ứng dụng tìm thấy với Lời bài hát Aelokia</string>
     <string name="lyrics_contribute_off">Không có gì được chia sẻ</string>
     <string name="jiosaavn_enabled_sub">Đã bật • dự phòng JioSaavn gốc</string>
     <string name="jiosaavn_disabled_sub">Đã tắt • JioSaavn sẽ không được sử dụng</string>
@@ -340,7 +340,7 @@
     <string name="stats_import_title">ListenBrainz -&gt; Dữ liệu cục bộ</string>
     <string name="stats_import_hint">Nhập trực tiếp bản nghe ListenBrainz của bạn vào số liệu thống kê cục bộ.</string>
     <string name="stats_empty">Lần nghe tiếp theo của bạn bắt đầu câu chuyện</string>
-    <string name="stats_empty_local">Phát nhạc trong AELOKIA hoặc lưu lịch sử ListenBrainz của bạn từ Cài đặt -&gt; Scrobblers -&gt; ListenBrainz.</string>
+    <string name="stats_empty_local">Phát nhạc trong Aelokia hoặc lưu lịch sử ListenBrainz của bạn từ Cài đặt -&gt; Scrobblers -&gt; ListenBrainz.</string>
     <string name="stats_empty_remote">Không có ngày nghe trong phạm vi này. Hãy thử Mọi lúc hoặc chọn một nguồn khác.</string>
     <string name="stats_timeline">Dòng thời gian nghe</string>
     <string name="stats_bar_hint">Nhấn vào một thanh để xem giá trị của nó</string>

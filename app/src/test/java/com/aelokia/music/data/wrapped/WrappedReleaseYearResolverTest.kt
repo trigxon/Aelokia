@@ -409,7 +409,7 @@ class WrappedReleaseYearResolverTest {
     }
     @Test
     fun resolveAllRunsMatchingOnWorkDispatcherNotCallerThread() = runTest {
-        // Regression for AELOKIA-ANDROID-3: matching must never run on the caller's (main) thread.
+        // Regression for Aelokia-ANDROID-3: matching must never run on the caller's (main) thread.
         val dir = Files.createTempDirectory("ry_dispatcher_test").toFile()
         val extraPrefs = mockk<ExtraScrobblerPreferences>(relaxed = true)
         coEvery { extraPrefs.current(any()) } returns ScrobblerAccount()

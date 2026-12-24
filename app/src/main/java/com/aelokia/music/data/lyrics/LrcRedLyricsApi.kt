@@ -104,7 +104,7 @@ class LrcRedLyricsApi @Inject constructor(
     private suspend fun fetchUrl(url: String): String? {
         val request = Request.Builder()
             .url(url)
-            .header("User-Agent", "AELOKIA-Android/1.0 (https://github.com/trigxon/Aelokia)")
+            .header("User-Agent", "Aelokia-Android/1.0 (https://github.com/trigxon/Aelokia)")
             .header("Accept", "*/*")
             .get()
             .build()
