@@ -110,7 +110,7 @@ fun providerForSource(source: String?): com.aelokia.music.data.local.LyricsProvi
     if (source.isNullOrBlank()) return null
     val s = source.lowercase()
     return when {
-        s.startsWith("aelokia") -> com.aelokia.music.data.local.LyricsProvider.Aelokia
+        s.startsWith("aelokia") -> com.aelokia.music.data.local.LyricsProvider.AELOKIA
         s.startsWith("lrc.red") -> com.aelokia.music.data.local.LyricsProvider.LRC_RED
         s.startsWith("apple music") -> com.aelokia.music.data.local.LyricsProvider.APPLE_MUSIC
         s.startsWith("betterlyrics") -> com.aelokia.music.data.local.LyricsProvider.BETTER_LYRICS
@@ -562,7 +562,7 @@ class LyricsRepository @Inject constructor(
             // as the top fallback so a word-synced hit from anywhere else still
             // wins.
             val headStartProvider = if (preferred == com.aelokia.music.data.local.LyricsProvider.AUTO) {
-                com.aelokia.music.data.local.LyricsProvider.Aelokia
+                com.aelokia.music.data.local.LyricsProvider.AELOKIA
             } else {
                 preferred
             }
@@ -596,7 +596,7 @@ class LyricsRepository @Inject constructor(
             val wordResult = withTimeoutOrNull(RACE_TOTAL_MS) {
                 coroutineScope {
                     val requests = mutableListOf<Deferred<LyricsResult.Success?>>()
-                    if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.Aelokia)) {
+                    if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.AELOKIA)) {
                         requests.add(async<LyricsResult.Success?> { fetchWordFromAelokia(title, artist, album, durationSeconds, recordingIsrc, effectiveVideoId) })
                     }
                     if (!excludedProviders.contains(com.aelokia.music.data.local.LyricsProvider.LRC_RED)) {
@@ -840,7 +840,7 @@ class LyricsRepository @Inject constructor(
         isrc: String?,
         biniHit: BiniHit?,
     ): LyricsResult.Success? = when (preferred) {
-        com.aelokia.music.data.local.LyricsProvider.Aelokia ->
+        com.aelokia.music.data.local.LyricsProvider.AELOKIA ->
             fetchWordFromAelokia(title, artist, album, durationSeconds, isrc, videoId)
         com.aelokia.music.data.local.LyricsProvider.LRC_RED ->
             fetchWordFromLrcRed(title, artist, album, durationSeconds, isrc, biniHit, videoId)

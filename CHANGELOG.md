@@ -12,7 +12,7 @@
 ### 🛠️ Technical
 
 * versionCode 45 · versionName 5.7.0
-* Brand rename protected the release-signing crypto material and the `AELOKIA_THEME` datastore key identifier, which stay byte-for-byte identical for compatibility with existing installs.
+* Brand rename protected the release-signing crypto material, the `AELOKIA_THEME` datastore key identifier and the legacy `Music/AELOKIA` download folder name, which stay byte-for-byte identical so existing installs keep their settings, secrets and downloaded files.
 
 ## [5.6.0] - 2026-12-24
 
