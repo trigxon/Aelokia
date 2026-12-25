@@ -115,13 +115,24 @@ fun LoginScreen(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center,
             ) {
-                Box(Modifier.padding(bottom = 12.dp), contentAlignment = Alignment.Center) {
-                    Surface(shape = RoundedCornerShape(24.dp), color = MaterialTheme.colorScheme.primaryContainer) {
-                        Icon(
-                            imageVector = Icons.Rounded.MusicNote,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                            modifier = Modifier.padding(16.dp).size(32.dp),
+                // Brand mark: the real Aelokia logo on its launcher background
+                // so the very first screen new users see carries the actual
+                // identity - sized to read clearly without crowding the
+                // sign-in actions below.
+                Box(Modifier.padding(bottom = 16.dp), contentAlignment = Alignment.Center) {
+                    Surface(
+                        shape = RoundedCornerShape(28.dp),
+                        color = androidx.compose.ui.res.colorResource(com.aelokia.music.R.color.ic_launcher_background),
+                        modifier = Modifier.size(88.dp),
+                        shadowElevation = 6.dp,
+                    ) {
+                        androidx.compose.foundation.Image(
+                            painter = androidx.compose.ui.res.painterResource(
+                                com.aelokia.music.R.drawable.ic_launcher_logo,
+                            ),
+                            contentDescription = "Aelokia",
+                            contentScale = androidx.compose.ui.layout.ContentScale.Fit,
+                            modifier = Modifier.fillMaxSize().padding(14.dp),
                         )
                     }
                 }

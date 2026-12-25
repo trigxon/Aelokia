@@ -172,7 +172,7 @@ fun AelokiaJamSheet(
                 ) {
                     Box(
                         modifier = Modifier
-                            .size(32.dp)
+                            .size(40.dp)
                             .clip(CircleShape)
                             .background(LimeAccent),
                         contentAlignment = Alignment.Center,
@@ -181,7 +181,7 @@ fun AelokiaJamSheet(
                             painter = painterResource(id = R.drawable.ic_aelokia_logo_mono),
                             contentDescription = null,
                             tint = DarkTeal,
-                            modifier = Modifier.size(18.dp),
+                            modifier = Modifier.size(25.dp),
                         )
                     }
                     Column {
