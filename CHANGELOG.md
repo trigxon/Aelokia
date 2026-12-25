@@ -1,5 +1,19 @@
 # Changelog
 
+## [5.8.0] - 2026-12-25
+
+### ✨ What's New
+
+* **Animated cold start:** The launch brand now visibly animates in — the emblem breathes up from exactly the system-splash geometry while the ENGINEERED BY / ARK DURRANI / DEVELOPER PATHAN credit lines rise into place in a smooth stagger, then everything fades out in sync with the splash-to-header morph. No static frames, no abrupt appearance or disappearance.
+* **Make My Own Server (Aelokia Jam):** Custom Server Settings gains a dedicated self-hosting setup — a 4-step protocol guide (host, wss:// endpoint, JSON envelopes, optional /rooms directory), a **live Test Connection** handshake probe with latency readout, and one-tap Save & Use / Reset to default, all wired to the same server preference.
+* **Compact Quick Actions:** The account menu is tighter — slimmer rows, smaller icons and a trimmed profile section — so every quick action including Support Us fits the initial viewport without scrolling. The Support card sheet is also sized to keep the message and both action buttons together on screen.
+* **Bigger Wrapped emblem:** The Aelokia emblem in Wrapped is now ~2× more prominent — the source art's 42% transparent padding is trimmed and the display sizes raised (header 26→30 dp, intro badge 62→70%, loading 56→64 dp, empty state 40→44 dp) with original proportions, clarity and centering preserved.
+
+### 🛠️ Technical
+
+* versionCode 46 · versionName 5.8.0
+* Server probe opens a throwaway WebSocket (6 s timeout) and never touches the active jam session; the entrance animation starts at the exact splash geometry so the system-splash handoff stays seamless.
+
 ## [5.7.0] - 2026-12-24
 
 ### ✨ What's New

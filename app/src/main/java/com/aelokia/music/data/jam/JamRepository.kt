@@ -16,8 +16,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.isActive
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.decodeFromJsonElement
@@ -77,6 +80,15 @@ sealed interface RemotePlaybackEvent {
         override val fromUserId: String? = null
     }
 }
+
+/** Result of a one-shot handshake probe used by the "Make My Own Server" setup. */
+data class JamServerProbe(
+    val reachable: Boolean,
+    /** Round-trip ms until the WebSocket handshake completed; 0 on failure. */
+    val latencyMs: Long = 0L,
+    /** Human-readable failure reason; null on success. */
+    val error: String? = null,
+)
 
 @Singleton
 class JamRepository @Inject constructor(
@@ -149,6 +161,49 @@ class JamRepository @Inject constructor(
 
     fun clearNotice() {
         _notice.value = null
+    }
+
+    /**
+     * Opens a throwaway WebSocket to [url] to verify a self-hosted server
+     * before the user commits to it. It never touches the active session and
+     * always closes the probe socket, whatever the outcome.
+     */
+    suspend fun probeServer(url: String): JamServerProbe = withContext(Dispatchers.IO) {
+        val trimmed = url.trim()
+        if (!trimmed.startsWith("ws://", ignoreCase = true) && !trimmed.startsWith("wss://", ignoreCase = true)) {
+            return@withContext JamServerProbe(reachable = false, error = "URL must start with ws:// or wss://")
+        }
+        val startedAt = System.currentTimeMillis()
+        val opened = CompletableDeferred<Unit>()
+        val socket = try {
+            okHttpClient.newWebSocket(
+                Request.Builder().url(trimmed).build(),
+                object : WebSocketListener() {
+                    override fun onOpen(webSocket: WebSocket, response: Response) {
+                        opened.complete(Unit)
+                    }
+
+                    override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
+                        opened.completeExceptionally(t)
+                    }
+                },
+            )
+        } catch (e: Exception) {
+            return@withContext JamServerProbe(reachable = false, error = e.message ?: e.javaClass.simpleName)
+        }
+        try {
+            withTimeout(6_000L) { opened.await() }
+            JamServerProbe(reachable = true, latencyMs = System.currentTimeMillis() - startedAt)
+        } catch (e: Exception) {
+            val message = if (e is TimeoutCancellationException) {
+                "Handshake timed out after 6 s"
+            } else {
+                e.message ?: e.javaClass.simpleName
+            }
+            JamServerProbe(reachable = false, error = message)
+        } finally {
+            socket.cancel()
+        }
     }
 
     private var activeWebSocket: WebSocket? = null

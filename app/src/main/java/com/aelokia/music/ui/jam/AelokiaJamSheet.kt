@@ -24,10 +24,12 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.AccountCircle
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Dns
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Group
@@ -52,6 +54,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.RadioButtonDefaults
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
 import androidx.compose.material3.TabRowDefaults
@@ -127,6 +130,7 @@ fun AelokiaJamSheet(
     var selectedTabIndex by remember { mutableIntStateOf(0) }
     var chatInputText by remember { mutableStateOf("") }
     var showAdvancedServer by remember { mutableStateOf(false) }
+    var showMakeServerSheet by remember { mutableStateOf(false) }
     var customServerUrlInput by remember(uiState.serverUrl) { mutableStateOf(uiState.serverUrl) }
 
     val chatListState = rememberLazyListState()
@@ -463,6 +467,49 @@ fun AelokiaJamSheet(
                             .padding(vertical = 4.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
+                        // Dedicated self-hosting setup: protocol guide, live
+                        // handshake test and one-tap apply for a user's own
+                        // server, all wired to the same server preference.
+                        Surface(
+                            onClick = { showMakeServerSheet = true },
+                            shape = RoundedCornerShape(18.dp),
+                            color = MaterialTheme.colorScheme.surfaceContainerHighest,
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(36.dp)
+                                        .clip(CircleShape)
+                                        .background(MaterialTheme.colorScheme.primaryContainer),
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        Icons.Rounded.Dns,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                                        modifier = Modifier.size(18.dp),
+                                    )
+                                }
+                                Spacer(Modifier.width(12.dp))
+                                Column(Modifier.weight(1f)) {
+                                    Text("Make My Own Server", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+                                    Text(
+                                        "Guide, test and connect to your own Jam server",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    )
+                                }
+                                Icon(
+                                    Icons.AutoMirrored.Rounded.KeyboardArrowRight,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }
                         OutlinedTextField(
                             value = customServerUrlInput,
                             onValueChange = { customServerUrlInput = it },
@@ -882,5 +929,24 @@ fun AelokiaJamSheet(
 
             Spacer(modifier = Modifier.height(16.dp))
         }
+    }
+
+    if (showMakeServerSheet) {
+        AelokiaMakeServerSheet(
+            initialUrl = customServerUrlInput,
+            onApply = { url ->
+                customServerUrlInput = url
+                viewModel.setCustomServerUrl(url)
+                showMakeServerSheet = false
+                Toast.makeText(context, "Server URL saved", Toast.LENGTH_SHORT).show()
+            },
+            onResetDefault = {
+                customServerUrlInput = JamRepository.DEFAULT_JAM_SERVER_WS
+                viewModel.resetServerUrl()
+                Toast.makeText(context, "Reset to default server", Toast.LENGTH_SHORT).show()
+            },
+            onDismiss = { showMakeServerSheet = false },
+            probeServer = { url -> viewModel.probeServer(url) },
+        )
     }
 }

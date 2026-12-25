@@ -250,6 +250,9 @@ class AelokiaJamViewModel @Inject constructor(
         }
     }
 
+    /** Verifies a self-hosted server before committing to it (Make My Own Server). */
+    suspend fun probeServer(url: String): com.aelokia.music.data.jam.JamServerProbe = jamRepository.probeServer(url)
+
     fun togglePlayback() {
         val isAllowed = !uiState.value.isConnected || uiState.value.isHost || uiState.value.roomMode == JamProtocolConstants.MODE_COLLABORATIVE
         // Resuming is always allowed; only pausing is locked during the cooldown.

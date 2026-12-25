@@ -328,7 +328,7 @@ fun WrappedPreparationScreen(
                     painter = painterResource(R.drawable.wrapped_logo_default),
                     contentDescription = "Aelokia",
                     modifier = Modifier
-                        .size(56.dp)
+                        .size(64.dp)
                         .graphicsLayer {
                             transformOrigin = TransformOrigin.Center
                             scaleX = logoScale.value
@@ -412,7 +412,7 @@ private fun WrappedEmptyScreen(
                 Image(
                     painter = painterResource(R.drawable.wrapped_logo_default),
                     contentDescription = "Aelokia",
-                    modifier = Modifier.size(40.dp),
+                    modifier = Modifier.size(44.dp),
                 )
                 Text(
                     text = "No listening history yet for $year",

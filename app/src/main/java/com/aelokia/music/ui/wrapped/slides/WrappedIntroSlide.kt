@@ -96,7 +96,7 @@ private fun IntroMark(side: Dp, animated: Boolean, clock: () -> Long) {
         )
         Image(
             painterResource(R.drawable.wrapped_logo_default), contentDescription = null,
-            modifier = Modifier.fillMaxSize(0.62f).pop(clock, animated, delayMs = 130, durationMs = 860, rise = 12.dp),
+            modifier = Modifier.fillMaxSize(0.70f).pop(clock, animated, delayMs = 130, durationMs = 860, rise = 12.dp),
         )
     }
 }

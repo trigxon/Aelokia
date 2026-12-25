@@ -60,6 +60,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlin.math.PI
+import kotlin.math.sin
 import androidx.compose.ui.unit.toIntSize
 import androidx.compose.ui.unit.toSize
 import androidx.core.splashscreen.SplashScreenViewProvider
@@ -130,6 +132,21 @@ private const val MorphDuration = 300
 private const val FlightDuration = 650
 private val MorphEnd = MorphDuration.toFloat() / (MorphDuration + FlightDuration)
 
+// Entrance choreography. The emblem starts at exactly the system-splash
+// geometry (seamless handoff), breathes up by EmblemBloomAmplitude and back,
+// while the credit lines rise into place over staggered windows — so the
+// whole brand block visibly animates in before the exit morph begins.
+private const val EntranceDuration = 600
+private const val EmblemBloomAmplitude = 0.06f
+
+private fun staggerFraction(progress: Float, start: Float, end: Float): Float =
+    ((progress - start) / (end - start)).coerceIn(0f, 1f)
+
+private fun Modifier.creditRise(fraction: Float, slideDp: Float = 12f): Modifier = graphicsLayer {
+    alpha = fraction
+    translationY = (1f - fraction) * slideDp.dp.toPx()
+}
+
 private fun morphFraction(progress: Float) =
     FastOutSlowInEasing.transform((progress / MorphEnd).coerceIn(0f, 1f))
 
@@ -146,6 +163,7 @@ internal fun LaunchBrandHost(
     val visible = rememberSaveable { mutableStateOf(true) }
     val launch = remember { LaunchBrandState(visible) }
     val progress = remember { Animatable(0f) }
+    val entrance = remember { Animatable(0f) }
     val background = MaterialTheme.colorScheme.background
     val splashBackground = colorResource(R.color.splash_background)
     val iconBackground = colorResource(appIcon.backgroundRes)
@@ -192,6 +210,13 @@ internal fun LaunchBrandHost(
             view?.removeCallbacks(remove)
             provider?.remove()
         }
+    }
+    // Entrance runs as the brand first appears, strictly before the exit
+    // morph (750 ms hold), so the sequence reads as launch → settle → fly.
+    LaunchedEffect(Unit) {
+        if (!visible.value) return@LaunchedEffect
+        withFrameNanos { }
+        entrance.animateTo(1f, tween(EntranceDuration, easing = FastOutSlowInEasing))
     }
     LaunchedEffect(Unit) {
         if (!visible.value) return@LaunchedEffect
@@ -245,11 +270,18 @@ internal fun LaunchBrandHost(
                             Modifier.matchParentSize().graphicsLayer {
                                 val source = sourceBounds
                                 val initial = initialBounds ?: source
+                                // Seamless handoff: the bloom starts at 1.0 (the
+                                // exact system-splash geometry), grows to 1.06 and
+                                // settles back as the launch brand appears.
+                                val bloom = 1f + EmblemBloomAmplitude * sin(PI.toFloat() * entrance.value)
                                 if (source != null && initial != null) {
                                     translationX = initial.center.x - source.center.x
                                     translationY = initial.center.y - source.center.y
-                                    scaleX = initial.width / source.width
-                                    scaleY = initial.height / source.height
+                                    scaleX = initial.width / source.width * bloom
+                                    scaleY = initial.height / source.height * bloom
+                                } else {
+                                    scaleX = bloom
+                                    scaleY = bloom
                                 }
                                 alpha = 1f - morphFraction(progress.value)
                             }.drawBehind {
@@ -263,8 +295,9 @@ internal fun LaunchBrandHost(
                         Box(
                             Modifier.fillMaxSize().graphicsLayer {
                                 // The glyph occupies half the square viewport even before first layout.
-                                scaleX = 0.5f
-                                scaleY = 0.5f
+                                val bloom = 1f + EmblemBloomAmplitude * sin(PI.toFloat() * entrance.value)
+                                scaleX = 0.5f * bloom
+                                scaleY = 0.5f * bloom
                                 val fraction = flightFraction(progress.value)
                                 val source = sourceBounds
                                 val initial = initialBounds ?: source
@@ -272,8 +305,8 @@ internal fun LaunchBrandHost(
                                 if (source != null && initial != null) {
                                     translationX = initial.center.x - source.center.x
                                     translationY = initial.center.y - source.center.y
-                                    scaleX = initial.width / size.width
-                                    scaleY = initial.height / size.height
+                                    scaleX = initial.width / size.width * bloom
+                                    scaleY = initial.height / size.height * bloom
                                     if (landOnHeader && target != null) {
                                         translationX += (target.center.x - initial.center.x) * fraction
                                         translationY += (target.center.y - initial.center.y) * fraction
@@ -297,9 +330,10 @@ internal fun LaunchBrandHost(
                         )
                     }
 
-                    // Premium engineering credit below the launch emblem. Static
-                    // (the emblem is what flies to the header) and it fades out
-                    // with the morph so it never lingers into the app UI.
+                    // Premium engineering credit below the launch emblem. The
+                    // lines rise into place in a stagger (synced with the
+                    // emblem bloom) and fade out with the morph so they never
+                    // linger into the app UI.
                     Column(
                         modifier = Modifier
                             .align(Alignment.Center)
@@ -307,6 +341,9 @@ internal fun LaunchBrandHost(
                             .graphicsLayer { alpha = 1f - morphFraction(progress.value) },
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
+                        val eyebrowIn = staggerFraction(entrance.value, 0.05f, 0.50f)
+                        val nameIn = staggerFraction(entrance.value, 0.18f, 0.62f)
+                        val roleIn = staggerFraction(entrance.value, 0.34f, 0.80f)
                         Text(
                             text = LAUNCH_CREDIT_EYEBROW,
                             style = MaterialTheme.typography.labelMedium.copy(
@@ -319,6 +356,7 @@ internal fun LaunchBrandHost(
                             maxLines = 1,
                             softWrap = false,
                             overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.creditRise(eyebrowIn),
                         )
                         Spacer(Modifier.height(5.dp))
                         Text(
@@ -335,6 +373,7 @@ internal fun LaunchBrandHost(
                             maxLines = 1,
                             softWrap = false,
                             overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.creditRise(nameIn, slideDp = 14f),
                         )
                         Spacer(Modifier.height(9.dp))
                         // Hairline gold accent separating the name from the role.
@@ -342,7 +381,11 @@ internal fun LaunchBrandHost(
                             Modifier
                                 .width(26.dp)
                                 .height(1.dp)
-                                .background(LaunchCreditGold.copy(alpha = 0.55f)),
+                                .background(LaunchCreditGold.copy(alpha = 0.55f))
+                                .graphicsLayer {
+                                    alpha = roleIn
+                                    scaleX = roleIn
+                                },
                         )
                         Spacer(Modifier.height(9.dp))
                         Text(
@@ -357,6 +400,7 @@ internal fun LaunchBrandHost(
                             maxLines = 1,
                             softWrap = false,
                             overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.creditRise(roleIn, slideDp = 10f),
                         )
                     }
                 }
