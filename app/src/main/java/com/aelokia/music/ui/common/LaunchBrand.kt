@@ -222,7 +222,10 @@ internal fun LaunchBrandHost(
         if (!visible.value) return@LaunchedEffect
         try {
             withFrameNanos { }
-            delay(750)
+            // Hold the settled brand moment so the complete cold-start sequence
+            // (system splash → entrance → hold → morph) lands in the 3-5s
+            // window without ever delaying a launch that is ready sooner.
+            delay(1_400)
             // A restored tab or deep link may never place the Home logo. Launch must still finish.
             landOnHeader = home && launch.targetBounds != null
             progress.animateTo(1f, tween(MorphDuration + FlightDuration, easing = LinearEasing))
@@ -333,11 +336,13 @@ internal fun LaunchBrandHost(
                     // Premium engineering credit below the launch emblem. The
                     // lines rise into place in a stagger (synced with the
                     // emblem bloom) and fade out with the morph so they never
-                    // linger into the app UI.
+                    // linger into the app UI. The offset keeps a full
+                    // emblem-height of breathing room between the logo and the
+                    // text so the composition reads as one balanced block.
                     Column(
                         modifier = Modifier
                             .align(Alignment.Center)
-                            .offset(y = 92.dp)
+                            .offset(y = 108.dp)
                             .graphicsLayer { alpha = 1f - morphFraction(progress.value) },
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {

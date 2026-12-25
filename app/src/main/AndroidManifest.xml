@@ -128,7 +128,7 @@
                 <data android:scheme="aelokia" android:host="sync" />
             </intent-filter>
 
-            <!-- Aelokia Jam web invite deep links (https://jam.clashgram.org/?code=...) -->
+            <!-- Aelokia Jam web invite deep links (Aelokia Jam web share origin) -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />

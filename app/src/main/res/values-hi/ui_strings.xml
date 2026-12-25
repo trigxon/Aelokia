@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"अपने व्यक्तिगत या कस्टम ऐडऑन सर्वर यूआरएल से कनेक्ट करें"</string>
     <string name="profile_connect_with_us" formatted="false">"हमसे जुड़ें"</string>
     <string name="set_connected" formatted="false">"जुड़ा हुआ"</string>
-    <string name="set_connected_sp_dc" formatted="false">"कनेक्टेड (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"कनेक्टेड"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Last.fm से कनेक्ट हो रहा है…"</string>
     <string name="player_no_related" formatted="false">"संबंधित ट्रैक नहीं मिल सका"</string>
     <string name="player_cue_value_ms">"संकेत: +%1$sms"</string>

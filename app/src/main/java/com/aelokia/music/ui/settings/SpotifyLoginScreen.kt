@@ -53,6 +53,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -268,6 +269,20 @@ fun SpotifyLoginScreen(
                         )
                     }
                 },
+            )
+
+            // Security & permission note: the sign-in happens entirely on
+            // Spotify's own page and the session is only used for Canvas loops.
+            Text(
+                text = "Aelokia never sees your password — sign-in happens entirely inside Spotify's own page. " +
+                    "The session is only used to load Canvas loops on tracks you play.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp)
+                    .padding(bottom = 2.dp),
             )
 
             // WebView Container.

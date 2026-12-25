@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Kişisel veya özel Eklenti sunucusu URL'nize bağlanın"</string>
     <string name="profile_connect_with_us" formatted="false">"Bizimle iletişime geçin"</string>
     <string name="set_connected" formatted="false">"Bağlı"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Bağlandı (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Bağlandı"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Last.fm'e bağlanılıyor…"</string>
     <string name="player_no_related" formatted="false">"İlgili parçalar bulunamadı"</string>
     <string name="player_cue_value_ms">"İpucu: +%1$sms"</string>

@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"به URL سرور افزونه شخصی یا سفارشی خود متصل شوید"</string>
     <string name="profile_connect_with_us" formatted="false">"با ما ارتباط برقرار کنید"</string>
     <string name="set_connected" formatted="false">"متصل شد"</string>
-    <string name="set_connected_sp_dc" formatted="false">"متصل (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"متصل"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"در حال اتصال به Last.fm…"</string>
     <string name="player_no_related" formatted="false">"آهنگ های مرتبط پیدا نشد"</string>
     <string name="player_cue_value_ms">"نشانه: +%1$sms"</string>

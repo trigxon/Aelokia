@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Conectează-te la URL-ul serverului tău personal sau personalizat Addon"</string>
     <string name="profile_connect_with_us" formatted="false">"Conectează-te cu noi"</string>
     <string name="set_connected" formatted="false">"Conectat"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Conectat (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Conectat"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Se conectează la Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Nu s-au găsit piese asociate"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

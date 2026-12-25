@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Koppel aan jou persoonlike of pasgemaakte Addon-bediener-URL"</string>
     <string name="profile_connect_with_us" formatted="false">"Maak kontak met ons"</string>
     <string name="set_connected" formatted="false">"Gekoppel"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Gekoppel (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Gekoppel"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Koppel tans aan Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Kon nie verwante snitte vind nie"</string>
     <string name="player_cue_value_ms">"Aanduiding: +%1$sms"</string>

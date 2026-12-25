@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Подключиться к вашему персональному или пользовательскому URL сервера Addon"</string>
     <string name="profile_connect_with_us" formatted="false">"Свяжитесь с нами"</string>
     <string name="set_connected" formatted="false">"Подключено"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Подключено (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Подключено"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Подключение к Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Не удалось найти связанные треки"</string>
     <string name="player_cue_value_ms">"Сюда: +%1$sмс"</string>

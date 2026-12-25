@@ -131,7 +131,12 @@ fun AelokiaJamSheet(
     var chatInputText by remember { mutableStateOf("") }
     var showAdvancedServer by remember { mutableStateOf(false) }
     var showMakeServerSheet by remember { mutableStateOf(false) }
-    var customServerUrlInput by remember(uiState.serverUrl) { mutableStateOf(uiState.serverUrl) }
+    // Empty field = the official Aelokia Jam server. The raw default domain is
+    // never surfaced in the UI: SettingsPreferences maps an empty value back to
+    // the default server, so connectivity is identical either way.
+    var customServerUrlInput by remember(uiState.serverUrl) {
+        mutableStateOf(if (uiState.serverUrl == JamRepository.DEFAULT_JAM_SERVER_WS) "" else uiState.serverUrl)
+    }
 
     val chatListState = rememberLazyListState()
 
@@ -513,10 +518,16 @@ fun AelokiaJamSheet(
                         OutlinedTextField(
                             value = customServerUrlInput,
                             onValueChange = { customServerUrlInput = it },
-                            label = { Text("WebSocket Server URL", fontSize = 12.sp) },
+                            label = { Text("Custom Server URL (optional)", fontSize = 12.sp) },
+                            placeholder = { Text("Official Aelokia Jam server", fontSize = 12.sp) },
                             singleLine = true,
                             modifier = Modifier.fillMaxWidth(),
                             shape = RoundedCornerShape(10.dp),
+                        )
+                        Text(
+                            "Leave empty to use the official Aelokia Jam server. Room codes and existing sessions keep working unchanged.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                         Row(
                             modifier = Modifier.fillMaxWidth(),
@@ -526,8 +537,8 @@ fun AelokiaJamSheet(
                             TextButton(
                                 onClick = {
                                     viewModel.resetServerUrl()
-                                    customServerUrlInput = JamRepository.DEFAULT_JAM_SERVER_WS
-                                    Toast.makeText(context, "Reset to default server", Toast.LENGTH_SHORT).show()
+                                    customServerUrlInput = ""
+                                    Toast.makeText(context, "Using the official Aelokia Jam server", Toast.LENGTH_SHORT).show()
                                 },
                             ) {
                                 Text("Reset Default", fontSize = 12.sp)
@@ -941,9 +952,9 @@ fun AelokiaJamSheet(
                 Toast.makeText(context, "Server URL saved", Toast.LENGTH_SHORT).show()
             },
             onResetDefault = {
-                customServerUrlInput = JamRepository.DEFAULT_JAM_SERVER_WS
+                customServerUrlInput = ""
                 viewModel.resetServerUrl()
-                Toast.makeText(context, "Reset to default server", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, "Using the official Aelokia Jam server", Toast.LENGTH_SHORT).show()
             },
             onDismiss = { showMakeServerSheet = false },
             probeServer = { url -> viewModel.probeServer(url) },

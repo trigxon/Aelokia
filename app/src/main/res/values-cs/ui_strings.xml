@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Připojte se k vašemu osobnímu nebo vlastnímu serveru"</string>
     <string name="profile_connect_with_us" formatted="false">"Spojte se s námi"</string>
     <string name="set_connected" formatted="false">"Připojeno"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Připojeno (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Připojeno"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Připojování k Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Nelze najít související skladby"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"התחבר לכתובת ה-URL האישית או המותאמת אישית של שרת Addon שלך"</string>
     <string name="profile_connect_with_us" formatted="false">"התחבר אלינו"</string>
     <string name="set_connected" formatted="false">"מחובר"</string>
-    <string name="set_connected_sp_dc" formatted="false">"מחובר (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"מחובר"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"מתחבר ל-Last.fm..."</string>
     <string name="player_no_related" formatted="false">"לא ניתן היה למצוא רצועות קשורות"</string>
     <string name="player_cue_value_ms">"רמז: +%1$sms"</string>

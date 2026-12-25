@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Connettiti al tuo URL personale o personalizzato del server Addon"</string>
     <string name="profile_connect_with_us" formatted="false">"Connettiti con noi"</string>
     <string name="set_connected" formatted="false">"Connesso"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Connesso (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Connesso"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Connessione a Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Impossibile trovare le tracce correlate"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

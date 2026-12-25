@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Koble til din personlige eller egendefinerte Addon server URL"</string>
     <string name="profile_connect_with_us" formatted="false">"Koble til oss"</string>
     <string name="set_connected" formatted="false">"Tilkoblet"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Tilkoblet (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Tilkoblet"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Kobler til Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Kunne ikke finne relaterte spor"</string>
     <string name="player_cue_value_ms">"Kue: +%1$sms"</string>

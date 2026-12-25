@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Połącz z osobistym lub własnym adresem URL serwera dodatku"</string>
     <string name="profile_connect_with_us" formatted="false">"Połącz się z nami"</string>
     <string name="set_connected" formatted="false">"Połączono"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Połączono (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Połączono"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Łączenie z Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Nie udało się znaleźć powiązanych utworów"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

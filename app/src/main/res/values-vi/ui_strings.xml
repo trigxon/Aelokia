@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Kết nối với URL máy chủ Addon cá nhân hoặc tùy chỉnh của bạn"</string>
     <string name="profile_connect_with_us" formatted="false">"Kết nối với chúng tôi"</string>
     <string name="set_connected" formatted="false">"Đã kết nối"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Đã kết nối (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Đã kết nối"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Đang kết nối với Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Không thể tìm thấy các bài hát liên quan"</string>
     <string name="player_cue_value_ms">"Tín hiệu: +%1$sms"</string>

@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"আপনার ব্যক্তিগত বা কাস্টম অ্যাডঅন সার্ভার URL-এর সাথে সংযুক্ত হন"</string>
     <string name="profile_connect_with_us" formatted="false">"আমাদের সাথে যুক্ত হোন"</string>
     <string name="set_connected" formatted="false">"সংযুক্ত"</string>
-    <string name="set_connected_sp_dc" formatted="false">"সংযুক্ত (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"সংযুক্ত"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Last.fm-এর সাথে সংযুক্ত হচ্ছে..."</string>
     <string name="player_no_related" formatted="false">"সম্পর্কিত ট্র্যাক খুঁজে পাওয়া যায়নি"</string>
     <string name="player_cue_value_ms">"কিউ: +%1$s মিলিসেকেন্ড"</string>

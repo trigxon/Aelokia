@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Shaxsiy yoki maxsus Addon server URL manziliga ulaning"</string>
     <string name="profile_connect_with_us" formatted="false">"Biz bilan bog'laning"</string>
     <string name="set_connected" formatted="false">"Ulangan"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Ulangan (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Ulangan"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Last.fm ga ulanmoqda…"</string>
     <string name="player_no_related" formatted="false">"Tegishli treklar topilmadi"</string>
     <string name="player_cue_value_ms">"Ko'rsatkich: +%1$sms"</string>

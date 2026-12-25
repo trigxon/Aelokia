@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Connecteu-vos a l'URL del vostre servidor de complements personal o personalitzat"</string>
     <string name="profile_connect_with_us" formatted="false">"Connecta't amb nosaltres"</string>
     <string name="set_connected" formatted="false">"Connectat"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Connectat (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Connectat"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"S'està connectant a Last.fm..."</string>
     <string name="player_no_related" formatted="false">"No s'han pogut trobar pistes relacionades"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

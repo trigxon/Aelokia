@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Opret forbindelse til din personlige eller brugerdefinerede Addon server URL"</string>
     <string name="profile_connect_with_us" formatted="false">"Forbind med os"</string>
     <string name="set_connected" formatted="false">"Forbundet"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Forbundet (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Forbundet"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Forbinder til Last.fm…"</string>
     <string name="player_no_related" formatted="false">"Kunne ikke finde relaterede spor"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

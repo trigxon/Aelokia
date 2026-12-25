@@ -1817,10 +1817,10 @@ object SettingsSearchIndex {
             add(
                 SettingsEntry(
                     id = "about.desktop_app",
-                    title = "Download Desktop App",
-                    subtitle = "View repository at github.com/trigxon/Aelokia",
+                    title = "Desktop App",
+                    subtitle = "Currently under development — stay tuned for future updates",
                     keywords = listOf(
-                        "desktop", "pc", "windows", "mac", "linux", "electron", "github", "aelokia",
+                        "desktop", "pc", "windows", "mac", "linux", "computer", "laptop",
                         "download"
                     ),
                     icon = Icons.Rounded.Download,

@@ -134,7 +134,7 @@
     <string name="mod_connect_sub" formatted="false">"Csatlakozzon személyes vagy egyéni Addon-kiszolgáló URL-címéhez"</string>
     <string name="profile_connect_with_us" formatted="false">"Kapcsolatba lép velünk"</string>
     <string name="set_connected" formatted="false">"Csatlakozva"</string>
-    <string name="set_connected_sp_dc" formatted="false">"Csatlakoztatva (sp_dc)"</string>
+    <string name="set_connected_sp_dc" formatted="false">"Csatlakoztatva"</string>
     <string name="set_connecting_to_last_fm" formatted="false">"Csatlakozás az Last.fm-hez…"</string>
     <string name="player_no_related" formatted="false">"Nem találhatók kapcsolódó számok"</string>
     <string name="player_cue_value_ms">"Cue: +%1$sms"</string>

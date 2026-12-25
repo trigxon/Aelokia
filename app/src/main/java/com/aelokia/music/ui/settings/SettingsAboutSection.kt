@@ -603,6 +603,7 @@ internal fun AboutCard(
     val textContext = LocalContext.current
 
     val context = LocalContext.current
+    var showDesktopDialog by remember { mutableStateOf(false) }
     Card(
         shape = CardOuterShape,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
@@ -665,11 +666,12 @@ internal fun AboutCard(
                 )
             }
             Spacer(Modifier.height(14.dp))
-            // Desktop availability status — informational only, never a
-            // download claim. Keep in sync with R.string.settings_desktop_status.
+            // Desktop availability status — opens an honest under-development
+            // notice instead of any download destination. Never a broken link.
             Surface(
                 shape = ExpressivePillShape,
                 color = MaterialTheme.colorScheme.secondaryContainer,
+                onClick = { showDesktopDialog = true },
             ) {
                 Row(
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
@@ -683,7 +685,7 @@ internal fun AboutCard(
                     )
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        text = stringResource(R.string.settings_desktop_status),
+                        text = stringResource(R.string.settings_desktop_app),
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.onSecondaryContainer,
                         textAlign = TextAlign.Center,
@@ -691,6 +693,58 @@ internal fun AboutCard(
                 }
             }
         }
+    }
+
+    // The Aelokia desktop edition is not published yet: say so in a proper
+    // dialog with a working dismissal instead of a dead download link.
+    if (showDesktopDialog) {
+        AlertDialog(
+            onDismissRequest = { showDesktopDialog = false },
+            shape = RoundedCornerShape(28.dp),
+            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+            icon = {
+                Surface(
+                    shape = CircleShape,
+                    color = MaterialTheme.colorScheme.secondaryContainer,
+                    modifier = Modifier.size(52.dp),
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = Icons.Rounded.DesktopWindows,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                            modifier = Modifier.size(26.dp),
+                        )
+                    }
+                }
+            },
+            title = {
+                Text(
+                    text = stringResource(R.string.settings_desktop_app),
+                    style = MaterialTheme.typography.titleLarge,
+                    fontWeight = FontWeight.Bold,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            },
+            text = {
+                Text(
+                    text = "The Aelokia desktop application is currently under development, Stay tunes for future updates",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { showDesktopDialog = false },
+                    shape = ExpressivePillShape,
+                ) {
+                    Text(stringResource(R.string.common_close))
+                }
+            },
+        )
     }
 }
 
@@ -700,6 +754,7 @@ internal fun startActivitySafely(context: android.content.Context, intent: Inten
     val safeIntent = Intent(intent).apply {
         if (context !is android.app.Activity) addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     }
+
     return try {
         context.startActivity(safeIntent)
         true
